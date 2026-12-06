@@ -1,0 +1,16 @@
+﻿@{
+    ViewData["Title"] = "Tải dữ liệu";
+}
+
+<h2 class="mb-3">Tải lên dữ liệu giao dịch</h2>
+
+<form asp-action="Index" method="post" enctype="multipart/form-data">
+    <div asp-validation-summary="All" class="text-danger mb-2"></div>
+
+    <div class="mb-3">
+        <input type="file" name="file" class="form-control" accept=".csv,.xlsx" required />
+        <div class="form-text">Hỗ trợ file .csv hoặc .xlsx, tối đa 100MB.</div>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Tải lên và tiếp tục</button>
+</form>

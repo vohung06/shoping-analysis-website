@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysicWeb\\ShoppingAnalysicWeb\\ShoppingAnalysisWeb.csproj",
+      "projectUniqueName": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj",
       "projectName": "ShoppingAnalysisWeb",
-      "projectPath": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysicWeb\\ShoppingAnalysicWeb\\ShoppingAnalysisWeb.csproj",
+      "projectPath": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj",
       "packagesPath": "C:\\Users\\PC\\.nuget\\packages\\",
-      "outputPath": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysicWeb\\ShoppingAnalysicWeb\\obj\\",
+      "outputPath": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

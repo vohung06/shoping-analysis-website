@@ -12,37 +12,45 @@ build_property.EntryPointFilePath =
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = ShoppingAnalysisWeb
 build_property.RootNamespace = ShoppingAnalysisWeb
-build_property.ProjectDir = D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysicWeb\ShoppingAnalysicWeb\
+build_property.ProjectDir = D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 10.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysicWeb\ShoppingAnalysicWeb
+build_property.MSBuildProjectDirectory = D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 10.0
 build_property.EnableCodeStyleSeverity = 
 
-[D:/HocTap/Project_GitHub/shoping-analysic-website/ShoppingAnalysicWeb/ShoppingAnalysicWeb/Views/Home/Index.cshtml]
+[D:/HocTap/Project_GitHub/shoping-analysic-website/ShoppingAnalysisWeb/ShoppingAnalysisWeb/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/HocTap/Project_GitHub/shoping-analysic-website/ShoppingAnalysicWeb/ShoppingAnalysicWeb/Views/Shared/Error.cshtml]
+[D:/HocTap/Project_GitHub/shoping-analysic-website/ShoppingAnalysisWeb/ShoppingAnalysisWeb/Views/Mapping/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFwcGluZ1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HocTap/Project_GitHub/shoping-analysic-website/ShoppingAnalysisWeb/ShoppingAnalysisWeb/Views/Shared/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/HocTap/Project_GitHub/shoping-analysic-website/ShoppingAnalysicWeb/ShoppingAnalysicWeb/Views/Shared/_ValidationScriptsPartial.cshtml]
+[D:/HocTap/Project_GitHub/shoping-analysic-website/ShoppingAnalysisWeb/ShoppingAnalysisWeb/Views/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/HocTap/Project_GitHub/shoping-analysic-website/ShoppingAnalysicWeb/ShoppingAnalysicWeb/Views/_ViewImports.cshtml]
+[D:/HocTap/Project_GitHub/shoping-analysic-website/ShoppingAnalysisWeb/ShoppingAnalysisWeb/Views/Upload/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXBsb2FkXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HocTap/Project_GitHub/shoping-analysic-website/ShoppingAnalysisWeb/ShoppingAnalysisWeb/Views/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/HocTap/Project_GitHub/shoping-analysic-website/ShoppingAnalysicWeb/ShoppingAnalysicWeb/Views/_ViewStart.cshtml]
+[D:/HocTap/Project_GitHub/shoping-analysic-website/ShoppingAnalysisWeb/ShoppingAnalysisWeb/Views/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/HocTap/Project_GitHub/shoping-analysic-website/ShoppingAnalysicWeb/ShoppingAnalysicWeb/Views/Shared/_Layout.cshtml]
+[D:/HocTap/Project_GitHub/shoping-analysic-website/ShoppingAnalysisWeb/ShoppingAnalysisWeb/Views/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-37m6yo7104
