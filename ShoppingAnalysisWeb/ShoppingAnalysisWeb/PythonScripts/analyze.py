@@ -33,18 +33,36 @@ class AnalysisError(Exception):
 
 
 # ============================================================ 1. Đọc dữ liệu
-def load_raw(workspace: Path) -> pd.DataFrame:
+def read_csv(path: Path, nrows=None):
+    for encoding in ("utf-8-sig", "cp1258", "latin-1"):
+        try:
+            with open(path, encoding=encoding) as f:
+                header = f.readline()
+
+            sep = max([",", ";", "\t", "|"], key=header.count)
+
+            return pd.read_csv(
+                path,
+                encoding=encoding,
+                sep=sep,
+                nrows=nrows
+            )
+        except UnicodeDecodeError:
+            continue
+
+    raise AnalysisError("Không đọc được file CSV (sai bảng mã).")
+
+def load_raw(workspace: Path, nrows=None) -> pd.DataFrame:
     xlsx_path = workspace / "raw.xlsx"
     csv_path = workspace / "raw.csv"
 
     if xlsx_path.exists():
-        return pd.read_excel(xlsx_path)
+        return pd.read_excel(xlsx_path, nrows=nrows)
 
     if csv_path.exists():
-        return pd.read_csv(csv_path, encoding="utf-8-sig")
+        return read_csv(csv_path, nrows)
 
     raise AnalysisError("Không tìm thấy file dữ liệu trong workspace.")
-
 
 def load_mapping(workspace: Path) -> dict:
     path = workspace / "mapping.json"
@@ -72,6 +90,19 @@ def find_reversed_purchases(df):
     m = m[m["cancel_date"] >= m["date"]]
     return pd.Index(m["row"].unique())
 
+def parse_dates(values):
+    dates = pd.to_datetime(values, errors="coerce")
+
+    if dates.isna().mean() > 0.01:
+        dayfirst = pd.to_datetime(
+            values, errors="coerce", dayfirst=True
+        )
+
+        if dayfirst.isna().sum() < dates.isna().sum():
+            return dayfirst
+
+    return dates
+
 
 def clean_data(raw: pd.DataFrame, col: dict):
     """Trả về (sales, customers, log).
@@ -87,7 +118,7 @@ def clean_data(raw: pd.DataFrame, col: dict):
     df = raw.rename(columns={v: k for k, v in col.items()})[list(col)].copy()
 
     # 2. Chuẩn hóa kiểu dữ liệu
-    df["date"] = pd.to_datetime(df["date"], errors="coerce")
+    df["date"] = parse_dates(df["date"])
     df["qty"] = pd.to_numeric(df["qty"], errors="coerce")
     df["price"] = pd.to_numeric(df["price"], errors="coerce")
     df["invoice"] = df["invoice"].astype("string").str.strip()
@@ -338,20 +369,47 @@ def run(workspace: Path):
     rfm.reset_index()[["customer", "recency", "frequency", "monetary", "segment"]].to_csv(
         workspace / "customers.csv", index=False, encoding="utf-8-sig")
 
+def preview(workspace: Path):
+    (workspace / "error.json").unlink(missing_ok=True)
+
+    raw = load_raw(workspace, nrows=5)
+
+    if raw.shape[1] < 2:
+        raise AnalysisError(
+            "File chỉ có một cột. Hãy kiểm tra lại dấu phân cách hoặc định dạng file."
+        )
+
+    write_json(workspace / "columns.json", {
+        "columns": [str(c) for c in raw.columns],
+        "sample": raw.fillna("").astype(str).values.tolist()
+    })
 
 def main():
     if len(sys.argv) < 2:
-        print("Cách dùng: python analyze.py <thư_mục_workspace>", file=sys.stderr)
+        print(
+            "Cách dùng: python analyze.py <thư_mục_workspace> [--preview]",
+            file=sys.stderr
+        )
         sys.exit(2)
+
     workspace = Path(sys.argv[1])
+
     try:
-        run(workspace)
+        if "--preview" in sys.argv[2:]:
+            preview(workspace)
+        else:
+            run(workspace)
+
     except AnalysisError as e:
         write_json(workspace / "error.json", {"message": str(e)})
         sys.exit(1)
-    except Exception as e:                      # lỗi bất ngờ: ghi chi tiết ra stderr
+
+    except Exception as e:
         traceback.print_exc()
-        write_json(workspace / "error.json", {"message": f"Lỗi không mong đợi: {e}"})
+        write_json(
+            workspace / "error.json",
+            {"message": f"Lỗi không mong đợi: {e}"}
+        )
         sys.exit(1)
 
 
