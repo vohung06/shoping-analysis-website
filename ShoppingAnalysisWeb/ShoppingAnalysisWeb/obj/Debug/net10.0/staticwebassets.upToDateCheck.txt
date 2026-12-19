@@ -1,3 +1,4 @@
+wwwroot\chartjs\chart.umd.js
 wwwroot\css\site.css
 wwwroot\favicon.ico
 wwwroot\js\site.js
@@ -123,3 +124,4 @@ D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAn
 D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\wwwroot\lib\jquery\dist\jquery.slim.min.js
 D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\wwwroot\lib\jquery\dist\jquery.slim.min.map
 D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\wwwroot\lib\jquery\LICENSE.txt
+D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\wwwroot\chartjs\chart.umd.js

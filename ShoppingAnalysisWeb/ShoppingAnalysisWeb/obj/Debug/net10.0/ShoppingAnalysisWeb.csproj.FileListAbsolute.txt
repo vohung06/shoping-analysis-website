@@ -198,3 +198,13 @@ D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAn
 D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\obj\Debug\net10.0\ShoppingAnalysisWeb.genruntimeconfig.cache
 D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\obj\Debug\net10.0\ref\ShoppingAnalysisWeb.dll
 D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\obj\Debug\net10.0\Shopping.CDDADBA7.Up2Date
+D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\bin\Debug\net10.0\App_Data\workspaces\e6fe13b2103c4220925cc55bfff32013\meta.json
+D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\bin\Debug\net10.0\App_Data\workspaces\532e57e55fd14bf681a061b5a1a3bbc9\meta.json
+D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\bin\Debug\net10.0\PythonScripts\test_workspace\result.json
+D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\obj\Debug\net10.0\compressed\xzly7ul32f-{0}-sc4umyn56a-sc4umyn56a.gz
+D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\bin\Debug\net10.0\App_Data\workspaces\64265cb5eda14ebe8ebc43e4add74483\meta.json
+D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\bin\Debug\net10.0\App_Data\workspaces\ee4c2571153e4e1a93e1c465580323d2\meta.json
+D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\bin\Debug\net10.0\App_Data\workspaces\465e028bb03d4f19a2af88902ab18699\columns.json
+D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\bin\Debug\net10.0\App_Data\workspaces\465e028bb03d4f19a2af88902ab18699\mapping.json
+D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\bin\Debug\net10.0\App_Data\workspaces\465e028bb03d4f19a2af88902ab18699\meta.json
+D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\bin\Debug\net10.0\App_Data\workspaces\465e028bb03d4f19a2af88902ab18699\result.json

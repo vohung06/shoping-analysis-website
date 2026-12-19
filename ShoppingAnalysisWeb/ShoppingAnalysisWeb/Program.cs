@@ -7,6 +7,7 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.Configure<StorageOptions>(builder.Configuration.GetSection("Storage"));
 builder.Services.Configure<PythonOptions>(builder.Configuration.GetSection("Python"));
 builder.Services.AddSingleton<WorkspaceService>();
+builder.Services.AddSingleton<PythonRunner>();
 
 builder.Services.Configure<FormOptions>(o =>
     o.MultipartBodyLengthLimit = 100L * 1024 * 1024);

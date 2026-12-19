@@ -1,8 +1,85 @@
-﻿@{
-    ViewData["Title"] = "Ánh xạ cột";
+﻿@model ShoppingAnalysisWeb.Models.MappingViewModel
+@using ShoppingAnalysisWeb.Models
+@{
+    ViewData["Title"] = "Chọn cột dữ liệu";
 }
 
-<h2>Tải lên thành công</h2>
-<p>Mã phân tích: <code>@ViewBag.Id</code></p>
-<pre>@ViewBag.Meta</pre>
-<a asp-controller="Upload" asp-action="Index" class="btn btn-outline-secondary">Tải file khác</a>
+<h2 class="mb-1">Chọn các cột dữ liệu</h2>
+<p class="text-muted">Cho hệ thống biết cột nào trong file của bạn tương ứng với từng thông tin bên dưới. Hệ thống đã gợi ý sẵn nếu nhận ra tên cột.</p>
+
+@if (!string.IsNullOrEmpty(Model.Error))
+{
+    <div class="alert alert-danger">@Model.Error</div>
+}
+
+@if (Model.Columns.Count > 0)
+{
+    <div class="card mb-3">
+        <div class="card-body">
+            <h5 class="card-title">Xem trước dữ liệu (5 dòng đầu)</h5>
+            <div class="table-responsive">
+                <table class="table table-sm table-bordered small mb-0">
+                    <thead>
+                        <tr>
+                            @foreach (var column in Model.Columns)
+                            {
+                                <th>@column</th>
+                            }
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var row in Model.Sample)
+                        {
+                            <tr>
+                                @foreach (var cell in row)
+                                {
+                                    <td>@cell</td>
+                                }
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <form asp-controller="Mapping" asp-action="Index" asp-route-id="@Model.Id" method="post" id="mappingForm">
+        @foreach (var field in MappingFields.All)
+        {
+            Model.Selected.TryGetValue(field.Key, out var current);
+            var fieldId = "map_" + field.Key;
+            var fieldName = "map[" + field.Key + "]";
+
+            <div class="row mb-3 align-items-center">
+                <label class="col-md-3 col-form-label" for="@fieldId">@field.Label</label>
+                <div class="col-md-5">
+                    <select class="form-select" id="@fieldId" name="@fieldName" required>
+                        <option value="">-- Chọn cột --</option>
+                        @foreach (var column in Model.Columns)
+                        {
+                            <option value="@column" selected="@(column == current)">@column</option>
+                        }
+                    </select>
+                </div>
+                <div class="col-md-4 form-text">@field.Hint</div>
+            </div>
+        }
+
+        <button type="submit" class="btn btn-primary" id="runBtn">Bắt đầu phân tích</button>
+        <span id="runMsg" class="text-muted ms-2 d-none">Đang phân tích, vui lòng chờ vài giây...</span>
+    </form>
+}
+
+<a asp-controller="Upload" asp-action="Index" class="btn btn-outline-secondary mt-3">Tải file khác</a>
+
+@section Scripts {
+    <script>
+        const form = document.getElementById('mappingForm');
+        if (form) {
+            form.addEventListener('submit', function () {
+                document.getElementById('runBtn').disabled = true;
+                document.getElementById('runMsg').classList.remove('d-none');
+            });
+        }
+    </script>
+}
