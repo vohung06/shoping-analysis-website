@@ -1,1 +1,9 @@
+.vs/
+bin/
+obj/
+*.user
+**/.venv/
+**/__pycache__/
+**/App_Data/
 **/PythonScripts/data/
+**/PythonScripts/test_workspace/
