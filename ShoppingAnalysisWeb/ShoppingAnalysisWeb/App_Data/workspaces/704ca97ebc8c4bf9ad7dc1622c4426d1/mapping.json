@@ -1,0 +1,1 @@
+{"customer":"CustomerID","invoice":"InvoiceNo","date":"InvoiceDate","qty":"Quantity","price":"UnitPrice","stock":"StockCode","product":"Description"}

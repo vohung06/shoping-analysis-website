@@ -1,8 +1,367 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Trang chủ";
+    Layout = null;
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-</div>
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Analysis</title>
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+    <style>
+        body {
+            margin: 0;
+            background: #F8FAF9;
+            color: #1E293B;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 8%;
+            background: #FFFFFF;
+            border-bottom: 1px solid #E2E8F0;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #064E3B;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .brand-icon {
+            width: 36px;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #D1FAE5;
+            border-radius: 8px;
+            font-size: 19px;
+        }
+
+        .nav-link {
+            color: #475569;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .hero {
+            background: #064E3B;
+            color: #FFFFFF;
+            padding: 85px 8%;
+        }
+
+        .hero-content {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .eyebrow {
+            color: #6EE7B7;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            line-height: 1.3;
+            margin: 0 0 20px;
+        }
+
+        .hero p {
+            max-width: 650px;
+            color: #D1FAE5;
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .main-btn {
+            display: inline-block;
+            padding: 13px 24px;
+            background: #FFFFFF;
+            color: #064E3B;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+            .main-btn:hover {
+                background: #D1FAE5;
+            }
+
+        .features {
+            max-width: 1100px;
+            margin: 55px auto;
+            padding: 0 25px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 25px;
+            margin-bottom: 10px;
+        }
+
+        .section-desc {
+            text-align: center;
+            color: #64748B;
+            font-size: 14px;
+            margin-bottom: 35px;
+        }
+
+        .feature-list {
+            display: flex;
+            gap: 20px;
+        }
+
+        .feature {
+            flex: 1;
+            background: #FFFFFF;
+            border: 1px solid #E2E8F0;
+            border-radius: 10px;
+            padding: 25px;
+        }
+
+        .feature-icon {
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #D1FAE5;
+            color: #047857;
+            border-radius: 9px;
+            font-size: 22px;
+            margin-bottom: 18px;
+        }
+
+        .feature h3 {
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        .feature p {
+            color: #64748B;
+            font-size: 13px;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        .process {
+            background: #FFFFFF;
+            padding: 45px 8%;
+            text-align: center;
+        }
+
+        .steps {
+            max-width: 900px;
+            margin: 30px auto 0;
+            display: flex;
+            gap: 20px;
+        }
+
+        .step {
+            flex: 1;
+            padding: 15px;
+        }
+
+        .step-number {
+            width: 36px;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 12px;
+            background: #D1FAE5;
+            color: #064E3B;
+            border-radius: 50%;
+            font-weight: bold;
+        }
+
+        .step h3 {
+            font-size: 14px;
+        }
+
+        .step p {
+            color: #64748B;
+            font-size: 12px;
+            line-height: 1.6;
+        }
+
+        .footer {
+            padding: 22px;
+            text-align: center;
+            color: #64748B;
+            font-size: 12px;
+        }
+
+        @@media (max-width: 700px) {
+            .hero {
+                padding: 60px 7%;
+            }
+
+                .hero h1 {
+                    font-size: 30px;
+                }
+
+            .feature-list,
+            .steps {
+                flex-direction: column;
+            }
+
+            .navbar {
+                padding: 15px 5%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="brand">
+            <div class="brand-icon">
+                <i class="bi bi-bar-chart-line-fill"></i>
+            </div>
+            Shopping Analysis
+        </div>
+
+        <a asp-controller="Home"
+           asp-action="Index"
+           class="nav-link">
+            Trang chủ
+        </a>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="eyebrow">CUSTOMER ANALYTICS</div>
+
+            <h1>
+                Hiểu khách hàng hơn.<br />
+                Kinh doanh hiệu quả hơn.
+            </h1>
+
+            <p>
+                Hệ thống hỗ trợ phân tích hành vi mua sắm,
+                thống kê hoạt động kinh doanh và phân khúc khách hàng
+                bằng mô hình RFM kết hợp thuật toán K-Means.
+            </p>
+
+            <a asp-controller="Upload"
+               asp-action="Index"
+               class="main-btn">
+                <i class="bi bi-cloud-arrow-up"></i>
+                Bắt đầu phân tích
+            </a>
+        </div>
+    </section>
+
+    <section class="features">
+        <h2 class="section-title">Các chức năng chính</h2>
+
+        <p class="section-desc">
+            Hỗ trợ khai thác thông tin từ dữ liệu giao dịch mua sắm.
+        </p>
+
+        <div class="feature-list">
+
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="bi bi-file-earmark-spreadsheet"></i>
+                </div>
+
+                <h3>Tiếp nhận dữ liệu</h3>
+
+                <p>
+                    Tải lên dữ liệu giao dịch từ file CSV hoặc Excel
+                    để bắt đầu quá trình phân tích.
+                </p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="bi bi-bar-chart"></i>
+                </div>
+
+                <h3>Thống kê kinh doanh</h3>
+
+                <p>
+                    Tổng hợp doanh thu, khách hàng, đơn hàng,
+                    sản phẩm và các chỉ số kinh doanh.
+                </p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="bi bi-people"></i>
+                </div>
+
+                <h3>Phân khúc khách hàng</h3>
+
+                <p>
+                    Sử dụng mô hình RFM và thuật toán K-Means
+                    để phân nhóm khách hàng theo hành vi mua sắm.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="process">
+        <h2 class="section-title">Quy trình phân tích</h2>
+
+        <p class="section-desc">
+            Thực hiện phân tích qua bốn bước đơn giản.
+        </p>
+
+        <div class="steps">
+
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Tải dữ liệu</h3>
+                <p>Chọn file giao dịch CSV hoặc Excel.</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Ánh xạ cột</h3>
+                <p>Xác định các cột thông tin cần thiết.</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Phân tích</h3>
+                <p>Làm sạch dữ liệu, thống kê và chạy K-Means.</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">4</div>
+                <h3>Xem kết quả</h3>
+                <p>Quan sát biểu đồ và kết quả phân khúc khách hàng.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        Shopping Analysis – Hệ thống phân tích hành vi mua sắm
+        và phân khúc khách hàng bằng K-Means.
+    </footer>
+
+</body>
+</html>

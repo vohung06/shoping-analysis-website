@@ -1,0 +1,4325 @@
+﻿customer,recency,frequency,monetary,segment
+12347,2,7,4310.0,Khách VIP
+12348,75,4,1437.24,Khách trung thành
+12349,19,1,1457.55,Khách mới / mua ít
+12350,310,1,294.4,Khách có nguy cơ rời bỏ
+12352,36,7,1265.41,Khách trung thành
+12353,204,1,89.0,Khách có nguy cơ rời bỏ
+12354,232,1,1079.4,Khách có nguy cơ rời bỏ
+12355,214,1,459.4,Khách có nguy cơ rời bỏ
+12356,23,3,2487.43,Khách trung thành
+12357,33,1,6207.67,Khách trung thành
+12358,2,2,928.0600000000001,Khách trung thành
+12359,58,4,6280.13,Khách trung thành
+12360,52,3,2302.06,Khách trung thành
+12361,287,1,174.9,Khách có nguy cơ rời bỏ
+12362,3,10,4688.38,Khách VIP
+12363,110,2,552.0,Khách mới / mua ít
+12364,8,4,1208.1,Khách trung thành
+12365,291,1,320.69,Khách có nguy cơ rời bỏ
+12367,4,1,150.9,Khách mới / mua ít
+12370,51,4,3421.94,Khách trung thành
+12371,60,1,1527.96,Khách mới / mua ít
+12372,72,3,1196.04,Khách trung thành
+12373,311,1,324.6,Khách có nguy cơ rời bỏ
+12374,25,1,622.93,Khách mới / mua ít
+12375,11,2,377.5,Khách mới / mua ít
+12377,315,2,1548.12,Khách có nguy cơ rời bỏ
+12378,130,1,4008.62,Khách trung thành
+12379,82,2,777.24,Khách mới / mua ít
+12380,22,4,2427.81,Khách trung thành
+12381,5,3,1459.81,Khách trung thành
+12383,185,5,1628.56,Khách trung thành
+12384,29,2,425.27000000000004,Khách mới / mua ít
+12386,338,2,401.9,Khách có nguy cơ rời bỏ
+12388,16,6,2780.66,Khách trung thành
+12390,80,1,504.84000000000003,Khách mới / mua ít
+12391,22,1,439.66,Khách mới / mua ít
+12393,72,4,1582.6000000000001,Khách trung thành
+12394,64,2,1080.48,Khách trung thành
+12395,19,12,2667.78,Khách VIP
+12397,36,2,2214.9,Khách trung thành
+12398,46,1,1435.66,Khách mới / mua ít
+12399,119,4,1033.65,Khách trung thành
+12401,303,1,69.3,Khách có nguy cơ rời bỏ
+12402,323,1,195.6,Khách có nguy cơ rời bỏ
+12403,50,1,391.7,Khách mới / mua ít
+12405,149,1,1390.39,Khách mới / mua ít
+12406,22,2,3295.7000000000003,Khách trung thành
+12407,50,5,1507.1200000000001,Khách trung thành
+12408,33,5,2618.55,Khách trung thành
+12409,79,3,11072.67,Khách trung thành
+12410,309,2,533.33,Khách có nguy cơ rời bỏ
+12412,75,3,1142.88,Khách trung thành
+12413,67,3,686.1,Khách trung thành
+12414,217,3,442.41,Khách có nguy cơ rời bỏ
+12415,24,19,123806.88,Khách VIP
+12417,3,9,3206.15,Khách VIP
+12418,113,1,668.58,Khách mới / mua ít
+12420,64,1,600.39,Khách mới / mua ít
+12421,16,4,639.04,Khách trung thành
+12422,96,3,683.5600000000001,Khách trung thành
+12423,1,8,1624.11,Khách trung thành
+12424,163,2,1760.96,Khách trung thành
+12425,78,1,777.2,Khách mới / mua ít
+12426,195,1,510.73,Khách có nguy cơ rời bỏ
+12427,22,3,639.32,Khách trung thành
+12428,26,8,6405.26,Khách VIP
+12429,9,4,3388.4,Khách trung thành
+12430,43,1,216.4,Khách mới / mua ít
+12431,36,15,6248.99,Khách VIP
+12432,43,4,4359.32,Khách trung thành
+12433,1,7,13375.87,Khách VIP
+12434,85,2,792.94,Khách mới / mua ít
+12435,80,2,7829.89,Khách trung thành
+12436,100,1,429.01000000000005,Khách mới / mua ít
+12437,2,18,4447.41,Khách VIP
+12438,14,2,2466.85,Khách trung thành
+12441,367,1,155.55,Khách có nguy cơ rời bỏ
+12442,3,1,144.06,Khách mới / mua ít
+12444,21,5,4085.46,Khách trung thành
+12445,22,1,77.4,Khách mới / mua ít
+12446,58,1,1002.3100000000001,Khách mới / mua ít
+12447,243,1,431.49,Khách có nguy cơ rời bỏ
+12448,44,1,365.45,Khách mới / mua ít
+12449,22,4,3596.29,Khách trung thành
+12450,156,2,197.88,Khách mới / mua ít
+12451,11,5,8893.52,Khách VIP
+12452,17,1,348.57,Khách mới / mua ít
+12453,134,1,707.09,Khách mới / mua ít
+12455,73,5,2339.86,Khách trung thành
+12456,44,3,2581.04,Khách trung thành
+12457,66,4,1667.88,Khách trung thành
+12458,71,2,787.4,Khách mới / mua ít
+12461,155,1,626.88,Khách mới / mua ít
+12462,19,2,937.59,Khách trung thành
+12463,53,4,1180.98,Khách trung thành
+12464,10,8,957.05,Khách trung thành
+12465,17,2,682.1899999999999,Khách mới / mua ít
+12468,188,2,657.54,Khách có nguy cơ rời bỏ
+12471,2,27,17353.85,Khách VIP
+12472,32,7,6068.11,Khách VIP
+12473,54,3,2554.5299999999997,Khách trung thành
+12474,17,18,6633.44,Khách VIP
+12475,54,1,669.38,Khách mới / mua ít
+12476,16,11,5801.62,Khách VIP
+12477,23,6,13137.24,Khách VIP
+12478,4,1,545.99,Khách mới / mua ít
+12479,11,1,453.2,Khách mới / mua ít
+12480,28,4,2885.63,Khách trung thành
+12481,23,10,5003.82,Khách VIP
+12483,17,8,1910.98,Khách trung thành
+12484,35,4,3939.32,Khách trung thành
+12488,10,3,1244.66,Khách trung thành
+12489,336,1,298.93,Khách có nguy cơ rời bỏ
+12490,5,10,4859.93,Khách VIP
+12491,39,1,424.40000000000003,Khách mới / mua ít
+12492,63,2,227.21,Khách mới / mua ít
+12493,166,2,362.79,Khách có nguy cơ rời bỏ
+12494,16,7,1026.4,Khách trung thành
+12497,82,1,953.1,Khách mới / mua ít
+12498,21,3,349.70000000000005,Khách mới / mua ít
+12500,23,11,4035.42,Khách VIP
+12501,337,1,1995.39,Khách có nguy cơ rời bỏ
+12502,96,5,2995.87,Khách trung thành
+12504,18,2,92.65,Khách mới / mua ít
+12506,233,1,73.5,Khách có nguy cơ rời bỏ
+12507,134,3,1052.81,Khách trung thành
+12508,26,2,397.88,Khách mới / mua ít
+12509,284,1,158.5,Khách có nguy cơ rời bỏ
+12510,143,2,814.5699999999999,Khách mới / mua ít
+12512,66,2,132.18,Khách mới / mua ít
+12513,113,1,532.79,Khách mới / mua ít
+12514,267,1,1017.68,Khách có nguy cơ rời bỏ
+12515,353,1,278.7,Khách có nguy cơ rời bỏ
+12516,78,2,1186.06,Khách trung thành
+12517,28,4,2281.8,Khách trung thành
+12518,1,5,1840.89,Khách trung thành
+12519,64,1,276.84,Khách mới / mua ít
+12520,79,5,2320.01,Khách trung thành
+12521,143,1,545.68,Khách mới / mua ít
+12522,39,2,156.72,Khách mới / mua ít
+12523,19,11,1662.27,Khách VIP
+12524,9,8,3945.72,Khách VIP
+12526,1,3,1172.66,Khách trung thành
+12527,82,3,330.71000000000004,Khách mới / mua ít
+12528,9,6,1645.48,Khách trung thành
+12530,60,4,1482.43,Khách trung thành
+12531,15,1,125.22,Khách mới / mua ít
+12532,30,1,313.83000000000004,Khách mới / mua ít
+12534,131,1,981.18,Khách mới / mua ít
+12535,92,2,716.35,Khách mới / mua ít
+12536,59,1,4163.98,Khách trung thành
+12538,29,1,363.95,Khách mới / mua ít
+12539,22,4,5568.35,Khách trung thành
+12540,20,17,11567.49,Khách VIP
+12541,30,3,841.18,Khách trung thành
+12544,36,1,316.7,Khách mới / mua ít
+12545,75,2,832.39,Khách mới / mua ít
+12546,47,2,1001.5,Khách trung thành
+12547,198,2,151.79999999999998,Khách có nguy cơ rời bỏ
+12548,166,1,67.19999999999999,Khách có nguy cơ rời bỏ
+12550,79,1,824.83,Khách mới / mua ít
+12551,358,1,168.0,Khách có nguy cơ rời bỏ
+12552,40,1,317.82,Khách mới / mua ít
+12553,8,10,3241.98,Khách VIP
+12556,50,2,599.56,Khách mới / mua ít
+12557,16,5,11990.960000000001,Khách VIP
+12559,311,2,500.21000000000004,Khách có nguy cơ rời bỏ
+12560,5,2,1918.01,Khách trung thành
+12561,303,1,238.85,Khách có nguy cơ rời bỏ
+12562,8,7,3385.7400000000002,Khách VIP
+12564,261,1,402.9,Khách có nguy cơ rời bỏ
+12565,289,1,145.92,Khách có nguy cơ rời bỏ
+12566,86,1,297.65,Khách mới / mua ít
+12567,23,10,8322.94,Khách VIP
+12569,2,32,3152.69,Khách VIP
+12571,40,2,519.61,Khách mới / mua ít
+12572,9,2,912.42,Khách trung thành
+12573,227,1,160.54000000000002,Khách có nguy cơ rời bỏ
+12574,316,1,182.45000000000002,Khách có nguy cơ rời bỏ
+12576,36,5,1315.83,Khách trung thành
+12577,35,3,622.65,Khách trung thành
+12578,21,2,2402.51,Khách trung thành
+12579,78,1,374.72,Khách mới / mua ít
+12580,247,1,379.7,Khách có nguy cơ rời bỏ
+12581,40,1,179.71,Khách mới / mua ít
+12582,239,2,351.36,Khách có nguy cơ rời bỏ
+12583,3,15,6644.54,Khách VIP
+12584,4,9,2053.9500000000003,Khách VIP
+12585,234,2,1824.1,Khách có nguy cơ rời bỏ
+12586,17,1,196.94000000000003,Khách mới / mua ít
+12587,8,1,104.0,Khách mới / mua ít
+12588,39,1,174.89999999999998,Khách mới / mua ít
+12589,29,2,574.68,Khách mới / mua ít
+12590,211,1,9341.26,Khách trung thành
+12591,317,1,368.85,Khách có nguy cơ rời bỏ
+12592,92,2,401.6,Khách mới / mua ít
+12593,109,3,382.09999999999997,Khách mới / mua ít
+12594,38,9,3208.2200000000003,Khách VIP
+12596,51,2,450.27,Khách mới / mua ít
+12597,19,4,3096.22,Khách trung thành
+12598,10,7,2786.68,Khách trung thành
+12599,29,7,888.58,Khách trung thành
+12600,29,10,2311.04,Khách VIP
+12601,190,5,487.06,Khách có nguy cơ rời bỏ
+12602,59,1,153.12,Khách mới / mua ít
+12603,22,1,613.1999999999999,Khách mới / mua ít
+12604,79,2,236.18,Khách mới / mua ít
+12609,78,3,964.85,Khách trung thành
+12610,23,4,1714.24,Khách trung thành
+12611,52,1,1193.32,Khách mới / mua ít
+12612,74,1,668.0400000000001,Khách mới / mua ít
+12613,57,4,3015.88,Khách trung thành
+12614,278,1,315.6,Khách có nguy cơ rời bỏ
+12615,2,4,2093.19,Khách trung thành
+12616,95,2,641.3,Khách mới / mua ít
+12617,29,1,352.98,Khách mới / mua ít
+12618,22,1,137.31,Khách mới / mua ít
+12619,16,8,2912.56,Khách VIP
+12620,15,3,1303.41,Khách trung thành
+12621,2,20,12366.07,Khách VIP
+12622,232,1,162.1,Khách có nguy cơ rời bỏ
+12623,276,1,269.1,Khách có nguy cơ rời bỏ
+12624,106,2,569.13,Khách mới / mua ít
+12625,212,2,2374.22,Khách có nguy cơ rời bỏ
+12626,23,9,5772.69,Khách VIP
+12627,11,6,4082.53,Khách VIP
+12628,4,3,732.46,Khách trung thành
+12630,10,2,1030.88,Khách trung thành
+12631,57,1,480.5,Khách mới / mua ít
+12633,59,4,1929.98,Khách trung thành
+12635,90,2,1509.18,Khách trung thành
+12637,67,8,5804.9,Khách VIP
+12638,33,1,511.69,Khách mới / mua ít
+12639,239,1,366.1,Khách có nguy cơ rời bỏ
+12640,24,3,994.58,Khách trung thành
+12641,115,1,145.9,Khách mới / mua ít
+12642,25,3,905.26,Khách trung thành
+12643,128,6,3041.64,Khách trung thành
+12644,130,1,477.91,Khách mới / mua ít
+12645,34,4,1611.38,Khách trung thành
+12646,5,2,1346.97,Khách trung thành
+12647,22,12,3112.87,Khách VIP
+12648,155,1,300.05,Khách mới / mua ít
+12649,107,3,569.51,Khách trung thành
+12650,3,1,242.44000000000003,Khách mới / mua ít
+12651,335,1,114.0,Khách có nguy cơ rời bỏ
+12652,331,1,793.98,Khách có nguy cơ rời bỏ
+12653,149,2,2209.85,Khách trung thành
+12654,11,5,529.98,Khách trung thành
+12656,17,5,3619.17,Khách trung thành
+12657,11,4,1008.0600000000001,Khách trung thành
+12658,19,1,632.05,Khách mới / mua ít
+12659,30,1,73.68,Khách mới / mua ít
+12660,11,1,227.1,Khách mới / mua ít
+12662,1,11,3511.08,Khách VIP
+12664,8,9,4391.88,Khách VIP
+12665,325,1,45.0,Khách có nguy cơ rời bỏ
+12667,58,1,460.13,Khách mới / mua ít
+12668,12,4,3142.35,Khách trung thành
+12669,151,2,1427.73,Khách trung thành
+12670,10,5,2744.05,Khách trung thành
+12672,330,1,225.89999999999998,Khách có nguy cơ rời bỏ
+12673,5,2,574.52,Khách mới / mua ít
+12674,39,4,1814.6,Khách trung thành
+12676,25,6,1091.39,Khách trung thành
+12678,42,9,16331.46,Khách VIP
+12679,59,4,935.4200000000001,Khách trung thành
+12680,1,4,790.81,Khách trung thành
+12681,15,22,12352.79,Khách VIP
+12682,4,31,11019.82,Khách VIP
+12683,4,14,7535.59,Khách VIP
+12684,8,6,2073.63,Khách trung thành
+12685,28,6,2575.08,Khách trung thành
+12686,372,1,71.14,Khách có nguy cơ rời bỏ
+12688,114,1,4873.8099999999995,Khách trung thành
+12689,26,2,1139.61,Khách trung thành
+12690,206,1,335.01,Khách có nguy cơ rời bỏ
+12691,28,5,927.8,Khách trung thành
+12693,127,4,711.91,Khách trung thành
+12694,70,2,761.67,Khách mới / mua ít
+12695,7,4,582.1,Khách trung thành
+12697,29,3,757.59,Khách trung thành
+12700,8,4,4525.99,Khách trung thành
+12701,80,2,725.71,Khách mới / mua ít
+12702,20,1,201.0,Khách mới / mua ít
+12703,71,1,265.55,Khách mới / mua ít
+12704,7,8,1740.84,Khách trung thành
+12705,15,8,6364.59,Khách VIP
+12707,292,1,603.42,Khách có nguy cơ rời bỏ
+12708,30,10,2442.91,Khách VIP
+12709,15,15,9362.82,Khách VIP
+12710,97,3,1023.02,Khách trung thành
+12712,29,13,3832.23,Khách VIP
+12713,1,1,794.55,Khách mới / mua ít
+12714,9,5,4294.86,Khách trung thành
+12715,106,1,263.36,Khách mới / mua ít
+12716,4,2,963.49,Khách trung thành
+12717,151,2,830.98,Khách mới / mua ít
+12718,71,1,202.25,Khách mới / mua ít
+12719,5,2,537.5500000000001,Khách mới / mua ít
+12720,3,25,5115.7300000000005,Khách VIP
+12721,32,6,2386.13,Khách trung thành
+12722,85,4,945.73,Khách trung thành
+12723,4,5,707.07,Khách trung thành
+12724,5,4,923.41,Khách trung thành
+12725,371,1,371.8,Khách có nguy cơ rời bỏ
+12726,28,7,2411.1,Khách trung thành
+12727,11,7,3425.7,Khách VIP
+12728,71,4,728.33,Khách trung thành
+12729,114,1,417.01,Khách mới / mua ít
+12731,24,12,18660.41,Khách VIP
+12732,180,1,218.26000000000002,Khách có nguy cơ rời bỏ
+12733,234,1,383.95,Khách có nguy cơ rời bỏ
+12734,353,1,110.39999999999999,Khách có nguy cơ rời bỏ
+12735,315,2,689.5699999999999,Khách có nguy cơ rời bỏ
+12736,333,1,144.0,Khách có nguy cơ rời bỏ
+12738,372,1,137.35,Khách có nguy cơ rời bỏ
+12739,99,1,975.54,Khách mới / mua ít
+12740,64,1,427.6,Khách mới / mua ít
+12743,134,2,540.13,Khách mới / mua ít
+12744,56,4,9120.39,Khách trung thành
+12747,2,11,4196.01,Khách VIP
+12748,1,204,30021.69,Khách VIP
+12749,4,5,4040.88,Khách trung thành
+12750,129,1,275.88,Khách mới / mua ít
+12752,81,1,4366.78,Khách trung thành
+12753,23,6,21327.39,Khách VIP
+12754,236,3,3010.74,Khách trung thành
+12755,281,2,3811.95,Khách có nguy cơ rời bỏ
+12756,87,1,112.07999999999998,Khách mới / mua ít
+12757,16,9,4161.75,Khách VIP
+12758,117,2,2791.59,Khách trung thành
+12759,52,3,1411.44,Khách trung thành
+12762,8,2,1702.52,Khách trung thành
+12763,138,2,494.08,Khách mới / mua ít
+12764,317,1,1693.88,Khách có nguy cơ rời bỏ
+12766,4,7,6457.63,Khách VIP
+12769,239,1,1143.6,Khách có nguy cơ rời bỏ
+12770,211,1,1351.45,Khách có nguy cơ rời bỏ
+12772,60,1,752.47,Khách mới / mua ít
+12775,17,5,1246.24,Khách trung thành
+12778,20,6,693.23,Khách trung thành
+12779,38,8,3916.56,Khách VIP
+12781,64,2,750.98,Khách mới / mua ít
+12782,5,5,1893.92,Khách trung thành
+12783,2,4,1295.87,Khách trung thành
+12784,15,1,476.82,Khách mới / mua ít
+12785,364,1,255.95,Khách có nguy cơ rời bỏ
+12787,10,3,418.66,Khách mới / mua ít
+12789,65,1,76.85,Khách mới / mua ít
+12790,192,1,294.92,Khách có nguy cơ rời bỏ
+12791,374,1,177.60000000000002,Khách có nguy cơ rời bỏ
+12792,257,1,344.53999999999996,Khách có nguy cơ rời bỏ
+12793,335,2,461.48,Khách có nguy cơ rời bỏ
+12794,53,2,860.41,Khách trung thành
+12795,19,1,318.48,Khách mới / mua ít
+12797,366,1,166.18,Khách có nguy cơ rời bỏ
+12798,10,3,6977.04,Khách trung thành
+12802,187,1,382.58,Khách có nguy cơ rời bỏ
+12808,37,3,455.65000000000003,Khách mới / mua ít
+12809,178,1,405.31,Khách có nguy cơ rời bỏ
+12811,262,2,458.85,Khách có nguy cơ rời bỏ
+12812,45,1,229.64000000000001,Khách mới / mua ít
+12814,102,1,85.92,Khách mới / mua ít
+12815,148,2,863.46,Khách mới / mua ít
+12816,96,2,452.20000000000005,Khách mới / mua ít
+12817,281,1,126.03999999999999,Khách có nguy cơ rời bỏ
+12818,262,1,1182.0800000000002,Khách có nguy cơ rời bỏ
+12820,3,4,942.34,Khách trung thành
+12821,214,1,92.72,Khách có nguy cơ rời bỏ
+12822,71,2,918.98,Khách trung thành
+12823,75,5,1759.5,Khách trung thành
+12824,60,1,397.12,Khách mới / mua ít
+12826,3,7,1474.72,Khách trung thành
+12827,6,3,430.15000000000003,Khách mới / mua ít
+12828,3,6,1018.71,Khách trung thành
+12829,337,2,293.0,Khách có nguy cơ rời bỏ
+12830,38,6,6814.64,Khách VIP
+12831,262,1,215.05,Khách có nguy cơ rời bỏ
+12832,32,2,383.03,Khách mới / mua ít
+12833,145,1,417.38,Khách mới / mua ít
+12834,283,1,312.38,Khách có nguy cơ rời bỏ
+12836,59,4,2610.36,Khách trung thành
+12837,173,1,134.1,Khách có nguy cơ rời bỏ
+12838,34,2,671.95,Khách mới / mua ít
+12839,3,14,5591.42,Khách VIP
+12840,144,4,2726.77,Khách trung thành
+12841,5,25,3952.45,Khách VIP
+12842,70,2,1118.99,Khách trung thành
+12843,66,8,1693.1100000000001,Khách trung thành
+12844,29,2,325.96000000000004,Khách mới / mua ít
+12845,267,4,354.09,Khách có nguy cơ rời bỏ
+12847,22,1,843.64,Khách mới / mua ít
+12849,31,2,992.65,Khách trung thành
+12851,97,1,131.81,Khách mới / mua ít
+12852,295,1,311.55,Khách có nguy cơ rời bỏ
+12853,135,6,1904.1000000000001,Khách trung thành
+12854,79,3,1316.25,Khách trung thành
+12855,373,1,38.1,Khách có nguy cơ rời bỏ
+12856,8,6,2170.78,Khách trung thành
+12857,211,2,1106.4,Khách có nguy cơ rời bỏ
+12863,52,1,521.2,Khách mới / mua ít
+12864,138,1,147.12,Khách mới / mua ít
+12865,26,2,1568.23,Khách trung thành
+12866,283,1,499.12,Khách có nguy cơ rời bỏ
+12867,26,7,3984.44,Khách VIP
+12868,186,6,1607.0600000000002,Khách trung thành
+12871,84,2,380.64,Khách mới / mua ít
+12872,327,2,599.97,Khách có nguy cơ rời bỏ
+12873,282,1,374.0,Khách có nguy cơ rời bỏ
+12875,143,2,343.2300000000001,Khách mới / mua ít
+12876,58,2,2053.02,Khách trung thành
+12877,4,12,1535.77,Khách VIP
+12878,236,2,854.99,Khách có nguy cơ rời bỏ
+12879,45,3,573.22,Khách trung thành
+12881,276,1,298.0,Khách có nguy cơ rời bỏ
+12882,9,2,1463.04,Khách trung thành
+12883,25,4,703.47,Khách trung thành
+12884,88,1,309.05,Khách mới / mua ít
+12885,63,3,1158.27,Khách trung thành
+12886,68,2,1378.4,Khách trung thành
+12888,214,2,354.12,Khách có nguy cơ rời bỏ
+12890,24,1,376.71999999999997,Khách mới / mua ít
+12891,186,3,331.0,Khách có nguy cơ rời bỏ
+12893,31,1,176.55,Khách mới / mua ít
+12895,42,2,355.8,Khách mới / mua ít
+12897,205,2,216.5,Khách có nguy cơ rời bỏ
+12901,9,27,17167.7,Khách VIP
+12902,265,1,138.68,Khách có nguy cơ rời bỏ
+12904,18,2,496.06,Khách mới / mua ít
+12906,12,5,2919.81,Khách trung thành
+12908,176,2,750.0,Khách có nguy cơ rời bỏ
+12909,40,5,2136.22,Khách trung thành
+12910,23,8,3075.04,Khách VIP
+12912,3,5,1662.3,Khách trung thành
+12913,5,5,2483.63,Khách trung thành
+12915,149,2,363.65,Khách mới / mua ít
+12916,139,4,2923.15,Khách trung thành
+12917,128,1,594.0,Khách mới / mua ít
+12919,8,6,1335.19,Khách trung thành
+12920,17,1,162.78,Khách mới / mua ít
+12921,9,37,16469.24,Khách VIP
+12922,161,1,405.38,Khách có nguy cơ rời bỏ
+12923,64,1,171.57,Khách mới / mua ít
+12924,88,4,922.0,Khách trung thành
+12925,5,2,694.05,Khách mới / mua ít
+12928,35,5,2062.7000000000003,Khách trung thành
+12929,312,1,102.9,Khách có nguy cơ rời bỏ
+12930,78,2,415.8,Khách mới / mua ít
+12931,22,15,40667.44,Khách VIP
+12933,24,3,607.53,Khách trung thành
+12935,2,7,2160.7,Khách trung thành
+12936,17,4,1063.9,Khách trung thành
+12937,15,4,1504.27,Khách trung thành
+12938,26,1,114.14,Khách mới / mua ít
+12939,64,8,11581.8,Khách VIP
+12940,55,2,899.69,Khách trung thành
+12942,131,3,675.6,Khách trung thành
+12944,36,2,604.51,Khách mới / mua ít
+12945,288,1,462.95,Khách có nguy cơ rời bỏ
+12947,144,6,1437.14,Khách trung thành
+12948,16,7,2064.95,Khách trung thành
+12949,31,8,4152.22,Khách VIP
+12950,2,3,1843.0,Khách trung thành
+12951,9,6,1064.07,Khách trung thành
+12952,6,4,1387.79,Khách trung thành
+12953,10,1,329.85,Khách mới / mua ít
+12955,1,11,4740.16,Khách VIP
+12956,306,1,108.07,Khách có nguy cơ rời bỏ
+12957,10,8,4017.54,Khách VIP
+12962,7,2,266.39,Khách mới / mua ít
+12963,8,8,1856.63,Khách trung thành
+12965,89,1,769.8100000000001,Khách mới / mua ít
+12966,10,1,160.18,Khách mới / mua ít
+12967,358,2,1608.1,Khách có nguy cơ rời bỏ
+12968,112,1,135.95,Khách mới / mua ít
+12970,7,4,405.47,Khách trung thành
+12971,4,85,10969.76,Khách VIP
+12974,198,1,144.8,Khách có nguy cơ rời bỏ
+12976,212,1,738.6,Khách có nguy cơ rời bỏ
+12977,156,1,39.239999999999995,Khách có nguy cơ rời bỏ
+12980,158,9,7374.900000000001,Khách VIP
+12981,30,2,372.21999999999997,Khách mới / mua ít
+12982,243,1,390.54,Khách có nguy cơ rời bỏ
+12984,19,1,97.5,Khách mới / mua ít
+12985,1,2,1215.6200000000001,Khách trung thành
+12987,74,2,558.7,Khách mới / mua ít
+12988,292,1,505.82,Khách có nguy cơ rời bỏ
+12989,3,15,6862.91,Khách VIP
+12990,31,3,409.5,Khách mới / mua ít
+12991,23,2,503.76,Khách mới / mua ít
+12993,23,4,414.76,Khách trung thành
+12994,4,3,961.6700000000001,Khách trung thành
+12995,85,1,211.32,Khách mới / mua ít
+12997,22,4,1226.89,Khách trung thành
+12999,196,3,455.88,Khách có nguy cơ rời bỏ
+13000,107,3,534.85,Khách mới / mua ít
+13001,4,13,9785.970000000001,Khách VIP
+13002,318,1,120.94999999999999,Khách có nguy cơ rời bỏ
+13003,106,3,149.05,Khách mới / mua ít
+13004,12,18,5635.07,Khách VIP
+13005,174,2,473.9,Khách có nguy cơ rời bỏ
+13006,56,1,81.57,Khách mới / mua ít
+13008,323,1,229.46999999999997,Khách có nguy cơ rời bỏ
+13011,372,1,50.550000000000004,Khách có nguy cơ rời bỏ
+13012,9,6,1301.72,Khách trung thành
+13013,1,13,4810.9400000000005,Khách VIP
+13014,11,10,3456.33,Khách VIP
+13015,53,5,3339.64,Khách trung thành
+13016,73,3,789.89,Khách trung thành
+13017,7,1,204.0,Khách mới / mua ít
+13018,16,28,7277.7,Khách VIP
+13021,4,9,2616.38,Khách VIP
+13023,64,2,599.9,Khách mới / mua ít
+13026,1,5,975.36,Khách trung thành
+13027,114,6,6912.0,Khách VIP
+13028,23,2,661.3199999999999,Khách mới / mua ít
+13029,31,3,1247.5,Khách trung thành
+13030,11,2,752.4399999999999,Khách mới / mua ít
+13032,52,2,1010.18,Khách trung thành
+13033,357,1,190.55,Khách có nguy cơ rời bỏ
+13034,55,2,642.77,Khách mới / mua ít
+13035,74,2,896.68,Khách trung thành
+13037,138,3,881.07,Khách trung thành
+13038,80,3,908.46,Khách trung thành
+13040,9,2,676.99,Khách mới / mua ít
+13043,273,1,516.42,Khách có nguy cơ rời bỏ
+13044,291,1,560.47,Khách có nguy cơ rời bỏ
+13045,99,1,305.28000000000003,Khách mới / mua ít
+13046,31,2,629.31,Khách mới / mua ít
+13047,57,9,3206.09,Khách VIP
+13048,14,4,1819.41,Khách trung thành
+13049,64,2,656.6800000000001,Khách mới / mua ít
+13050,15,17,5768.56,Khách VIP
+13052,212,1,348.15000000000003,Khách có nguy cơ rời bỏ
+13055,78,3,1214.41,Khách trung thành
+13058,25,3,271.40000000000003,Khách mới / mua ít
+13059,250,1,183.4,Khách có nguy cơ rời bỏ
+13060,254,1,307.53,Khách có nguy cơ rời bỏ
+13061,72,1,248.61,Khách mới / mua ít
+13062,191,1,346.98,Khách có nguy cơ rời bỏ
+13064,13,4,1105.59,Khách trung thành
+13065,373,1,205.86,Khách có nguy cơ rời bỏ
+13066,24,2,430.90000000000003,Khách mới / mua ít
+13067,82,1,115.46000000000001,Khách mới / mua ít
+13068,10,2,344.0,Khách mới / mua ít
+13069,1,24,3972.45,Khách VIP
+13070,192,1,228.8,Khách có nguy cơ rời bỏ
+13072,267,1,177.15,Khách có nguy cơ rời bỏ
+13075,130,1,919.61,Khách mới / mua ít
+13077,1,4,728.02,Khách trung thành
+13078,3,26,12576.36,Khách VIP
+13079,4,5,220.10000000000002,Khách mới / mua ít
+13080,179,1,58.08,Khách có nguy cơ rời bỏ
+13081,12,11,28269.13,Khách VIP
+13082,126,9,3613.63,Khách VIP
+13083,4,2,303.75,Khách mới / mua ít
+13085,158,2,320.08000000000004,Khách mới / mua ít
+13089,3,96,58235.08,Khách VIP
+13090,9,13,8895.82,Khách VIP
+13091,28,1,345.82,Khách mới / mua ít
+13092,71,5,459.83,Khách trung thành
+13093,276,8,7832.47,Khách VIP
+13094,21,12,1721.5800000000002,Khách VIP
+13095,71,1,74.39999999999999,Khách mới / mua ít
+13097,33,10,5980.52,Khách VIP
+13098,1,28,28882.44,Khách VIP
+13099,99,1,207.35999999999999,Khách mới / mua ít
+13101,234,1,101.19,Khách có nguy cơ rời bỏ
+13102,1,24,6363.19,Khách VIP
+13103,40,1,243.94,Khách mới / mua ít
+13104,3,6,1098.48,Khách trung thành
+13106,133,1,76.5,Khách mới / mua ít
+13107,44,4,1531.6200000000001,Khách trung thành
+13108,373,1,350.06,Khách có nguy cơ rời bỏ
+13109,60,2,786.54,Khách mới / mua ít
+13110,31,7,1488.67,Khách trung thành
+13113,1,24,12181.18,Khách VIP
+13115,12,4,2278.28,Khách trung thành
+13116,138,1,501.14,Khách mới / mua ít
+13117,22,8,984.91,Khách trung thành
+13118,20,5,1138.41,Khách trung thành
+13120,239,1,30.599999999999998,Khách có nguy cơ rời bỏ
+13121,269,1,254.73,Khách có nguy cơ rời bỏ
+13122,94,2,922.39,Khách trung thành
+13124,90,3,3756.33,Khách trung thành
+13126,5,8,2056.29,Khách VIP
+13127,78,1,259.17,Khách mới / mua ít
+13130,94,1,64.0,Khách mới / mua ít
+13131,23,3,1073.3,Khách trung thành
+13132,262,1,77.3,Khách có nguy cơ rời bỏ
+13133,274,2,109.8,Khách có nguy cơ rời bỏ
+13134,86,4,1768.08,Khách trung thành
+13135,197,1,3096.0,Khách có nguy cơ rời bỏ
+13136,56,5,2607.61,Khách trung thành
+13137,11,8,3603.29,Khách VIP
+13138,22,6,962.39,Khách trung thành
+13139,16,7,5064.94,Khách VIP
+13140,108,3,422.47,Khách mới / mua ít
+13141,85,5,2388.75,Khách trung thành
+13142,19,1,307.09,Khách mới / mua ít
+13144,333,1,110.95,Khách có nguy cơ rời bỏ
+13145,40,4,618.52,Khách trung thành
+13146,26,1,228.91,Khách mới / mua ít
+13147,10,4,712.8000000000001,Khách trung thành
+13148,29,12,3546.9,Khách VIP
+13149,14,4,1676.06,Khách trung thành
+13151,296,1,1257.8700000000001,Khách có nguy cơ rời bỏ
+13153,6,1,486.22,Khách mới / mua ít
+13155,33,4,971.76,Khách trung thành
+13157,49,4,1723.22,Khách trung thành
+13158,95,4,1201.06,Khách trung thành
+13159,9,4,1429.35,Khách trung thành
+13160,22,1,91.8,Khách mới / mua ít
+13161,313,1,112.75,Khách có nguy cơ rời bỏ
+13162,122,4,1647.49,Khách trung thành
+13165,46,2,1021.48,Khách trung thành
+13166,283,1,417.2,Khách có nguy cơ rời bỏ
+13167,19,4,779.33,Khách trung thành
+13168,36,4,1297.49,Khách trung thành
+13169,64,2,712.88,Khách mới / mua ít
+13170,27,1,108.81,Khách mới / mua ít
+13171,22,3,468.41,Khách mới / mua ít
+13173,4,2,353.65,Khách mới / mua ít
+13174,16,3,2738.82,Khách trung thành
+13176,46,1,481.49,Khách mới / mua ít
+13177,65,1,282.45,Khách mới / mua ít
+13178,26,11,5725.47,Khách VIP
+13182,45,1,121.18,Khách mới / mua ít
+13183,8,9,3957.78,Khách VIP
+13184,15,10,1615.45,Khách VIP
+13185,268,1,71.4,Khách có nguy cơ rời bỏ
+13186,40,3,1575.89,Khách trung thành
+13187,337,1,236.02,Khách có nguy cơ rời bỏ
+13188,11,1,114.60000000000001,Khách mới / mua ít
+13189,19,2,260.68,Khách mới / mua ít
+13192,95,2,911.94,Khách trung thành
+13193,61,1,112.08,Khách mới / mua ít
+13194,136,1,60.7,Khách mới / mua ít
+13196,11,4,1797.78,Khách trung thành
+13198,10,6,3390.29,Khách trung thành
+13199,4,37,9788.96,Khách VIP
+13200,19,4,870.09,Khách trung thành
+13203,10,4,869.46,Khách trung thành
+13207,15,2,250.26000000000002,Khách mới / mua ít
+13208,59,5,1193.17,Khách trung thành
+13209,30,8,5891.61,Khách VIP
+13210,94,1,353.48,Khách mới / mua ít
+13211,10,3,1095.42,Khách trung thành
+13212,20,3,786.83,Khách trung thành
+13213,57,5,1520.58,Khách trung thành
+13216,268,1,333.74,Khách có nguy cơ rời bỏ
+13217,122,2,137.02,Khách mới / mua ít
+13218,127,1,62.63999999999999,Khách mới / mua ít
+13220,78,4,819.2900000000001,Khách trung thành
+13221,240,2,844.86,Khách có nguy cơ rời bỏ
+13223,200,2,163.20000000000002,Khách có nguy cơ rời bỏ
+13224,60,2,2152.95,Khách trung thành
+13225,3,7,6463.84,Khách VIP
+13226,273,1,108.21000000000001,Khách có nguy cơ rời bỏ
+13227,202,1,257.7,Khách có nguy cơ rời bỏ
+13228,81,1,358.0,Khách mới / mua ít
+13229,226,1,160.95,Khách có nguy cơ rời bỏ
+13230,4,14,2712.07,Khách VIP
+13232,13,7,1327.75,Khách trung thành
+13233,74,2,605.12,Khách mới / mua ít
+13235,212,1,1031.07,Khách có nguy cơ rời bỏ
+13236,25,2,744.85,Khách mới / mua ít
+13238,17,4,680.83,Khách trung thành
+13239,262,1,329.56,Khách có nguy cơ rời bỏ
+13240,96,4,648.7,Khách trung thành
+13242,112,3,270.40000000000003,Khách mới / mua ít
+13243,203,1,585.12,Khách có nguy cơ rời bỏ
+13244,93,1,121.74000000000001,Khách mới / mua ít
+13245,51,1,430.5,Khách mới / mua ít
+13246,18,6,1961.52,Khách trung thành
+13247,18,4,501.12,Khách trung thành
+13248,125,2,465.68,Khách mới / mua ít
+13249,92,3,711.41,Khách trung thành
+13253,157,2,1030.4,Khách trung thành
+13255,9,2,399.51,Khách mới / mua ít
+13258,12,3,672.83,Khách trung thành
+13259,62,1,283.18,Khách mới / mua ít
+13260,61,1,557.62,Khách mới / mua ít
+13261,269,2,944.1,Khách có nguy cơ rời bỏ
+13262,263,1,200.29,Khách có nguy cơ rời bỏ
+13263,1,34,7411.71,Khách VIP
+13265,53,5,2092.66,Khách trung thành
+13266,11,12,3790.69,Khách VIP
+13267,3,19,4456.79,Khách VIP
+13268,18,10,3116.36,Khách VIP
+13269,1,15,5343.28,Khách VIP
+13270,366,1,590.0,Khách có nguy cơ rời bỏ
+13271,37,1,192.77,Khách mới / mua ít
+13272,31,2,276.56,Khách mới / mua ít
+13273,113,1,138.98,Khách mới / mua ít
+13276,64,2,590.9300000000001,Khách mới / mua ít
+13277,16,4,258.4,Khách mới / mua ít
+13278,41,1,542.73,Khách mới / mua ít
+13279,78,1,137.75,Khách mới / mua ít
+13280,122,3,798.46,Khách trung thành
+13282,18,3,1132.14,Khách trung thành
+13283,60,2,93.66,Khách mới / mua ít
+13284,331,1,196.15,Khách có nguy cơ rời bỏ
+13285,23,4,2709.12,Khách trung thành
+13291,156,1,361.11,Khách mới / mua ít
+13292,39,2,578.9399999999999,Khách mới / mua ít
+13294,190,2,873.74,Khách có nguy cơ rời bỏ
+13295,360,1,201.20000000000002,Khách có nguy cơ rời bỏ
+13296,137,1,87.4,Khách mới / mua ít
+13297,8,4,2089.85,Khách trung thành
+13298,1,1,360.0,Khách mới / mua ít
+13299,268,1,142.5,Khách có nguy cơ rời bỏ
+13300,169,1,371.89,Khách có nguy cơ rời bỏ
+13301,104,4,600.19,Khách trung thành
+13302,155,1,63.75,Khách có nguy cơ rời bỏ
+13304,351,1,300.42,Khách có nguy cơ rời bỏ
+13305,4,10,2000.86,Khách VIP
+13307,120,1,15.0,Khách mới / mua ít
+13308,23,3,1385.51,Khách trung thành
+13309,7,5,1456.79,Khách trung thành
+13310,28,3,1102.68,Khách trung thành
+13311,4,2,598.57,Khách mới / mua ít
+13313,22,5,1555.32,Khách trung thành
+13314,2,3,599.41,Khách trung thành
+13316,37,4,5732.93,Khách trung thành
+13317,66,6,2205.83,Khách trung thành
+13318,1,3,640.76,Khách trung thành
+13319,5,26,10815.050000000001,Khách VIP
+13320,78,4,1481.05,Khách trung thành
+13321,72,2,567.36,Khách mới / mua ít
+13322,17,1,199.48000000000002,Khách mới / mua ít
+13323,3,5,787.85,Khách trung thành
+13324,36,10,7121.95,Khách VIP
+13325,82,1,675.3,Khách mới / mua ít
+13327,39,8,3617.57,Khách VIP
+13328,316,1,1308.48,Khách có nguy cơ rời bỏ
+13329,32,2,789.0,Khách mới / mua ít
+13330,93,3,1140.93,Khách trung thành
+13332,14,1,350.9,Khách mới / mua ít
+13334,82,3,3502.32,Khách trung thành
+13336,77,1,795.12,Khách mới / mua ít
+13338,158,1,422.02,Khách mới / mua ít
+13339,201,1,860.12,Khách có nguy cơ rời bỏ
+13340,45,7,10736.48,Khách VIP
+13341,261,1,775.85,Khách có nguy cơ rời bỏ
+13343,178,1,253.93,Khách có nguy cơ rời bỏ
+13344,68,3,2511.69,Khách trung thành
+13345,288,1,339.5,Khách có nguy cơ rời bỏ
+13347,70,1,291.36,Khách mới / mua ít
+13348,64,1,233.76,Khách mới / mua ít
+13349,11,1,197.32,Khách mới / mua ít
+13350,16,2,829.17,Khách trung thành
+13351,66,1,323.94,Khách mới / mua ít
+13352,60,1,347.97999999999996,Khách mới / mua ít
+13354,71,1,743.53,Khách mới / mua ít
+13355,122,1,674.7,Khách mới / mua ít
+13356,80,1,768.24,Khách mới / mua ít
+13357,257,1,609.4,Khách có nguy cơ rời bỏ
+13358,269,1,389.03,Khách có nguy cơ rời bỏ
+13359,64,1,389.56,Khách mới / mua ít
+13362,9,4,3090.7400000000002,Khách trung thành
+13363,18,2,892.5,Khách trung thành
+13365,34,2,2207.52,Khách trung thành
+13366,50,1,56.160000000000004,Khách mới / mua ít
+13368,257,2,573.4,Khách có nguy cơ rời bỏ
+13369,366,1,231.38,Khách có nguy cơ rời bỏ
+13370,372,1,737.87,Khách có nguy cơ rời bỏ
+13372,90,1,328.64,Khách mới / mua ít
+13373,61,3,3312.25,Khách trung thành
+13375,89,1,778.65,Khách mới / mua ít
+13376,99,3,869.76,Khách trung thành
+13379,26,3,572.56,Khách trung thành
+13381,32,6,3639.31,Khách trung thành
+13382,281,1,222.99,Khách có nguy cơ rời bỏ
+13384,31,7,4151.93,Khách VIP
+13385,330,1,534.57,Khách có nguy cơ rời bỏ
+13388,131,2,627.15,Khách mới / mua ít
+13389,11,3,797.96,Khách trung thành
+13390,75,1,544.08,Khách mới / mua ít
+13391,204,1,59.8,Khách có nguy cơ rời bỏ
+13394,2,8,2336.3,Khách VIP
+13395,185,1,307.72,Khách có nguy cơ rời bỏ
+13396,29,2,1344.64,Khách trung thành
+13397,73,5,1544.13,Khách trung thành
+13398,192,1,457.34,Khách có nguy cơ rời bỏ
+13402,127,2,621.23,Khách mới / mua ít
+13403,18,1,75.0,Khách mới / mua ít
+13404,1,2,252.49,Khách mới / mua ít
+13405,204,2,557.45,Khách có nguy cơ rời bỏ
+13408,2,62,28042.04,Khách VIP
+13410,24,5,1003.06,Khách trung thành
+13411,107,1,213.55,Khách mới / mua ít
+13414,134,3,1390.5,Khách trung thành
+13416,44,2,712.5,Khách mới / mua ít
+13417,5,2,640.83,Khách mới / mua ít
+13418,12,18,5883.23,Khách VIP
+13419,64,1,221.06,Khách mới / mua ít
+13420,150,2,142.45,Khách mới / mua ít
+13421,40,2,1823.21,Khách trung thành
+13422,64,1,2626.3,Khách trung thành
+13425,108,3,1624.21,Khách trung thành
+13426,1,10,3641.32,Khách VIP
+13427,19,3,582.6,Khách trung thành
+13428,10,1,201.78,Khách mới / mua ít
+13429,11,4,1006.8,Khách trung thành
+13430,19,2,666.97,Khách mới / mua ít
+13431,67,2,1269.1,Khách trung thành
+13434,74,2,534.24,Khách mới / mua ít
+13435,5,7,3809.8900000000003,Khách VIP
+13436,2,1,196.89,Khách mới / mua ít
+13437,14,7,3408.06,Khách VIP
+13439,255,1,283.71,Khách có nguy cơ rời bỏ
+13441,92,1,296.64,Khách mới / mua ít
+13447,23,3,1129.14,Khách trung thành
+13448,17,6,3463.94,Khách trung thành
+13449,24,1,291.88,Khách mới / mua ít
+13450,27,6,2043.7199999999998,Khách trung thành
+13451,26,5,2898.2599999999998,Khách trung thành
+13452,259,2,590.0,Khách có nguy cơ rời bỏ
+13453,166,2,356.97999999999996,Khách có nguy cơ rời bỏ
+13455,25,2,1043.49,Khách trung thành
+13456,18,6,1746.3200000000002,Khách trung thành
+13458,7,14,9613.37,Khách VIP
+13460,29,2,183.44,Khách mới / mua ít
+13461,39,3,1445.0,Khách trung thành
+13462,253,1,151.5,Khách có nguy cơ rời bỏ
+13464,58,1,674.68,Khách mới / mua ít
+13466,184,1,307.9,Khách có nguy cơ rời bỏ
+13467,11,2,1071.91,Khách trung thành
+13468,2,37,5685.07,Khách VIP
+13470,99,2,165.0,Khách mới / mua ít
+13471,1,4,2501.84,Khách trung thành
+13473,61,2,422.64,Khách mới / mua ít
+13474,236,1,226.84,Khách có nguy cơ rời bỏ
+13475,191,4,1431.78,Khách trung thành
+13476,179,2,1100.72,Khách có nguy cơ rời bỏ
+13477,38,6,1454.58,Khách trung thành
+13479,201,2,291.0,Khách có nguy cơ rời bỏ
+13481,46,4,1789.56,Khách trung thành
+13482,232,1,184.64,Khách có nguy cơ rời bỏ
+13483,66,1,140.34,Khách mới / mua ít
+13484,241,1,313.8,Khách có nguy cơ rời bỏ
+13485,233,1,454.24,Khách có nguy cơ rời bỏ
+13486,78,3,1122.41,Khách trung thành
+13487,58,3,575.4,Khách trung thành
+13488,17,13,8938.41,Khách VIP
+13489,105,4,449.52,Khách trung thành
+13491,52,10,1215.82,Khách trung thành
+13492,136,3,1269.84,Khách trung thành
+13493,275,2,498.63,Khách có nguy cơ rời bỏ
+13494,312,1,316.26000000000005,Khách có nguy cơ rời bỏ
+13495,8,5,2015.17,Khách trung thành
+13496,11,2,653.33,Khách mới / mua ít
+13497,283,2,321.05,Khách có nguy cơ rời bỏ
+13499,18,5,1159.11,Khách trung thành
+13500,23,3,1136.77,Khách trung thành
+13501,288,1,1340.32,Khách có nguy cơ rời bỏ
+13502,17,3,292.0,Khách mới / mua ít
+13503,71,1,216.85,Khách mới / mua ít
+13504,64,1,295.93,Khách mới / mua ít
+13505,73,4,3583.08,Khách trung thành
+13506,316,2,458.52,Khách có nguy cơ rời bỏ
+13507,3,4,2479.16,Khách trung thành
+13508,244,1,110.97,Khách có nguy cơ rời bỏ
+13509,9,6,964.72,Khách trung thành
+13510,1,4,1791.56,Khách trung thành
+13512,261,1,251.21,Khách có nguy cơ rời bỏ
+13513,127,1,205.1,Khách mới / mua ít
+13514,74,1,152.20000000000002,Khách mới / mua ít
+13515,73,4,891.12,Khách trung thành
+13516,21,3,1389.41,Khách trung thành
+13517,60,3,2128.42,Khách trung thành
+13518,86,1,627.16,Khách mới / mua ít
+13519,78,1,122.75,Khách mới / mua ít
+13520,59,6,2967.75,Khách trung thành
+13521,1,3,1070.47,Khách trung thành
+13522,30,1,125.80000000000001,Khách mới / mua ít
+13523,33,5,3799.88,Khách trung thành
+13524,41,5,680.1800000000001,Khách trung thành
+13525,15,2,628.78,Khách mới / mua ít
+13527,34,7,2218.61,Khách trung thành
+13529,79,2,307.76,Khách mới / mua ít
+13531,205,2,483.8,Khách có nguy cơ rời bỏ
+13532,34,1,210.31,Khách mới / mua ít
+13533,183,3,269.09,Khách có nguy cơ rời bỏ
+13534,2,25,5798.83,Khách VIP
+13536,1,7,3444.39,Khách VIP
+13538,43,7,1280.85,Khách trung thành
+13539,86,3,631.34,Khách trung thành
+13544,40,2,276.06,Khách mới / mua ít
+13546,12,3,621.09,Khách trung thành
+13548,96,2,678.16,Khách mới / mua ít
+13549,26,7,918.2,Khách trung thành
+13551,319,1,91.80000000000001,Khách có nguy cơ rời bỏ
+13552,66,12,3634.37,Khách VIP
+13555,74,4,4098.88,Khách trung thành
+13557,28,2,584.06,Khách mới / mua ít
+13558,6,4,594.52,Khách trung thành
+13560,7,1,171.42000000000002,Khách mới / mua ít
+13561,216,1,141.85999999999999,Khách có nguy cơ rời bỏ
+13562,82,3,1799.33,Khách trung thành
+13563,84,2,777.53,Khách mới / mua ít
+13564,354,2,1174.03,Khách có nguy cơ rời bỏ
+13565,19,2,240.22,Khách mới / mua ít
+13566,41,2,856.84,Khách trung thành
+13568,173,1,187.05,Khách có nguy cơ rời bỏ
+13569,17,2,337.12,Khách mới / mua ít
+13570,243,1,239.49,Khách có nguy cơ rời bỏ
+13571,13,12,2088.94,Khách VIP
+13572,206,1,1384.25,Khách có nguy cơ rời bỏ
+13573,50,2,290.25,Khách mới / mua ít
+13575,23,5,732.0699999999999,Khách trung thành
+13576,10,18,6717.34,Khách VIP
+13577,25,4,1659.6000000000001,Khách trung thành
+13579,15,2,467.04,Khách mới / mua ít
+13581,309,1,118.0,Khách có nguy cơ rời bỏ
+13583,156,1,781.03,Khách mới / mua ít
+13584,307,1,142.4,Khách có nguy cơ rời bỏ
+13587,64,1,347.0,Khách mới / mua ít
+13588,16,9,2451.17,Khách VIP
+13589,15,2,379.65,Khách mới / mua ít
+13590,11,6,1981.92,Khách trung thành
+13591,65,3,1117.13,Khách trung thành
+13592,36,4,247.95999999999998,Khách mới / mua ít
+13593,108,5,1965.0800000000002,Khách trung thành
+13594,53,1,396.97,Khách mới / mua ít
+13596,6,2,664.11,Khách mới / mua ít
+13598,47,1,147.29,Khách mới / mua ít
+13599,1,21,5110.14,Khách VIP
+13600,312,1,219.52,Khách có nguy cơ rời bỏ
+13601,45,2,693.32,Khách mới / mua ít
+13602,65,1,428.89,Khách mới / mua ít
+13603,26,1,164.34,Khách mới / mua ít
+13606,29,3,276.75,Khách mới / mua ít
+13607,40,1,675.51,Khách mới / mua ít
+13610,12,7,1065.88,Khách trung thành
+13611,89,3,1154.4,Khách trung thành
+13614,24,4,1585.46,Khách trung thành
+13615,319,1,399.99,Khách có nguy cơ rời bỏ
+13617,40,3,544.18,Khách trung thành
+13618,174,1,177.34,Khách có nguy cơ rời bỏ
+13621,117,1,213.85,Khách mới / mua ít
+13623,31,5,717.79,Khách trung thành
+13626,253,1,257.23,Khách có nguy cơ rời bỏ
+13627,59,5,1625.72,Khách trung thành
+13629,23,11,7792.36,Khách VIP
+13630,5,7,2031.78,Khách trung thành
+13631,100,11,3070.42,Khách VIP
+13632,25,5,2118.93,Khách trung thành
+13634,33,5,1547.3600000000001,Khách trung thành
+13635,68,1,1071.03,Khách mới / mua ít
+13636,37,5,949.12,Khách trung thành
+13637,52,3,803.05,Khách trung thành
+13638,16,1,122.64,Khách mới / mua ít
+13639,74,1,1033.34,Khách mới / mua ít
+13642,216,1,312.28,Khách có nguy cơ rời bỏ
+13643,31,3,519.44,Khách trung thành
+13644,16,4,2599.26,Khách trung thành
+13645,120,1,252.1,Khách mới / mua ít
+13647,10,4,1648.1200000000001,Khách trung thành
+13649,257,2,346.6,Khách có nguy cơ rời bỏ
+13650,17,6,1810.84,Khách trung thành
+13651,40,1,79.2,Khách mới / mua ít
+13652,46,3,1095.08,Khách trung thành
+13654,43,6,2707.33,Khách trung thành
+13655,114,2,932.97,Khách trung thành
+13656,165,2,379.65,Khách có nguy cơ rời bỏ
+13657,11,2,382.14,Khách mới / mua ít
+13658,10,5,2472.17,Khách trung thành
+13659,206,2,1563.0,Khách có nguy cơ rời bỏ
+13662,86,3,881.26,Khách trung thành
+13663,179,1,189.47,Khách có nguy cơ rời bỏ
+13666,60,3,84.65,Khách mới / mua ít
+13667,149,1,299.05,Khách mới / mua ít
+13668,3,21,6271.08,Khách VIP
+13669,51,2,218.55,Khách mới / mua ít
+13670,75,1,349.7,Khách mới / mua ít
+13672,301,2,186.39000000000001,Khách có nguy cơ rời bỏ
+13673,19,2,387.44,Khách mới / mua ít
+13675,151,2,486.82000000000005,Khách mới / mua ít
+13678,152,1,232.6,Khách mới / mua ít
+13680,1,3,2199.01,Khách trung thành
+13681,18,4,827.83,Khách trung thành
+13682,187,1,59.5,Khách có nguy cơ rời bỏ
+13684,286,1,62.13,Khách có nguy cơ rời bỏ
+13685,3,7,3119.44,Khách VIP
+13686,183,1,72.0,Khách có nguy cơ rời bỏ
+13689,63,1,910.0,Khách mới / mua ít
+13690,59,1,172.25,Khách mới / mua ít
+13692,25,3,1473.3700000000001,Khách trung thành
+13694,4,50,63601.38,Khách VIP
+13695,31,15,2504.13,Khách VIP
+13697,39,1,151.29999999999998,Khách mới / mua ít
+13699,155,1,308.58000000000004,Khách mới / mua ít
+13700,26,10,2248.63,Khách VIP
+13703,318,1,99.5,Khách có nguy cơ rời bỏ
+13704,5,9,2308.06,Khách VIP
+13705,8,3,711.86,Khách trung thành
+13706,303,1,330.79,Khách có nguy cơ rời bỏ
+13707,267,2,806.41,Khách có nguy cơ rời bỏ
+13708,271,1,283.33,Khách có nguy cơ rời bỏ
+13709,4,13,6274.85,Khách VIP
+13710,32,1,180.48,Khách mới / mua ít
+13711,219,2,252.06,Khách có nguy cơ rời bỏ
+13712,247,1,228.84,Khách có nguy cơ rời bỏ
+13715,281,5,1059.49,Khách có nguy cơ rời bỏ
+13716,269,1,138.28,Khách có nguy cơ rời bỏ
+13717,32,6,1432.26,Khách trung thành
+13718,246,2,306.55,Khách có nguy cơ rời bỏ
+13719,15,5,1041.68,Khách trung thành
+13720,117,4,799.9,Khách trung thành
+13721,36,1,524.14,Khách mới / mua ít
+13722,132,3,2375.41,Khách trung thành
+13723,217,1,199.85000000000002,Khách có nguy cơ rời bỏ
+13725,50,8,1967.36,Khách trung thành
+13726,39,2,1079.6599999999999,Khách trung thành
+13727,29,2,333.48,Khách mới / mua ít
+13728,37,6,1016.14,Khách trung thành
+13730,136,2,752.6,Khách mới / mua ít
+13731,219,2,610.59,Khách có nguy cơ rời bỏ
+13732,28,1,491.86,Khách mới / mua ít
+13735,25,4,2813.59,Khách trung thành
+13736,5,2,729.8,Khách mới / mua ít
+13737,200,1,339.59999999999997,Khách có nguy cơ rời bỏ
+13739,18,1,216.9,Khách mới / mua ít
+13740,241,1,350.75,Khách có nguy cơ rời bỏ
+13741,72,3,668.4300000000001,Khách trung thành
+13742,17,12,3107.87,Khách VIP
+13743,3,7,1341.6,Khách trung thành
+13744,95,2,1080.52,Khách trung thành
+13745,162,1,291.54,Khách có nguy cơ rời bỏ
+13747,374,1,79.6,Khách có nguy cơ rời bỏ
+13748,96,5,948.25,Khách trung thành
+13750,54,5,1647.26,Khách trung thành
+13751,288,1,296.25,Khách có nguy cơ rời bỏ
+13752,124,6,1175.38,Khách trung thành
+13753,288,1,741.26,Khách có nguy cơ rời bỏ
+13754,152,2,282.59999999999997,Khách mới / mua ít
+13755,4,9,2108.06,Khách VIP
+13756,2,14,5189.52,Khách VIP
+13758,12,7,3190.55,Khách VIP
+13759,33,2,659.4100000000001,Khách mới / mua ít
+13760,54,2,286.79,Khách mới / mua ít
+13761,50,2,1070.65,Khách trung thành
+13763,63,1,1714.96,Khách trung thành
+13764,71,3,1516.42,Khách trung thành
+13767,2,37,17187.91,Khách VIP
+13769,2,10,2796.51,Khách VIP
+13771,64,4,2634.45,Khách trung thành
+13772,34,3,1122.63,Khách trung thành
+13774,82,1,345.0,Khách mới / mua ít
+13777,1,33,25977.16,Khách VIP
+13778,103,1,178.7,Khách mới / mua ít
+13780,7,2,360.01,Khách mới / mua ít
+13781,251,1,127.84,Khách có nguy cơ rời bỏ
+13782,13,6,908.86,Khách trung thành
+13784,10,11,2462.79,Khách VIP
+13786,367,1,230.39999999999998,Khách có nguy cơ rời bỏ
+13787,76,2,309.04,Khách mới / mua ít
+13790,4,1,348.8,Khách mới / mua ít
+13791,128,2,1516.0,Khách trung thành
+13792,66,2,195.55,Khách mới / mua ít
+13798,1,57,36910.49,Khách VIP
+13799,117,2,688.86,Khách mới / mua ít
+13800,310,1,558.32,Khách có nguy cơ rời bỏ
+13801,67,1,324.8,Khách mới / mua ít
+13802,139,3,4179.42,Khách trung thành
+13803,255,1,277.07,Khách có nguy cơ rời bỏ
+13804,31,7,2588.39,Khách trung thành
+13805,52,2,924.6,Khách trung thành
+13806,64,1,256.38,Khách mới / mua ít
+13807,367,1,112.6,Khách có nguy cơ rời bỏ
+13808,6,5,1747.66,Khách trung thành
+13809,305,1,155.05,Khách có nguy cơ rời bỏ
+13810,29,2,827.51,Khách trung thành
+13811,184,2,519.75,Khách có nguy cơ rời bỏ
+13812,42,3,485.0,Khách mới / mua ít
+13813,40,4,1168.8600000000001,Khách trung thành
+13814,92,2,1562.12,Khách trung thành
+13815,22,4,3667.36,Khách trung thành
+13816,24,2,499.67,Khách mới / mua ít
+13817,29,2,328.98,Khách mới / mua ít
+13819,302,3,1140.35,Khách có nguy cơ rời bỏ
+13821,145,2,385.64,Khách mới / mua ít
+13822,6,2,632.0,Khách mới / mua ít
+13823,19,2,957.66,Khách trung thành
+13824,33,5,1698.94,Khách trung thành
+13826,176,1,189.5,Khách có nguy cơ rời bỏ
+13827,58,3,409.8,Khách mới / mua ít
+13828,22,1,209.49,Khách mới / mua ít
+13831,16,6,2198.45,Khách trung thành
+13832,19,1,52.199999999999996,Khách mới / mua ít
+13833,159,1,383.85,Khách mới / mua ít
+13835,25,4,834.57,Khách trung thành
+13837,212,2,266.59000000000003,Khách có nguy cơ rời bỏ
+13838,6,4,674.82,Khách trung thành
+13841,253,1,85.0,Khách có nguy cơ rời bỏ
+13842,59,9,3385.62,Khách VIP
+13844,11,1,361.62,Khách mới / mua ít
+13845,65,1,312.98,Khách mới / mua ít
+13846,25,3,865.0600000000001,Khách trung thành
+13848,92,3,1255.0,Khách trung thành
+13849,52,2,1537.95,Khách trung thành
+13850,129,1,1595.48,Khách mới / mua ít
+13851,96,3,2651.46,Khách trung thành
+13853,57,1,1090.14,Khách mới / mua ít
+13854,9,25,8079.82,Khách VIP
+13856,169,3,388.5,Khách có nguy cơ rời bỏ
+13858,57,1,216.17,Khách mới / mua ít
+13859,326,1,201.16,Khách có nguy cơ rời bỏ
+13860,1,5,1245.9,Khách trung thành
+13862,18,8,2209.36,Khách VIP
+13863,248,1,305.78,Khách có nguy cơ rời bỏ
+13865,58,4,501.56,Khách trung thành
+13866,74,1,145.67000000000002,Khách mới / mua ít
+13867,31,3,1005.09,Khách trung thành
+13868,7,2,3192.54,Khách trung thành
+13869,123,4,3083.65,Khách trung thành
+13870,2,8,2770.94,Khách VIP
+13871,23,13,6403.25,Khách VIP
+13873,120,3,389.6,Khách mới / mua ít
+13874,358,1,540.45,Khách có nguy cơ rời bỏ
+13875,54,5,1786.79,Khách trung thành
+13876,64,1,122.7,Khách mới / mua ít
+13877,86,1,117.24,Khách mới / mua ít
+13878,55,1,1271.57,Khách mới / mua ít
+13880,21,13,3219.77,Khách VIP
+13881,4,20,17057.52,Khách VIP
+13882,3,5,1131.28,Khách trung thành
+13883,11,5,2617.9,Khách trung thành
+13884,7,5,787.6,Khách trung thành
+13885,189,2,506.8,Khách có nguy cơ rời bỏ
+13886,71,1,243.56,Khách mới / mua ít
+13887,204,1,349.55,Khách có nguy cơ rời bỏ
+13888,120,2,595.67,Khách mới / mua ít
+13889,93,1,416.90000000000003,Khách mới / mua ít
+13890,1,10,1883.8100000000002,Khách VIP
+13892,27,4,632.97,Khách trung thành
+13893,298,1,821.1,Khách có nguy cơ rời bỏ
+13894,24,3,554.72,Khách trung thành
+13895,28,4,2593.07,Khách trung thành
+13897,50,1,311.16,Khách mới / mua ít
+13898,326,1,155.93,Khách có nguy cơ rời bỏ
+13899,16,2,388.52,Khách mới / mua ít
+13900,183,3,740.95,Khách có nguy cơ rời bỏ
+13901,72,5,2867.2,Khách trung thành
+13904,37,2,332.64,Khách mới / mua ít
+13908,80,4,2304.7,Khách trung thành
+13911,57,9,2580.91,Khách VIP
+13914,12,2,613.95,Khách mới / mua ít
+13917,50,2,272.04,Khách mới / mua ít
+13918,50,2,1212.8400000000001,Khách trung thành
+13919,59,2,338.31,Khách mới / mua ít
+13922,352,1,172.25,Khách có nguy cơ rời bỏ
+13923,54,1,351.13,Khách mới / mua ít
+13924,2,6,1804.1000000000001,Khách trung thành
+13925,93,4,616.65,Khách trung thành
+13926,23,1,223.85000000000002,Khách mới / mua ít
+13927,75,1,348.99,Khách mới / mua ít
+13928,11,4,464.57,Khách trung thành
+13929,169,2,842.65,Khách có nguy cơ rời bỏ
+13930,58,2,337.34,Khách mới / mua ít
+13931,96,2,1237.53,Khách trung thành
+13932,295,1,307.4,Khách có nguy cơ rời bỏ
+13933,109,2,608.7900000000001,Khách mới / mua ít
+13934,264,1,922.1,Khách có nguy cơ rời bỏ
+13936,180,1,361.28,Khách có nguy cơ rời bỏ
+13937,169,1,158.85,Khách có nguy cơ rời bỏ
+13938,35,1,71.66,Khách mới / mua ít
+13939,23,3,568.55,Khách trung thành
+13940,17,4,839.14,Khách trung thành
+13941,22,5,5112.96,Khách trung thành
+13946,79,3,561.5699999999999,Khách trung thành
+13947,65,1,90.6,Khách mới / mua ít
+13948,361,1,102.0,Khách có nguy cơ rời bỏ
+13949,3,6,2427.32,Khách trung thành
+13950,11,4,728.56,Khách trung thành
+13951,176,3,674.45,Khách có nguy cơ rời bỏ
+13952,218,2,3251.071,Khách trung thành
+13953,7,7,3515.68,Khách VIP
+13954,2,2,406.37,Khách mới / mua ít
+13955,154,2,322.96,Khách mới / mua ít
+13956,5,5,1019.27,Khách trung thành
+13959,79,3,594.04,Khách trung thành
+13960,21,2,230.22,Khách mới / mua ít
+13962,22,2,169.55,Khách mới / mua ít
+13963,308,4,664.54,Khách có nguy cơ rời bỏ
+13967,146,1,80.7,Khách mới / mua ít
+13969,7,18,8956.92,Khách VIP
+13971,19,8,2737.46,Khách VIP
+13972,71,2,190.25,Khách mới / mua ít
+13973,287,1,264.7,Khách có nguy cơ rời bỏ
+13974,49,1,413.59000000000003,Khách mới / mua ít
+13975,31,6,2457.94,Khách trung thành
+13976,207,1,357.98,Khách có nguy cơ rời bỏ
+13978,15,2,196.79000000000002,Khách mới / mua ít
+13979,73,1,869.87,Khách mới / mua ít
+13980,60,1,200.14,Khách mới / mua ít
+13982,39,4,1869.26,Khách trung thành
+13983,30,12,2603.43,Khách VIP
+13984,27,4,488.03,Khách trung thành
+13985,4,15,7030.43,Khách VIP
+13986,17,1,320.46,Khách mới / mua ít
+13988,20,6,4135.46,Khách VIP
+13989,66,2,1266.08,Khách trung thành
+13990,213,1,311.3,Khách có nguy cơ rời bỏ
+13991,12,6,851.88,Khách trung thành
+13992,30,1,76.8,Khách mới / mua ít
+13993,43,9,3466.36,Khách VIP
+13994,4,6,2274.14,Khách trung thành
+13995,15,5,1383.49,Khách trung thành
+13999,10,12,3901.81,Khách VIP
+14000,211,1,635.66,Khách có nguy cơ rời bỏ
+14001,46,3,2043.0800000000002,Khách trung thành
+14002,134,2,529.73,Khách mới / mua ít
+14004,43,7,4582.64,Khách VIP
+14005,10,5,2874.72,Khách trung thành
+14006,116,3,962.19,Khách trung thành
+14009,198,2,695.61,Khách có nguy cơ rời bỏ
+14012,278,1,328.8,Khách có nguy cơ rời bỏ
+14013,110,3,473.02,Khách mới / mua ít
+14014,77,1,505.18,Khách mới / mua ít
+14015,53,1,917.34,Khách mới / mua ít
+14016,162,4,4291.21,Khách trung thành
+14019,47,3,1408.86,Khách trung thành
+14020,17,2,642.8,Khách mới / mua ít
+14021,155,3,631.9,Khách trung thành
+14022,225,1,440.0,Khách có nguy cơ rời bỏ
+14023,7,2,584.07,Khách mới / mua ít
+14024,122,2,327.7,Khách mới / mua ít
+14027,61,1,104.82,Khách mới / mua ít
+14029,63,2,467.66,Khách mới / mua ít
+14030,18,8,2358.84,Khách VIP
+14031,7,17,14700.86,Khách VIP
+14032,2,11,2950.63,Khách VIP
+14034,22,3,509.09,Khách trung thành
+14035,29,5,1428.02,Khách trung thành
+14036,285,1,626.65,Khách có nguy cơ rời bỏ
+14037,176,2,147.20000000000002,Khách có nguy cơ rời bỏ
+14038,78,3,1560.38,Khách trung thành
+14039,33,1,152.2,Khách mới / mua ít
+14040,41,12,3560.32,Khách VIP
+14041,266,1,141.41,Khách có nguy cơ rời bỏ
+14044,27,4,646.42,Khách trung thành
+14045,109,4,1659.75,Khách trung thành
+14046,284,1,151.59,Khách có nguy cơ rời bỏ
+14047,9,5,1308.6100000000001,Khách trung thành
+14048,305,1,386.33,Khách có nguy cơ rời bỏ
+14049,17,4,5570.7699999999995,Khách trung thành
+14050,32,2,746.36,Khách mới / mua ít
+14051,1,23,15610.390000000001,Khách VIP
+14052,20,1,225.36,Khách mới / mua ít
+14053,124,2,260.25,Khách mới / mua ít
+14054,65,1,92.46,Khách mới / mua ít
+14055,106,1,725.6400000000001,Khách mới / mua ít
+14056,1,23,8103.43,Khách VIP
+14057,24,17,6141.099999999999,Khách VIP
+14059,267,1,183.6,Khách có nguy cơ rời bỏ
+14060,5,19,6135.38,Khách VIP
+14062,10,12,10464.85,Khách VIP
+14064,29,5,1326.84,Khách trung thành
+14066,267,1,152.55,Khách có nguy cơ rời bỏ
+14067,64,2,374.7,Khách mới / mua ít
+14068,320,1,265.85,Khách có nguy cơ rời bỏ
+14071,4,8,1291.34,Khách trung thành
+14073,32,1,139.54,Khách mới / mua ít
+14075,5,3,942.26,Khách trung thành
+14076,129,1,118.67,Khách mới / mua ít
+14077,41,5,499.41999999999996,Khách trung thành
+14078,102,6,1049.37,Khách trung thành
+14079,125,1,375.1,Khách mới / mua ít
+14080,33,1,45.599999999999994,Khách mới / mua ít
+14081,302,2,901.72,Khách có nguy cơ rời bỏ
+14082,365,1,182.25,Khách có nguy cơ rời bỏ
+14083,4,9,1002.9,Khách trung thành
+14085,2,18,4421.29,Khách VIP
+14087,3,1,191.47,Khách mới / mua ít
+14088,10,13,50415.49,Khách VIP
+14089,57,1,158.75,Khách mới / mua ít
+14090,325,1,76.32000000000001,Khách có nguy cơ rời bỏ
+14092,8,14,4076.91,Khách VIP
+14093,12,1,433.86,Khách mới / mua ít
+14096,4,17,53258.43,Khách VIP
+14098,37,1,147.35,Khách mới / mua ít
+14099,16,11,3101.2200000000003,Khách VIP
+14100,138,1,191.95000000000002,Khách mới / mua ít
+14101,74,6,5976.79,Khách VIP
+14102,5,5,1073.78,Khách trung thành
+14104,155,2,216.20999999999998,Khách mới / mua ít
+14105,239,1,1266.23,Khách có nguy cơ rời bỏ
+14107,52,7,2703.23,Khách trung thành
+14108,31,2,597.91,Khách mới / mua ít
+14109,73,1,80.2,Khách mới / mua ít
+14110,4,12,5669.65,Khách VIP
+14111,14,4,692.85,Khách trung thành
+14112,23,6,2816.35,Khách trung thành
+14113,4,4,1814.92,Khách trung thành
+14114,274,2,386.53,Khách có nguy cơ rời bỏ
+14116,20,5,1382.74,Khách trung thành
+14117,144,1,90.0,Khách mới / mua ít
+14121,4,4,2780.15,Khách trung thành
+14124,84,1,419.58000000000004,Khách mới / mua ít
+14125,11,3,2720.63,Khách trung thành
+14126,8,3,643.6300000000001,Khách trung thành
+14127,123,3,709.71,Khách trung thành
+14128,61,2,637.5,Khách mới / mua ít
+14129,2,5,1123.8600000000001,Khách trung thành
+14130,319,1,480.91,Khách có nguy cơ rời bỏ
+14132,2,11,3586.0299999999997,Khách VIP
+14133,130,3,605.64,Khách trung thành
+14135,2,15,4690.31,Khách VIP
+14138,2,2,965.8800000000001,Khách trung thành
+14139,46,1,415.82,Khách mới / mua ít
+14140,4,2,920.05,Khách trung thành
+14141,3,4,915.13,Khách trung thành
+14142,373,1,311.81,Khách có nguy cơ rời bỏ
+14143,134,1,115.8,Khách mới / mua ít
+14145,47,4,3148.2,Khách trung thành
+14146,9,4,2949.57,Khách trung thành
+14147,78,2,468.4,Khách mới / mua ít
+14148,234,1,157.2,Khách có nguy cơ rời bỏ
+14149,221,1,267.08,Khách có nguy cơ rời bỏ
+14150,36,2,658.64,Khách mới / mua ít
+14152,75,2,621.29,Khách mới / mua ít
+14154,239,2,1345.62,Khách có nguy cơ rời bỏ
+14155,266,1,118.75,Khách có nguy cơ rời bỏ
+14156,10,54,113866.28,Khách VIP
+14157,20,2,424.89000000000004,Khách mới / mua ít
+14158,40,1,507.66,Khách mới / mua ít
+14159,20,11,4623.73,Khách VIP
+14161,216,3,1097.6200000000001,Khách có nguy cơ rời bỏ
+14162,174,2,289.36,Khách có nguy cơ rời bỏ
+14163,87,4,2445.91,Khách trung thành
+14164,71,2,1631.77,Khách trung thành
+14165,276,1,120.44,Khách có nguy cơ rời bỏ
+14167,39,4,562.59,Khách trung thành
+14171,98,1,363.79,Khách mới / mua ít
+14173,11,4,450.84,Khách trung thành
+14174,33,1,134.46,Khách mới / mua ít
+14175,60,3,3182.6,Khách trung thành
+14176,297,4,576.9000000000001,Khách có nguy cơ rời bỏ
+14177,86,4,549.46,Khách trung thành
+14178,9,7,1580.26,Khách trung thành
+14179,41,2,701.57,Khách mới / mua ít
+14180,11,25,4647.12,Khách VIP
+14184,67,1,452.89,Khách mới / mua ít
+14185,331,1,197.65,Khách có nguy cơ rời bỏ
+14188,31,6,2054.36,Khách trung thành
+14189,2,15,4627.88,Khách VIP
+14191,2,13,4668.86,Khách VIP
+14193,68,2,853.39,Khách trung thành
+14194,5,21,11285.92,Khách VIP
+14195,202,2,1012.0,Khách có nguy cơ rời bỏ
+14196,107,1,335.52,Khách mới / mua ít
+14198,18,4,701.4,Khách trung thành
+14199,218,1,185.39999999999998,Khách có nguy cơ rời bỏ
+14201,60,7,717.74,Khách trung thành
+14204,2,1,150.61,Khách mới / mua ít
+14205,17,2,466.7,Khách mới / mua ít
+14206,239,1,328.15999999999997,Khách có nguy cơ rời bỏ
+14208,95,1,151.74,Khách mới / mua ít
+14209,11,6,2073.43,Khách trung thành
+14210,106,6,1905.8400000000001,Khách trung thành
+14211,53,9,2241.1,Khách VIP
+14212,90,1,1070.48,Khách mới / mua ít
+14214,31,5,1004.38,Khách trung thành
+14215,12,6,1789.72,Khách trung thành
+14216,3,4,1839.3,Khách trung thành
+14217,2,17,1965.03,Khách VIP
+14218,43,1,169.48000000000002,Khách mới / mua ít
+14219,4,1,89.94,Khách mới / mua ít
+14220,247,2,632.4,Khách có nguy cơ rời bỏ
+14221,42,9,3432.8,Khách VIP
+14222,177,1,683.17,Khách có nguy cơ rời bỏ
+14223,92,3,975.23,Khách trung thành
+14224,110,4,1009.73,Khách trung thành
+14226,29,5,2214.79,Khách trung thành
+14227,26,10,3335.06,Khách VIP
+14229,52,3,1532.2,Khách trung thành
+14231,184,3,827.96,Khách có nguy cơ rời bỏ
+14232,43,5,2048.07,Khách trung thành
+14233,49,4,1462.72,Khách trung thành
+14234,22,4,754.12,Khách trung thành
+14235,75,5,3093.86,Khách trung thành
+14236,81,2,490.86,Khách mới / mua ít
+14237,373,1,161.0,Khách có nguy cơ rời bỏ
+14238,326,1,146.85,Khách có nguy cơ rời bỏ
+14239,43,11,2380.85,Khách VIP
+14240,30,2,890.34,Khách trung thành
+14241,184,1,213.70000000000002,Khách có nguy cơ rời bỏ
+14242,235,2,280.55,Khách có nguy cơ rời bỏ
+14243,9,10,2562.27,Khách VIP
+14245,220,2,1693.45,Khách có nguy cơ rời bỏ
+14246,111,3,1474.06,Khách trung thành
+14247,278,1,136.76999999999998,Khách có nguy cơ rời bỏ
+14248,318,1,302.58,Khách có nguy cơ rời bỏ
+14250,7,3,1904.05,Khách trung thành
+14251,2,5,2879.7000000000003,Khách trung thành
+14256,260,2,935.0600000000001,Khách có nguy cơ rời bỏ
+14257,64,5,3099.7200000000003,Khách trung thành
+14258,9,9,12669.98,Khách VIP
+14259,142,1,120.0,Khách mới / mua ít
+14261,51,2,1163.45,Khách trung thành
+14262,8,8,2618.23,Khách VIP
+14264,155,2,333.97,Khách mới / mua ít
+14265,109,2,530.18,Khách mới / mua ít
+14267,163,3,1312.24,Khách trung thành
+14270,332,1,492.65000000000003,Khách có nguy cơ rời bỏ
+14271,226,1,112.32,Khách có nguy cơ rời bỏ
+14272,74,2,437.96,Khách mới / mua ít
+14273,51,4,559.97,Khách trung thành
+14276,99,3,1058.99,Khách trung thành
+14277,15,3,3892.8,Khách trung thành
+14280,197,1,134.04,Khách có nguy cơ rời bỏ
+14282,3,15,3701.44,Khách VIP
+14284,31,2,595.25,Khách mới / mua ít
+14285,21,4,1910.01,Khách trung thành
+14286,24,3,4613.51,Khách trung thành
+14287,8,3,156.23000000000002,Khách mới / mua ít
+14288,213,1,426.6,Khách có nguy cơ rời bỏ
+14289,9,6,911.26,Khách trung thành
+14290,11,5,2314.65,Khách trung thành
+14291,2,11,3883.25,Khách VIP
+14292,8,9,4871.93,Khách VIP
+14293,3,4,1046.56,Khách trung thành
+14295,40,1,166.20000000000002,Khách mới / mua ít
+14297,18,4,1290.48,Khách trung thành
+14298,8,44,51527.3,Khách VIP
+14299,8,9,3899.27,Khách VIP
+14300,19,1,43.2,Khách mới / mua ít
+14301,117,1,640.14,Khách mới / mua ít
+14304,223,1,383.45,Khách có nguy cơ rời bỏ
+14305,71,3,1841.26,Khách trung thành
+14306,51,2,2093.32,Khách trung thành
+14307,89,6,2995.72,Khách trung thành
+14309,8,9,2352.53,Khách VIP
+14311,243,1,247.36,Khách có nguy cơ rời bỏ
+14312,47,6,1611.59,Khách trung thành
+14314,107,1,120.0,Khách mới / mua ít
+14315,45,6,2481.13,Khách trung thành
+14317,65,1,508.58000000000004,Khách mới / mua ít
+14320,207,2,382.51,Khách có nguy cơ rời bỏ
+14321,11,5,1530.75,Khách trung thành
+14323,115,2,587.36,Khách mới / mua ít
+14326,242,1,166.85,Khách có nguy cơ rời bỏ
+14327,163,1,311.65,Khách có nguy cơ rời bỏ
+14329,17,7,4947.34,Khách VIP
+14331,124,2,462.65999999999997,Khách mới / mua ít
+14332,23,3,840.21,Khách trung thành
+14333,68,1,402.7,Khách mới / mua ít
+14334,17,8,2539.46,Khách VIP
+14335,16,2,454.86,Khách mới / mua ít
+14336,17,4,1614.91,Khách trung thành
+14338,161,2,588.22,Khách mới / mua ít
+14339,243,1,299.56,Khách có nguy cơ rời bỏ
+14340,219,1,134.7,Khách có nguy cơ rời bỏ
+14341,45,8,2151.08,Khách trung thành
+14342,21,4,668.5600000000001,Khách trung thành
+14344,127,8,889.9300000000001,Khách trung thành
+14345,39,1,108.97999999999999,Khách mới / mua ít
+14346,121,2,1021.58,Khách trung thành
+14348,260,1,409.57,Khách có nguy cơ rời bỏ
+14349,10,1,133.5,Khách mới / mua ít
+14350,274,1,265.05,Khách có nguy cơ rời bỏ
+14351,165,1,51.0,Khách có nguy cơ rời bỏ
+14352,157,4,1078.96,Khách trung thành
+14353,215,1,90.6,Khách có nguy cơ rời bỏ
+14354,6,2,163.62,Khách mới / mua ít
+14355,366,1,174.4,Khách có nguy cơ rời bỏ
+14356,80,2,683.89,Khách mới / mua ít
+14357,43,1,225.12,Khách mới / mua ít
+14359,19,3,897.18,Khách trung thành
+14360,32,4,2118.03,Khách trung thành
+14362,22,1,151.5,Khách mới / mua ít
+14364,109,8,3717.35,Khách VIP
+14367,8,16,9147.42,Khách VIP
+14368,320,1,155.0,Khách có nguy cơ rời bỏ
+14371,295,1,100.5,Khách có nguy cơ rời bỏ
+14373,358,1,76.55,Khách có nguy cơ rời bỏ
+14375,185,1,235.56,Khách có nguy cơ rời bỏ
+14377,191,2,617.05,Khách có nguy cơ rời bỏ
+14379,44,2,348.1,Khách mới / mua ít
+14381,52,1,202.68,Khách mới / mua ít
+14382,26,1,615.49,Khách mới / mua ít
+14383,38,3,1247.69,Khách trung thành
+14385,9,3,202.11,Khách mới / mua ít
+14386,297,1,142.4,Khách có nguy cơ rời bỏ
+14387,33,3,1727.6,Khách trung thành
+14388,10,8,3185.9900000000002,Khách VIP
+14389,65,2,1043.46,Khách trung thành
+14390,10,9,4604.37,Khách VIP
+14393,218,1,67.95,Khách có nguy cơ rời bỏ
+14395,2,9,3454.06,Khách VIP
+14396,65,2,487.99,Khách mới / mua ít
+14397,3,19,2612.96,Khách VIP
+14400,149,1,559.7,Khách mới / mua ít
+14401,4,13,4051.48,Khách VIP
+14403,130,4,1426.31,Khách trung thành
+14404,34,6,1409.72,Khách trung thành
+14406,119,1,156.75,Khách mới / mua ít
+14407,107,5,2113.03,Khách trung thành
+14408,11,7,2599.03,Khách trung thành
+14409,71,5,1908.25,Khách trung thành
+14410,92,9,992.23,Khách trung thành
+14411,311,1,1063.0,Khách có nguy cơ rời bỏ
+14412,43,2,770.03,Khách mới / mua ít
+14413,362,1,121.05,Khách có nguy cơ rời bỏ
+14414,92,7,1496.98,Khách trung thành
+14415,1,13,5834.52,Khách VIP
+14416,22,2,490.22,Khách mới / mua ít
+14418,4,3,1937.25,Khách trung thành
+14419,11,6,1051.79,Khách trung thành
+14420,99,1,387.52,Khách mới / mua ít
+14421,57,2,813.11,Khách mới / mua ít
+14422,1,6,4263.64,Khách VIP
+14423,218,1,265.2,Khách có nguy cơ rời bỏ
+14424,18,1,322.08,Khách mới / mua ít
+14426,24,10,4050.73,Khách VIP
+14427,50,2,363.34000000000003,Khách mới / mua ít
+14428,7,5,1224.06,Khách trung thành
+14431,303,1,470.36,Khách có nguy cơ rời bỏ
+14432,10,6,2248.5,Khách trung thành
+14434,22,6,1372.8,Khách trung thành
+14436,99,1,89.06,Khách mới / mua ít
+14437,366,1,63.0,Khách có nguy cơ rời bỏ
+14438,306,1,131.9,Khách có nguy cơ rời bỏ
+14439,320,1,2661.24,Khách có nguy cơ rời bỏ
+14440,8,5,2357.6800000000003,Khách trung thành
+14441,1,4,1696.24,Khách trung thành
+14442,205,2,1589.82,Khách có nguy cơ rời bỏ
+14443,54,4,1420.2,Khách trung thành
+14446,1,4,1005.55,Khách trung thành
+14447,19,5,1163.23,Khách trung thành
+14448,9,2,375.35,Khách mới / mua ít
+14449,19,4,885.8,Khách trung thành
+14450,181,3,483.25,Khách có nguy cơ rời bỏ
+14451,60,2,643.9,Khách mới / mua ít
+14452,11,2,259.05,Khách mới / mua ít
+14453,190,1,119.93,Khách có nguy cơ rời bỏ
+14456,5,9,3003.32,Khách VIP
+14457,311,1,113.64,Khách có nguy cơ rời bỏ
+14459,155,1,1837.92,Khách mới / mua ít
+14460,110,3,434.34,Khách mới / mua ít
+14461,148,3,2102.67,Khách trung thành
+14462,66,11,1975.57,Khách VIP
+14463,98,3,529.62,Khách mới / mua ít
+14465,247,3,1038.44,Khách có nguy cơ rời bỏ
+14466,29,7,2272.4,Khách trung thành
+14467,18,4,596.26,Khách trung thành
+14470,12,2,461.19,Khách mới / mua ít
+14472,104,8,1852.67,Khách trung thành
+14473,74,2,234.34000000000003,Khách mới / mua ít
+14474,46,1,547.66,Khách mới / mua ít
+14475,72,3,925.85,Khách trung thành
+14476,257,1,193.0,Khách có nguy cơ rời bỏ
+14477,20,4,1309.6,Khách trung thành
+14479,254,2,316.25,Khách có nguy cơ rời bỏ
+14480,11,1,279.05,Khách mới / mua ít
+14481,165,2,636.51,Khách có nguy cơ rời bỏ
+14482,18,6,2022.81,Khách trung thành
+14483,282,1,137.1,Khách có nguy cơ rời bỏ
+14484,50,1,321.92,Khách mới / mua ít
+14485,39,1,162.8,Khách mới / mua ít
+14487,27,6,1165.48,Khách trung thành
+14488,68,1,1064.28,Khách mới / mua ít
+14489,207,1,463.38,Khách có nguy cơ rời bỏ
+14491,175,2,340.93,Khách có nguy cơ rời bỏ
+14493,7,5,2368.2400000000002,Khách trung thành
+14494,26,1,139.56,Khách mới / mua ít
+14495,51,2,123.8,Khách mới / mua ít
+14496,312,2,538.8100000000001,Khách có nguy cơ rời bỏ
+14497,309,1,475.37,Khách có nguy cơ rời bỏ
+14498,43,5,1957.32,Khách trung thành
+14499,26,3,808.44,Khách trung thành
+14500,88,3,356.85,Khách mới / mua ít
+14501,184,2,221.21,Khách có nguy cơ rời bỏ
+14502,20,10,2313.44,Khách VIP
+14503,3,6,3543.26,Khách trung thành
+14504,47,4,673.26,Khách trung thành
+14505,17,8,5859.43,Khách VIP
+14506,17,5,1960.65,Khách trung thành
+14507,24,6,1352.88,Khách trung thành
+14508,22,2,268.05,Khách mới / mua ít
+14511,11,5,1267.4099999999999,Khách trung thành
+14512,188,2,275.28,Khách có nguy cơ rời bỏ
+14513,101,3,438.49,Khách mới / mua ít
+14514,61,3,990.2,Khách trung thành
+14515,18,6,2076.89,Khách trung thành
+14517,33,2,330.45,Khách mới / mua ít
+14518,64,1,174.37,Khách mới / mua ít
+14520,2,2,270.6,Khách mới / mua ít
+14522,24,4,974.54,Khách trung thành
+14523,108,1,241.09,Khách mới / mua ít
+14524,32,9,1843.83,Khách VIP
+14525,20,9,4194.72,Khách VIP
+14527,3,55,8496.18,Khách VIP
+14528,37,1,364.21999999999997,Khách mới / mua ít
+14529,60,3,578.61,Khách trung thành
+14530,26,6,2862.11,Khách trung thành
+14532,236,4,932.85,Khách có nguy cơ rời bỏ
+14533,25,7,1812.6200000000001,Khách trung thành
+14534,3,18,4141.15,Khách VIP
+14535,60,3,2854.84,Khách trung thành
+14536,260,1,170.95,Khách có nguy cơ rời bỏ
+14537,58,1,355.56,Khách mới / mua ít
+14538,65,2,388.25,Khách mới / mua ít
+14539,16,2,537.48,Khách mới / mua ít
+14540,10,3,952.66,Khách trung thành
+14541,59,8,1453.35,Khách trung thành
+14542,186,1,103.25,Khách có nguy cơ rời bỏ
+14543,29,16,3545.08,Khách VIP
+14544,24,2,2004.3,Khách trung thành
+14546,5,5,2549.58,Khách trung thành
+14547,4,8,3974.75,Khách VIP
+14548,151,2,652.8,Khách mới / mua ít
+14549,311,1,289.24,Khách có nguy cơ rời bỏ
+14550,11,2,757.37,Khách mới / mua ít
+14551,18,2,186.23,Khách mới / mua ít
+14552,152,1,164.22,Khách mới / mua ít
+14553,19,5,859.27,Khách trung thành
+14554,10,4,2279.4900000000002,Khách trung thành
+14555,57,2,312.54,Khách mới / mua ít
+14560,7,21,2184.13,Khách VIP
+14561,76,3,1080.76,Khách trung thành
+14562,4,18,4791.02,Khách VIP
+14565,96,4,2934.27,Khách trung thành
+14566,111,1,1432.0,Khách mới / mua ít
+14567,57,2,1530.3600000000001,Khách trung thành
+14569,1,1,227.39,Khách mới / mua ít
+14570,281,2,217.21,Khách có nguy cơ rời bỏ
+14572,3,7,2791.79,Khách VIP
+14573,180,9,1599.97,Khách trung thành
+14576,372,1,35.400000000000006,Khách có nguy cơ rời bỏ
+14577,13,4,859.71,Khách trung thành
+14578,3,1,168.63,Khách mới / mua ít
+14581,17,1,138.6,Khách mới / mua ít
+14582,41,1,114.11,Khách mới / mua ít
+14583,6,5,986.96,Khách trung thành
+14584,169,4,969.26,Khách trung thành
+14585,50,1,157.05,Khách mới / mua ít
+14586,277,1,134.16,Khách có nguy cơ rời bỏ
+14587,19,9,1580.29,Khách trung thành
+14589,372,1,39.75,Khách có nguy cơ rời bỏ
+14591,15,4,1320.21,Khách trung thành
+14592,35,3,557.94,Khách trung thành
+14593,22,3,617.15,Khách trung thành
+14594,7,2,363.33,Khách mới / mua ít
+14595,20,6,1740.6,Khách trung thành
+14597,11,2,866.24,Khách trung thành
+14598,44,1,221.97,Khách mới / mua ít
+14600,306,1,393.33000000000004,Khách có nguy cơ rời bỏ
+14601,11,1,213.96,Khách mới / mua ít
+14603,275,1,660.0,Khách có nguy cơ rời bỏ
+14606,1,90,11738.85,Khách VIP
+14607,16,11,9901.1,Khách VIP
+14608,4,4,1785.15,Khách trung thành
+14609,72,4,601.56,Khách trung thành
+14616,243,3,406.08000000000004,Khách có nguy cơ rời bỏ
+14618,9,3,553.44,Khách trung thành
+14619,246,1,394.44,Khách có nguy cơ rời bỏ
+14620,206,2,412.78000000000003,Khách có nguy cơ rời bỏ
+14621,1,5,1788.3600000000001,Khách trung thành
+14622,185,1,320.58000000000004,Khách có nguy cơ rời bỏ
+14623,32,5,862.12,Khách trung thành
+14624,57,2,225.85,Khách mới / mua ít
+14625,196,2,899.63,Khách có nguy cơ rời bỏ
+14626,24,4,2776.27,Khách trung thành
+14628,91,2,671.96,Khách mới / mua ít
+14629,4,2,955.26,Khách trung thành
+14631,51,3,1006.98,Khách trung thành
+14632,263,1,114.56,Khách có nguy cơ rời bỏ
+14633,266,1,344.90000000000003,Khách có nguy cơ rời bỏ
+14636,36,2,609.85,Khách mới / mua ít
+14638,51,1,443.6,Khách mới / mua ít
+14639,52,6,2956.59,Khách trung thành
+14640,24,6,2031.15,Khách trung thành
+14641,22,1,110.46,Khách mới / mua ít
+14642,59,1,96.12,Khách mới / mua ít
+14643,170,2,693.8100000000001,Khách có nguy cơ rời bỏ
+14644,68,2,830.76,Khách mới / mua ít
+14645,157,2,597.09,Khách mới / mua ít
+14646,2,72,278778.02,Khách VIP
+14647,201,1,236.04000000000002,Khách có nguy cơ rời bỏ
+14649,5,4,1402.59,Khách trung thành
+14651,67,2,653.75,Khách mới / mua ít
+14652,77,1,114.18,Khách mới / mua ít
+14653,1,7,1916.7,Khách trung thành
+14655,8,4,1932.23,Khách trung thành
+14656,169,2,291.05,Khách có nguy cơ rời bỏ
+14657,18,4,838.27,Khách trung thành
+14658,5,2,247.15,Khách mới / mua ít
+14659,9,9,2510.03,Khách VIP
+14660,87,2,285.74,Khách mới / mua ít
+14661,27,1,107.95,Khách mới / mua ít
+14662,29,4,741.37,Khách trung thành
+14664,20,2,636.24,Khách mới / mua ít
+14665,61,5,1259.23,Khách trung thành
+14666,24,1,179.95,Khách mới / mua ít
+14667,11,25,9164.84,Khách VIP
+14669,242,3,1259.24,Khách có nguy cơ rời bỏ
+14670,280,2,392.86,Khách có nguy cơ rời bỏ
+14672,235,2,765.55,Khách có nguy cơ rời bỏ
+14673,3,5,1736.4,Khách trung thành
+14675,16,1,596.36,Khách mới / mua ít
+14676,31,6,2548.2400000000002,Khách trung thành
+14680,25,16,28285.41,Khách VIP
+14681,71,3,498.95,Khách mới / mua ít
+14682,188,2,52.0,Khách có nguy cơ rời bỏ
+14684,26,5,1201.51,Khách trung thành
+14687,107,1,628.38,Khách mới / mua ít
+14688,8,21,5516.65,Khách VIP
+14689,209,1,112.8,Khách có nguy cơ rời bỏ
+14690,44,2,355.05,Khách mới / mua ít
+14691,31,5,2114.33,Khách trung thành
+14692,137,4,591.55,Khách trung thành
+14693,265,1,172.9,Khách có nguy cơ rời bỏ
+14696,4,7,2078.95,Khách trung thành
+14697,218,2,188.60999999999999,Khách có nguy cơ rời bỏ
+14698,2,5,1217.27,Khách trung thành
+14699,214,1,109.13000000000001,Khách có nguy cơ rời bỏ
+14700,32,3,2195.1,Khách trung thành
+14701,11,9,2510.9900000000002,Khách VIP
+14702,1,17,3251.79,Khách VIP
+14703,15,1,318.17,Khách mới / mua ít
+14704,20,7,1461.6200000000001,Khách trung thành
+14705,199,1,179.0,Khách có nguy cơ rời bỏ
+14708,3,3,1096.6699999999998,Khách trung thành
+14709,15,13,4921.04,Khách VIP
+14710,14,4,599.48,Khách trung thành
+14711,10,11,2809.02,Khách VIP
+14712,29,3,917.07,Khách trung thành
+14713,9,11,2662.2,Khách VIP
+14714,24,1,160.19,Khách mới / mua ít
+14715,25,4,867.38,Khách trung thành
+14716,43,2,307.51,Khách mới / mua ít
+14719,2,5,1581.84,Khách trung thành
+14720,6,3,663.81,Khách trung thành
+14722,147,1,180.42000000000002,Khách mới / mua ít
+14723,10,6,1120.66,Khách trung thành
+14725,25,1,655.58,Khách mới / mua ít
+14727,274,1,268.58,Khách có nguy cơ rời bỏ
+14729,374,1,313.49,Khách có nguy cơ rời bỏ
+14730,1,8,1897.57,Khách trung thành
+14731,47,3,380.02,Khách mới / mua ít
+14732,8,8,2692.59,Khách VIP
+14733,16,12,9585.91,Khách VIP
+14735,4,31,5815.19,Khách VIP
+14737,4,3,1164.55,Khách trung thành
+14738,43,7,1289.94,Khách trung thành
+14739,4,7,3902.28,Khách VIP
+14740,197,3,1448.21,Khách trung thành
+14741,12,6,1400.34,Khách trung thành
+14744,16,7,1088.53,Khách trung thành
+14745,113,5,1220.26,Khách trung thành
+14747,249,1,294.3,Khách có nguy cơ rời bỏ
+14748,29,5,1415.75,Khách trung thành
+14752,44,1,389.64,Khách mới / mua ít
+14753,87,1,563.15,Khách mới / mua ít
+14754,45,2,638.05,Khách mới / mua ít
+14755,10,11,4970.33,Khách VIP
+14756,15,1,738.96,Khách mới / mua ít
+14757,75,1,420.5,Khách mới / mua ít
+14758,145,4,1484.06,Khách trung thành
+14759,5,3,1625.97,Khách trung thành
+14760,297,1,53.8,Khách có nguy cơ rời bỏ
+14761,59,2,255.9,Khách mới / mua ít
+14762,264,1,300.52,Khách có nguy cơ rời bỏ
+14764,47,1,278.3,Khách mới / mua ít
+14765,29,3,254.11,Khách mới / mua ít
+14766,8,6,2473.37,Khách trung thành
+14768,17,2,139.5,Khách mới / mua ít
+14769,3,8,10404.83,Khách VIP
+14770,232,2,876.42,Khách có nguy cơ rời bỏ
+14772,112,1,139.26,Khách mới / mua ít
+14775,58,3,1011.9,Khách trung thành
+14776,51,11,2208.06,Khách VIP
+14778,127,2,730.86,Khách mới / mua ít
+14779,281,3,386.15,Khách có nguy cơ rời bỏ
+14780,55,2,447.68,Khách mới / mua ít
+14782,320,1,200.10000000000002,Khách có nguy cơ rời bỏ
+14784,26,2,289.99,Khách mới / mua ít
+14785,10,2,77.4,Khách mới / mua ít
+14788,7,2,679.4399999999999,Khách mới / mua ít
+14789,29,1,197.64,Khách mới / mua ít
+14790,17,4,745.06,Khách trung thành
+14792,64,1,6.2,Khách mới / mua ít
+14793,21,1,228.99,Khách mới / mua ít
+14794,3,7,1319.91,Khách trung thành
+14795,166,1,131.45000000000002,Khách có nguy cơ rời bỏ
+14796,1,17,7913.08,Khách VIP
+14798,53,3,173.74,Khách mới / mua ít
+14799,51,1,157.7,Khách mới / mua ít
+14800,48,12,4327.64,Khách VIP
+14801,61,1,189.34,Khách mới / mua ít
+14803,162,3,845.55,Khách trung thành
+14804,9,1,353.27,Khách mới / mua ít
+14805,15,4,546.4,Khách trung thành
+14806,75,1,193.39000000000001,Khách mới / mua ít
+14808,40,8,2557.5,Khách VIP
+14810,41,11,2085.33,Khách VIP
+14813,370,2,152.88,Khách có nguy cơ rời bỏ
+14815,37,2,778.5,Khách mới / mua ít
+14816,197,1,271.85,Khách có nguy cơ rời bỏ
+14817,200,2,1010.34,Khách có nguy cơ rời bỏ
+14818,74,3,657.8,Khách trung thành
+14819,64,2,272.07,Khách mới / mua ít
+14820,21,4,507.29,Khách trung thành
+14821,367,1,48.800000000000004,Khách có nguy cơ rời bỏ
+14823,180,3,321.43,Khách có nguy cơ rời bỏ
+14824,10,4,1127.71,Khách trung thành
+14825,4,12,2221.01,Khách VIP
+14828,197,3,2139.76,Khách trung thành
+14829,29,4,697.55,Khách trung thành
+14830,53,1,188.03,Khách mới / mua ít
+14834,18,6,1720.3,Khách trung thành
+14836,10,3,102.44999999999999,Khách mới / mua ít
+14837,90,4,1649.5,Khách trung thành
+14840,268,1,62.85,Khách có nguy cơ rời bỏ
+14841,53,6,3295.76,Khách trung thành
+14842,44,4,2516.94,Khách trung thành
+14844,64,4,3189.81,Khách trung thành
+14847,149,1,309.4,Khách mới / mua ít
+14849,22,25,7921.18,Khách VIP
+14850,312,1,325.75,Khách có nguy cơ rời bỏ
+14851,23,2,511.35,Khách mới / mua ít
+14852,58,6,2836.69,Khách trung thành
+14853,24,2,475.8,Khách mới / mua ít
+14854,78,7,2740.03,Khách trung thành
+14855,119,2,645.65,Khách mới / mua ít
+14856,36,3,1290.53,Khách trung thành
+14857,60,2,1173.12,Khách trung thành
+14859,13,4,1353.74,Khách trung thành
+14860,19,1,170.32,Khách mới / mua ít
+14861,52,1,125.79,Khách mới / mua ít
+14862,26,2,841.1999999999999,Khách trung thành
+14863,29,1,266.76,Khách mới / mua ít
+14865,7,2,52.2,Khách mới / mua ít
+14866,11,11,14174.84,Khách VIP
+14867,186,3,710.28,Khách có nguy cơ rời bỏ
+14868,3,8,2953.59,Khách VIP
+14869,9,2,721.45,Khách mới / mua ít
+14870,262,1,327.25,Khách có nguy cơ rời bỏ
+14871,3,4,501.28000000000003,Khách trung thành
+14873,210,1,519.68,Khách có nguy cơ rời bỏ
+14875,108,2,1465.3200000000002,Khách trung thành
+14878,13,9,1476.09,Khách trung thành
+14880,77,3,690.59,Khách trung thành
+14881,20,1,255.4,Khách mới / mua ít
+14882,27,2,589.7,Khách mới / mua ít
+14883,19,6,761.59,Khách trung thành
+14885,132,1,765.3199999999999,Khách mới / mua ít
+14886,253,1,364.8,Khách có nguy cơ rời bỏ
+14887,79,1,1862.0,Khách trung thành
+14888,207,1,369.2,Khách có nguy cơ rời bỏ
+14889,336,1,135.9,Khách có nguy cơ rời bỏ
+14890,254,1,125.65,Khách có nguy cơ rời bỏ
+14891,148,2,554.38,Khách mới / mua ít
+14893,10,2,1237.8500000000001,Khách trung thành
+14894,85,1,655.75,Khách mới / mua ít
+14895,8,20,11113.710000000001,Khách VIP
+14896,205,2,468.77000000000004,Khách có nguy cơ rời bỏ
+14897,8,4,1366.38,Khách trung thành
+14898,23,6,1269.31,Khách trung thành
+14901,11,9,1418.74,Khách trung thành
+14902,26,1,332.66,Khách mới / mua ít
+14903,21,5,2778.43,Khách trung thành
+14904,2,2,1025.44,Khách trung thành
+14905,158,2,616.15,Khách mới / mua ít
+14907,3,7,3487.6,Khách VIP
+14908,74,1,277.8,Khách mới / mua ít
+14910,3,4,401.97,Khách trung thành
+14911,1,196,129654.58,Khách VIP
+14912,17,2,867.85,Khách trung thành
+14913,36,4,1227.43,Khách trung thành
+14915,91,2,307.48,Khách mới / mua ít
+14916,71,4,1268.98,Khách trung thành
+14918,116,2,1610.15,Khách trung thành
+14920,213,2,977.77,Khách có nguy cơ rời bỏ
+14921,30,2,1316.07,Khách trung thành
+14923,51,1,749.1,Khách mới / mua ít
+14924,246,1,310.05,Khách có nguy cơ rời bỏ
+14929,32,1,223.88,Khách mới / mua ít
+14930,109,3,2362.96,Khách trung thành
+14931,5,4,864.6800000000001,Khách trung thành
+14932,366,1,313.53,Khách có nguy cơ rời bỏ
+14934,82,2,1890.94,Khách trung thành
+14935,297,1,1784.71,Khách có nguy cơ rời bỏ
+14936,34,8,8137.02,Khách VIP
+14937,57,3,1621.88,Khách trung thành
+14944,30,12,5884.95,Khách VIP
+14946,14,1,100.9,Khách mới / mua ít
+14947,72,2,290.82,Khách mới / mua ít
+14948,23,6,1066.57,Khách trung thành
+14950,19,1,371.2,Khách mới / mua ít
+14951,79,1,311.69,Khách mới / mua ít
+14952,60,11,8099.49,Khách VIP
+14953,25,1,285.67,Khách mới / mua ít
+14954,12,1,294.85,Khách mới / mua ít
+14957,253,1,58.49,Khách có nguy cơ rời bỏ
+14958,147,3,483.72999999999996,Khách mới / mua ít
+14959,64,4,695.42,Khách trung thành
+14960,8,2,221.27,Khách mới / mua ít
+14961,11,9,7034.78,Khách VIP
+14962,271,1,126.7,Khách có nguy cơ rời bỏ
+14963,10,5,1472.34,Khách trung thành
+14964,247,1,206.21,Khách có nguy cơ rời bỏ
+14965,96,2,596.09,Khách mới / mua ít
+14966,15,1,183.02,Khách mới / mua ít
+14967,50,1,463.8,Khách mới / mua ít
+14968,30,1,147.59,Khách mới / mua ít
+14970,68,4,1592.06,Khách trung thành
+14971,35,3,1097.98,Khách trung thành
+14972,128,1,114.77,Khách mới / mua ít
+14973,107,3,1314.45,Khách trung thành
+14974,37,1,89.94,Khách mới / mua ít
+14975,57,1,279.94,Khách mới / mua ít
+14976,57,6,774.86,Khách trung thành
+14978,72,5,1921.3700000000001,Khách trung thành
+14981,246,1,102.12,Khách có nguy cơ rời bỏ
+14984,19,2,202.37,Khách mới / mua ít
+14985,198,2,292.01,Khách có nguy cơ rời bỏ
+14987,16,2,326.4,Khách mới / mua ít
+14988,212,1,334.54,Khách có nguy cơ rời bỏ
+14995,39,2,231.98000000000002,Khách mới / mua ít
+14997,46,3,546.1999999999999,Khách trung thành
+14998,170,2,414.87,Khách có nguy cơ rời bỏ
+15000,48,1,490.52,Khách mới / mua ít
+15002,116,4,1641.76,Khách trung thành
+15004,147,1,1220.38,Khách mới / mua ít
+15005,16,28,6234.44,Khách VIP
+15006,51,1,475.43,Khách mới / mua ít
+15007,159,1,156.91,Khách có nguy cơ rời bỏ
+15009,12,3,1259.43,Khách trung thành
+15010,36,1,308.94,Khách mới / mua ít
+15012,54,2,405.04,Khách mới / mua ít
+15014,43,2,257.67,Khách mới / mua ít
+15016,173,1,170.04,Khách có nguy cơ rời bỏ
+15017,34,1,125.58,Khách mới / mua ít
+15018,39,3,456.26,Khách mới / mua ít
+15019,267,1,252.81,Khách có nguy cơ rời bỏ
+15021,9,9,1848.53,Khách VIP
+15022,12,4,852.39,Khách trung thành
+15023,3,11,6701.51,Khách VIP
+15024,10,10,1636.43,Khách VIP
+15025,33,1,361.96,Khách mới / mua ít
+15026,80,3,464.2,Khách mới / mua ít
+15027,31,4,1066.1499999999999,Khách trung thành
+15028,8,4,627.13,Khách trung thành
+15030,72,2,518.28,Khách mới / mua ít
+15031,4,4,653.19,Khách trung thành
+15032,256,3,4464.1,Khách trung thành
+15033,5,10,2526.23,Khách VIP
+15034,16,8,4274.16,Khách VIP
+15035,90,1,252.73000000000002,Khách mới / mua ít
+15036,72,3,429.56,Khách mới / mua ít
+15038,59,6,668.34,Khách trung thành
+15039,10,47,19644.54,Khách VIP
+15041,170,1,179.93,Khách có nguy cơ rời bỏ
+15042,199,1,135.93,Khách có nguy cơ rời bỏ
+15043,31,1,537.0,Khách mới / mua ít
+15044,19,17,7609.2300000000005,Khách VIP
+15045,152,2,633.66,Khách mới / mua ít
+15046,9,15,4921.71,Khách VIP
+15047,270,1,343.62,Khách có nguy cơ rời bỏ
+15048,65,4,381.0,Khách trung thành
+15049,274,1,121.17000000000002,Khách có nguy cơ rời bỏ
+15050,25,3,1682.77,Khách trung thành
+15051,23,3,1383.3600000000001,Khách trung thành
+15052,319,1,207.73000000000002,Khách có nguy cơ rời bỏ
+15053,5,3,693.95,Khách trung thành
+15054,12,2,302.1,Khách mới / mua ít
+15057,275,2,1489.5,Khách có nguy cơ rời bỏ
+15058,25,11,2102.54,Khách VIP
+15059,41,9,1337.72,Khách trung thành
+15060,8,4,293.0,Khách mới / mua ít
+15061,4,48,54391.94,Khách VIP
+15062,71,4,987.86,Khách trung thành
+15063,213,1,370.79999999999995,Khách có nguy cơ rời bỏ
+15065,38,4,3147.63,Khách trung thành
+15066,53,1,833.24,Khách mới / mua ít
+15067,78,3,1744.76,Khách trung thành
+15068,46,2,553.36,Khách mới / mua ít
+15069,179,1,1109.53,Khách có nguy cơ rời bỏ
+15070,373,1,106.2,Khách có nguy cơ rời bỏ
+15071,94,2,982.07,Khách trung thành
+15073,10,2,612.43,Khách mới / mua ít
+15074,105,1,735.67,Khách mới / mua ít
+15075,78,1,773.03,Khách mới / mua ít
+15076,173,1,880.85,Khách có nguy cơ rời bỏ
+15078,7,32,9689.61,Khách VIP
+15079,213,4,895.61,Khách có nguy cơ rời bỏ
+15081,22,5,494.85,Khách trung thành
+15083,257,1,88.2,Khách có nguy cơ rời bỏ
+15087,282,1,306.94,Khách có nguy cơ rời bỏ
+15088,21,2,1160.07,Khách trung thành
+15089,10,6,2420.84,Khách trung thành
+15090,308,1,381.32,Khách có nguy cơ rời bỏ
+15091,68,1,480.71,Khách mới / mua ít
+15092,215,2,457.81,Khách có nguy cơ rời bỏ
+15093,18,6,4597.02,Khách VIP
+15095,104,4,1370.6,Khách trung thành
+15096,43,1,219.39000000000001,Khách mới / mua ít
+15097,4,1,248.08,Khách mới / mua ít
+15098,182,2,39619.5,Khách trung thành
+15099,84,1,410.48,Khách mới / mua ít
+15100,334,3,876.0,Khách có nguy cơ rời bỏ
+15101,9,2,317.53,Khách mới / mua ít
+15103,31,2,703.36,Khách mới / mua ít
+15104,197,2,976.59,Khách có nguy cơ rời bỏ
+15105,18,7,2298.93,Khách trung thành
+15106,18,5,1415.68,Khách trung thành
+15107,311,6,268.5,Khách có nguy cơ rời bỏ
+15108,142,3,1159.25,Khách trung thành
+15109,246,1,484.95,Khách có nguy cơ rời bỏ
+15110,24,4,996.1,Khách trung thành
+15111,29,3,1567.48,Khách trung thành
+15113,10,3,3339.12,Khách trung thành
+15114,30,10,2760.56,Khách VIP
+15115,18,1,340.11,Khách mới / mua ít
+15116,18,4,1352.75,Khách trung thành
+15117,15,5,1551.78,Khách trung thành
+15118,134,1,244.8,Khách mới / mua ít
+15119,246,1,266.4,Khách có nguy cơ rời bỏ
+15120,134,1,343.82,Khách mới / mua ít
+15121,50,2,457.72,Khách mới / mua ít
+15122,114,3,1633.78,Khách trung thành
+15123,7,2,2199.31,Khách trung thành
+15124,23,2,184.19,Khách mới / mua ít
+15125,25,14,11285.28,Khách VIP
+15127,66,1,406.53,Khách mới / mua ít
+15128,60,4,1451.5,Khách trung thành
+15129,50,11,3447.4,Khách VIP
+15130,170,1,330.11,Khách có nguy cơ rời bỏ
+15132,18,5,977.9300000000001,Khách trung thành
+15133,128,3,982.42,Khách trung thành
+15134,15,8,1387.99,Khách trung thành
+15135,239,1,139.05,Khách có nguy cơ rời bỏ
+15136,3,4,1286.7,Khách trung thành
+15139,240,2,178.96,Khách có nguy cơ rời bỏ
+15140,52,7,2354.25,Khách trung thành
+15142,46,1,498.74,Khách mới / mua ít
+15143,226,1,259.45,Khách có nguy cơ rời bỏ
+15144,8,17,6530.04,Khách VIP
+15145,4,4,1194.73,Khách trung thành
+15146,165,2,1327.16,Khách trung thành
+15147,240,1,623.5,Khách có nguy cơ rời bỏ
+15148,11,1,301.29,Khách mới / mua ít
+15149,134,1,520.8000000000001,Khách mới / mua ít
+15150,17,10,5280.83,Khách VIP
+15152,10,13,4745.69,Khách VIP
+15153,31,1,329.25,Khách mới / mua ít
+15154,75,1,224.73,Khách mới / mua ít
+15156,1,3,961.49,Khách trung thành
+15157,4,3,1911.59,Khách trung thành
+15158,45,1,401.40000000000003,Khách mới / mua ít
+15159,2,30,18611.13,Khách VIP
+15160,357,1,158.16,Khách có nguy cơ rời bỏ
+15163,18,2,304.47,Khách mới / mua ít
+15164,69,3,824.58,Khách trung thành
+15165,373,1,487.75,Khách có nguy cơ rời bỏ
+15167,321,1,158.8,Khách có nguy cơ rời bỏ
+15168,26,1,106.56,Khách mới / mua ít
+15171,331,1,1034.5,Khách có nguy cơ rời bỏ
+15172,9,5,1624.05,Khách trung thành
+15174,323,1,135.75,Khách có nguy cơ rời bỏ
+15175,72,1,224.14,Khách mới / mua ít
+15178,260,1,40.5,Khách có nguy cơ rời bỏ
+15179,18,5,2206.95,Khách trung thành
+15180,367,1,87.5,Khách có nguy cơ rời bỏ
+15181,66,3,689.4799999999999,Khách trung thành
+15182,154,2,622.85,Khách mới / mua ít
+15184,29,2,402.2,Khách mới / mua ít
+15185,70,1,310.62,Khách mới / mua ít
+15186,14,2,411.41,Khách mới / mua ít
+15187,2,15,4731.58,Khách VIP
+15189,1,41,16225.39,Khách VIP
+15192,120,3,1044.32,Khách trung thành
+15193,61,1,499.32,Khách mới / mua ít
+15194,3,15,7616.53,Khách VIP
+15195,3,1,3861.0,Khách trung thành
+15197,11,3,660.21,Khách trung thành
+15198,92,2,193.64,Khách mới / mua ít
+15199,59,4,1268.7,Khách trung thành
+15201,87,5,1196.76,Khách trung thành
+15203,26,6,1827.8,Khách trung thành
+15204,357,1,316.58,Khách có nguy cơ rời bỏ
+15205,85,2,653.24,Khách mới / mua ít
+15206,10,4,420.29999999999995,Khách trung thành
+15208,1,5,870.12,Khách trung thành
+15210,225,1,331.18,Khách có nguy cơ rời bỏ
+15211,60,2,894.4100000000001,Khách trung thành
+15212,241,1,101.8,Khách có nguy cơ rời bỏ
+15213,319,2,328.35,Khách có nguy cơ rời bỏ
+15214,2,8,1661.44,Khách trung thành
+15215,47,3,734.94,Khách trung thành
+15216,88,1,96.6,Khách mới / mua ít
+15218,11,11,5756.89,Khách VIP
+15219,176,1,305.75,Khách có nguy cơ rời bỏ
+15220,52,6,1758.92,Khách trung thành
+15221,366,1,403.25,Khách có nguy cơ rời bỏ
+15222,319,1,585.0,Khách có nguy cơ rời bỏ
+15223,226,1,454.90000000000003,Khách có nguy cơ rời bỏ
+15224,358,2,322.08,Khách có nguy cơ rời bỏ
+15225,234,1,409.40000000000003,Khách có nguy cơ rời bỏ
+15226,311,1,154.41,Khách có nguy cơ rời bỏ
+15227,37,5,1219.4,Khách trung thành
+15228,66,4,3386.71,Khách trung thành
+15230,239,2,429.6,Khách có nguy cơ rời bỏ
+15232,113,2,612.06,Khách mới / mua ít
+15234,277,1,197.0,Khách có nguy cơ rời bỏ
+15235,218,12,2247.51,Khách VIP
+15236,299,1,321.05,Khách có nguy cơ rời bỏ
+15237,2,4,1412.32,Khách trung thành
+15238,29,3,1059.49,Khách trung thành
+15239,10,2,780.59,Khách trung thành
+15240,45,5,1706.57,Khách trung thành
+15241,67,8,1738.59,Khách trung thành
+15243,74,1,316.68,Khách mới / mua ít
+15244,65,2,631.57,Khách mới / mua ít
+15245,134,3,2515.84,Khách trung thành
+15246,238,2,514.15,Khách có nguy cơ rời bỏ
+15247,122,1,356.0,Khách mới / mua ít
+15249,32,13,6688.46,Khách VIP
+15251,9,11,10484.99,Khách VIP
+15252,36,2,740.78,Khách mới / mua ít
+15253,16,5,918.1999999999999,Khách trung thành
+15254,127,1,300.36,Khách mới / mua ít
+15255,67,1,890.85,Khách mới / mua ít
+15256,149,1,98.45,Khách mới / mua ít
+15257,283,1,152.14999999999998,Khách có nguy cơ rời bỏ
+15258,169,2,623.16,Khách có nguy cơ rời bỏ
+15260,100,7,1780.77,Khách trung thành
+15261,135,1,254.82,Khách mới / mua ít
+15262,324,1,178.95000000000002,Khách có nguy cơ rời bỏ
+15263,107,1,156.51,Khách mới / mua ít
+15264,64,1,393.74,Khách mới / mua ít
+15265,151,2,1506.1200000000001,Khách trung thành
+15266,338,1,119.3,Khách có nguy cơ rời bỏ
+15267,22,5,1717.36,Khách trung thành
+15269,24,1,408.8,Khách mới / mua ít
+15270,16,7,2353.99,Khách trung thành
+15271,7,15,2493.34,Khách VIP
+15272,57,2,721.94,Khách mới / mua ít
+15274,4,2,716.57,Khách mới / mua ít
+15275,38,1,615.14,Khách mới / mua ít
+15276,66,1,128.63,Khách mới / mua ít
+15277,47,1,255.89999999999998,Khách mới / mua ít
+15279,355,1,290.51,Khách có nguy cơ rời bỏ
+15280,172,1,113.12,Khách có nguy cơ rời bỏ
+15281,59,9,2301.55,Khách VIP
+15286,50,1,240.55,Khách mới / mua ít
+15287,22,2,486.69,Khách mới / mua ít
+15288,43,5,2306.52,Khách trung thành
+15289,29,3,939.78,Khách trung thành
+15290,5,18,7826.5199999999995,Khách VIP
+15291,26,14,4623.3,Khách VIP
+15292,201,1,178.39,Khách có nguy cơ rời bỏ
+15296,51,5,3627.16,Khách trung thành
+15297,10,3,641.94,Khách trung thành
+15298,2,12,4764.1,Khách VIP
+15299,67,6,3907.01,Khách trung thành
+15300,64,1,496.44,Khách mới / mua ít
+15301,51,12,5015.05,Khách VIP
+15303,290,1,574.02,Khách có nguy cơ rời bỏ
+15304,61,8,694.4000000000001,Khách trung thành
+15306,64,3,1174.35,Khách trung thành
+15307,96,1,205.3,Khách mới / mua ít
+15308,274,1,310.47,Khách có nguy cơ rời bỏ
+15311,1,91,59763.590000000004,Khách VIP
+15312,75,4,924.85,Khách trung thành
+15313,110,1,52.0,Khách mới / mua ít
+15314,199,1,327.97,Khách có nguy cơ rời bỏ
+15315,64,2,551.54,Khách mới / mua ít
+15316,327,1,165.0,Khách có nguy cơ rời bỏ
+15318,4,1,312.62,Khách mới / mua ít
+15319,284,1,204.5,Khách có nguy cơ rời bỏ
+15320,44,1,267.13,Khách mới / mua ít
+15321,71,3,2748.31,Khách trung thành
+15322,86,1,612.12,Khách mới / mua ít
+15325,104,1,161.74,Khách mới / mua ít
+15326,334,1,311.71,Khách có nguy cơ rời bỏ
+15327,53,1,208.75,Khách mới / mua ít
+15329,39,3,1023.2,Khách trung thành
+15330,32,2,714.96,Khách mới / mua ít
+15332,366,4,1661.06,Khách có nguy cơ rời bỏ
+15333,208,1,1028.56,Khách có nguy cơ rời bỏ
+15334,157,3,347.87,Khách mới / mua ít
+15335,54,1,170.22,Khách mới / mua ít
+15339,66,2,574.07,Khách mới / mua ít
+15341,81,1,2020.52,Khách trung thành
+15342,130,1,392.59,Khách mới / mua ít
+15343,87,1,364.5,Khách mới / mua ít
+15344,1,3,504.14,Khách trung thành
+15345,46,1,373.59000000000003,Khách mới / mua ít
+15346,333,1,252.42000000000002,Khách có nguy cơ rời bỏ
+15347,366,1,201.60000000000002,Khách có nguy cơ rời bỏ
+15348,72,1,158.04,Khách mới / mua ít
+15349,158,2,463.90999999999997,Khách mới / mua ít
+15350,373,1,115.65,Khách có nguy cơ rời bỏ
+15351,12,7,1909.76,Khách trung thành
+15353,255,2,770.12,Khách có nguy cơ rời bỏ
+15355,29,2,277.05,Khách mới / mua ít
+15356,31,10,2718.03,Khách VIP
+15358,5,22,8324.1,Khách VIP
+15360,40,1,427.93,Khách mới / mua ít
+15361,362,1,418.92,Khách có nguy cơ rời bỏ
+15363,373,1,326.0,Khách có nguy cơ rời bỏ
+15364,96,2,913.19,Khách trung thành
+15365,26,7,1549.17,Khách trung thành
+15366,75,2,602.51,Khách mới / mua ít
+15367,57,4,1877.59,Khách trung thành
+15368,21,1,446.94000000000005,Khách mới / mua ít
+15370,41,7,2386.05,Khách trung thành
+15372,137,1,2007.3999999999999,Khách trung thành
+15373,8,12,2213.11,Khách VIP
+15374,129,1,168.0,Khách mới / mua ít
+15376,40,3,1221.56,Khách trung thành
+15379,169,7,3649.59,Khách trung thành
+15380,9,5,1690.2600000000002,Khách trung thành
+15381,214,2,596.85,Khách có nguy cơ rời bỏ
+15382,15,6,5942.96,Khách VIP
+15384,170,2,642.41,Khách có nguy cơ rời bỏ
+15385,40,1,316.88,Khách mới / mua ít
+15386,186,1,394.14,Khách có nguy cơ rời bỏ
+15388,270,1,140.54,Khách có nguy cơ rời bỏ
+15389,172,1,500.0,Khách có nguy cơ rời bỏ
+15392,5,4,1535.53,Khách trung thành
+15393,16,2,231.86,Khách mới / mua ít
+15394,10,4,2183.54,Khách trung thành
+15395,326,1,107.45,Khách có nguy cơ rời bỏ
+15396,113,1,288.18,Khách mới / mua ít
+15397,290,1,94.0,Khách có nguy cơ rời bỏ
+15398,16,2,1345.53,Khách trung thành
+15399,1,3,815.77,Khách trung thành
+15400,92,5,666.7,Khách trung thành
+15402,149,2,626.35,Khách mới / mua ít
+15405,189,1,349.1,Khách có nguy cơ rời bỏ
+15406,31,2,490.81,Khách mới / mua ít
+15407,34,4,1046.74,Khách trung thành
+15408,264,1,267.18,Khách có nguy cơ rời bỏ
+15410,84,8,3450.84,Khách VIP
+15411,26,4,1336.43,Khách trung thành
+15412,171,1,190.53,Khách có nguy cơ rời bỏ
+15414,10,3,774.9000000000001,Khách trung thành
+15415,313,1,559.61,Khách có nguy cơ rời bỏ
+15416,65,4,3984.32,Khách trung thành
+15417,85,1,508.8,Khách mới / mua ít
+15419,25,1,135.86,Khách mới / mua ít
+15421,59,4,950.36,Khách trung thành
+15422,323,2,97.7,Khách có nguy cơ rời bỏ
+15423,38,1,43.5,Khách mới / mua ít
+15424,254,2,383.34,Khách có nguy cơ rời bỏ
+15426,19,5,1399.12,Khách trung thành
+15427,33,3,1430.54,Khách trung thành
+15428,15,1,93.78,Khách mới / mua ít
+15429,27,2,397.35,Khách mới / mua ít
+15432,23,1,171.19,Khách mới / mua ít
+15433,214,2,533.3,Khách có nguy cơ rời bỏ
+15434,8,5,1002.48,Khách trung thành
+15435,22,1,149.29,Khách mới / mua ít
+15436,12,3,1067.75,Khách trung thành
+15437,262,1,200.16,Khách có nguy cơ rời bỏ
+15438,131,1,156.57999999999998,Khách mới / mua ít
+15440,55,3,383.68,Khách mới / mua ít
+15442,249,1,594.0,Khách có nguy cơ rời bỏ
+15443,2,7,3189.74,Khách VIP
+15444,9,2,1411.21,Khách trung thành
+15445,264,1,113.5,Khách có nguy cơ rời bỏ
+15447,331,1,155.17,Khách có nguy cơ rời bỏ
+15448,313,1,494.64,Khách có nguy cơ rời bỏ
+15449,26,3,974.52,Khách trung thành
+15450,30,1,429.84,Khách mới / mua ít
+15452,30,3,528.48,Khách trung thành
+15453,2,7,1371.77,Khách trung thành
+15454,362,1,179.1,Khách có nguy cơ rời bỏ
+15456,283,3,434.59000000000003,Khách có nguy cơ rời bỏ
+15457,262,1,237.07,Khách có nguy cơ rời bỏ
+15458,25,1,161.64,Khách mới / mua ít
+15460,354,1,214.26,Khách có nguy cơ rời bỏ
+15462,94,3,234.6,Khách mới / mua ít
+15463,29,1,126.14,Khách mới / mua ít
+15464,338,1,1044.65,Khách có nguy cơ rời bỏ
+15465,20,18,7354.62,Khách VIP
+15466,85,1,334.53,Khách mới / mua ít
+15467,9,3,524.88,Khách trung thành
+15468,51,2,467.51,Khách mới / mua ít
+15469,50,2,538.55,Khách mới / mua ít
+15471,2,1,454.48,Khách mới / mua ít
+15472,113,1,371.56,Khách mới / mua ít
+15473,14,5,1465.2,Khách trung thành
+15475,77,1,454.10999999999996,Khách mới / mua ít
+15478,40,2,1399.92,Khách trung thành
+15480,116,1,905.5,Khách mới / mua ít
+15482,16,10,6911.5199999999995,Khách VIP
+15483,161,4,225.26,Khách mới / mua ít
+15484,1,4,3559.21,Khách trung thành
+15485,30,3,2564.5,Khách trung thành
+15488,93,1,91.32000000000001,Khách mới / mua ít
+15489,23,3,1134.28,Khách trung thành
+15491,95,6,3100.09,Khách trung thành
+15492,28,2,659.4599999999999,Khách mới / mua ít
+15493,33,5,1918.8600000000001,Khách trung thành
+15494,21,2,1280.58,Khách trung thành
+15497,18,2,1262.2,Khách trung thành
+15498,3,27,13316.4,Khách VIP
+15500,8,4,1131.56,Khách trung thành
+15502,16,9,6608.83,Khách VIP
+15503,363,1,141.04,Khách có nguy cơ rời bỏ
+15504,81,1,52.83,Khách mới / mua ít
+15505,53,5,3497.14,Khách trung thành
+15506,23,3,972.08,Khách trung thành
+15507,172,1,475.86,Khách có nguy cơ rời bỏ
+15508,189,6,1000.27,Khách trung thành
+15510,331,1,250.0,Khách có nguy cơ rời bỏ
+15511,12,5,900.53,Khách trung thành
+15512,156,2,121.0,Khách mới / mua ít
+15513,33,19,14585.78,Khách VIP
+15514,12,10,2947.4,Khách VIP
+15516,45,3,62.43,Khách mới / mua ít
+15517,233,1,267.03,Khách có nguy cơ rời bỏ
+15518,64,8,1902.35,Khách trung thành
+15520,2,1,343.5,Khách mới / mua ít
+15521,40,8,2786.6,Khách VIP
+15522,33,2,397.99,Khách mới / mua ít
+15523,84,1,412.01000000000005,Khách mới / mua ít
+15524,25,1,440.0,Khách mới / mua ít
+15525,2,3,716.97,Khách trung thành
+15526,33,2,148.44,Khách mới / mua ít
+15527,19,8,2428.53,Khách VIP
+15528,254,1,229.33,Khách có nguy cơ rời bỏ
+15529,23,11,3935.15,Khách VIP
+15530,22,4,1497.31,Khách trung thành
+15531,8,2,1972.39,Khách trung thành
+15532,25,4,1543.23,Khách trung thành
+15533,19,3,793.72,Khách trung thành
+15535,173,4,502.9,Khách trung thành
+15537,163,1,110.92,Khách có nguy cơ rời bỏ
+15539,7,1,538.46,Khách mới / mua ít
+15540,11,1,213.3,Khách mới / mua ít
+15541,114,1,85.13000000000001,Khách mới / mua ít
+15543,288,1,127.86,Khách có nguy cơ rời bỏ
+15544,9,9,3546.71,Khách VIP
+15545,54,2,288.96999999999997,Khách mới / mua ít
+15547,7,14,4910.6,Khách VIP
+15549,77,3,1640.21,Khách trung thành
+15550,4,4,575.63,Khách trung thành
+15551,37,1,436.06,Khách mới / mua ít
+15552,217,1,90.12,Khách có nguy cơ rời bỏ
+15553,60,1,428.93,Khách mới / mua ít
+15554,278,1,217.2,Khách có nguy cơ rời bỏ
+15555,12,16,4788.52,Khách VIP
+15556,24,1,279.77,Khách mới / mua ít
+15557,29,1,468.91,Khách mới / mua ít
+15561,12,4,732.64,Khách trung thành
+15562,352,1,134.55,Khách có nguy cơ rời bỏ
+15563,22,3,1361.44,Khách trung thành
+15565,50,2,173.16,Khách mới / mua ít
+15567,19,1,186.01,Khách mới / mua ít
+15568,3,3,758.29,Khách trung thành
+15569,104,5,1375.71,Khách trung thành
+15570,7,12,4135.12,Khách VIP
+15571,12,4,650.4300000000001,Khách trung thành
+15572,5,7,2533.42,Khách trung thành
+15573,32,2,583.24,Khách mới / mua ít
+15574,178,4,675.64,Khách trung thành
+15576,38,1,921.37,Khách mới / mua ít
+15577,151,3,258.88,Khách mới / mua ít
+15578,162,1,127.1,Khách có nguy cơ rời bỏ
+15579,69,2,327.6,Khách mới / mua ít
+15581,156,10,717.4300000000001,Khách trung thành
+15582,25,3,682.9100000000001,Khách trung thành
+15584,24,4,712.36,Khách trung thành
+15585,177,1,455.3,Khách có nguy cơ rời bỏ
+15587,50,4,913.6800000000001,Khách trung thành
+15589,256,3,456.58,Khách có nguy cơ rời bỏ
+15592,47,1,388.58,Khách mới / mua ít
+15593,71,1,199.8,Khách mới / mua ít
+15594,16,5,1771.78,Khách trung thành
+15596,101,5,1376.19,Khách trung thành
+15597,35,1,324.57,Khách mới / mua ít
+15598,53,1,240.68,Khách mới / mua ít
+15599,27,2,761.74,Khách mới / mua ít
+15601,11,14,6764.06,Khách VIP
+15602,8,8,1165.1200000000001,Khách trung thành
+15603,79,1,48.480000000000004,Khách mới / mua ít
+15604,52,1,216.39,Khách mới / mua ít
+15605,36,5,1198.23,Khách trung thành
+15606,61,9,2900.36,Khách VIP
+15607,337,1,104.76,Khách có nguy cơ rời bỏ
+15608,28,4,1093.68,Khách trung thành
+15609,184,1,270.03000000000003,Khách có nguy cơ rời bỏ
+15610,52,1,112.46000000000001,Khách mới / mua ít
+15611,10,11,1570.45,Khách VIP
+15612,36,2,195.15,Khách mới / mua ít
+15615,10,23,10399.74,Khách VIP
+15618,33,4,756.931,Khách trung thành
+15619,11,1,336.40000000000003,Khách mới / mua ít
+15620,57,3,1538.18,Khách trung thành
+15621,4,4,1214.07,Khách trung thành
+15622,43,9,3301.46,Khách VIP
+15623,141,1,301.03,Khách mới / mua ít
+15624,117,4,588.13,Khách trung thành
+15625,104,4,1519.26,Khách trung thành
+15626,75,2,675.8,Khách mới / mua ít
+15628,5,9,2870.2400000000002,Khách VIP
+15630,45,2,1186.35,Khách trung thành
+15632,16,8,3170.11,Khách VIP
+15634,17,1,243.55,Khách mới / mua ít
+15636,90,2,724.76,Khách mới / mua ít
+15637,53,1,223.36,Khách mới / mua ít
+15639,134,1,425.32,Khách mới / mua ít
+15640,4,15,12416.11,Khách VIP
+15641,105,4,1887.2,Khách trung thành
+15643,192,3,664.0,Khách có nguy cơ rời bỏ
+15644,166,4,803.54,Khách trung thành
+15645,19,1,611.59,Khách mới / mua ít
+15646,158,3,425.14000000000004,Khách mới / mua ít
+15648,204,2,588.5,Khách có nguy cơ rời bỏ
+15649,336,2,816.0,Khách có nguy cơ rời bỏ
+15651,37,3,646.3,Khách trung thành
+15652,91,1,337.74,Khách mới / mua ít
+15653,93,2,877.4399999999999,Khách trung thành
+15654,9,2,922.53,Khách trung thành
+15655,243,1,521.27,Khách có nguy cơ rời bỏ
+15656,45,4,748.5,Khách trung thành
+15657,23,1,30.0,Khách mới / mua ít
+15658,190,5,1024.1000000000001,Khách trung thành
+15659,44,1,306.45,Khách mới / mua ít
+15660,25,9,1561.26,Khách trung thành
+15661,317,2,309.8,Khách có nguy cơ rời bỏ
+15663,106,1,138.14,Khách mới / mua ít
+15664,51,1,386.43,Khách mới / mua ít
+15665,168,2,2222.21,Khách trung thành
+15667,40,1,301.32,Khách mới / mua ít
+15668,218,1,76.32000000000001,Khách có nguy cơ rời bỏ
+15669,40,4,684.34,Khách trung thành
+15670,297,1,173.05,Khách có nguy cơ rời bỏ
+15671,19,7,2657.13,Khách trung thành
+15673,88,4,2726.23,Khách trung thành
+15674,73,3,1756.77,Khách trung thành
+15675,81,3,323.69,Khách mới / mua ít
+15676,19,3,3365.56,Khách trung thành
+15677,49,1,657.23,Khách mới / mua ít
+15678,53,1,352.7,Khách mới / mua ít
+15679,24,4,781.28,Khách trung thành
+15680,9,3,1333.68,Khách trung thành
+15681,25,5,946.36,Khách trung thành
+15683,117,1,193.75,Khách mới / mua ít
+15687,9,9,2993.1,Khách VIP
+15689,120,2,254.1,Khách mới / mua ít
+15690,4,2,239.76,Khách mới / mua ít
+15691,252,1,136.8,Khách có nguy cơ rời bỏ
+15692,28,1,191.04,Khách mới / mua ít
+15694,1,13,6408.6,Khách VIP
+15695,267,2,409.98,Khách có nguy cơ rời bỏ
+15696,33,8,2641.21,Khách VIP
+15699,18,1,309.65,Khách mới / mua ít
+15700,172,2,684.43,Khách có nguy cơ rời bỏ
+15701,2,4,1529.0,Khách trung thành
+15703,265,1,211.5,Khách có nguy cơ rời bỏ
+15704,140,4,2293.62,Khách trung thành
+15705,201,1,143.1,Khách có nguy cơ rời bỏ
+15706,64,4,1017.26,Khách trung thành
+15707,35,4,916.98,Khách trung thành
+15708,41,7,3216.6,Khách VIP
+15709,284,1,133.25,Khách có nguy cơ rời bỏ
+15712,9,5,1072.3600000000001,Khách trung thành
+15713,143,2,356.7,Khách mới / mua ít
+15714,12,2,330.03000000000003,Khách mới / mua ít
+15716,146,4,1101.1100000000001,Khách trung thành
+15717,234,1,150.3,Khách có nguy cơ rời bỏ
+15719,33,13,5028.42,Khách VIP
+15720,24,1,598.73,Khách mới / mua ít
+15721,12,1,471.40000000000003,Khách mới / mua ít
+15722,36,5,2211.21,Khách trung thành
+15723,365,1,190.7,Khách có nguy cơ rời bỏ
+15724,201,2,218.25,Khách có nguy cơ rời bỏ
+15725,15,1,415.25,Khách mới / mua ít
+15727,17,7,5159.06,Khách VIP
+15729,213,1,62.0,Khách có nguy cơ rời bỏ
+15730,66,3,1120.88,Khách trung thành
+15732,212,2,294.12,Khách có nguy cơ rời bỏ
+15733,283,1,162.3,Khách có nguy cơ rời bỏ
+15734,115,2,1339.45,Khách trung thành
+15737,15,7,1139.1200000000001,Khách trung thành
+15738,19,16,4812.42,Khách VIP
+15739,66,1,449.12,Khách mới / mua ít
+15740,49,1,154.88,Khách mới / mua ít
+15743,16,4,775.96,Khách trung thành
+15744,78,1,34.8,Khách mới / mua ít
+15745,19,4,1094.59,Khách trung thành
+15746,134,1,182.96,Khách mới / mua ít
+15747,13,3,946.64,Khách trung thành
+15748,40,1,144.36,Khách mới / mua ít
+15749,235,2,24850.9,Khách trung thành
+15750,3,8,2463.05,Khách VIP
+15752,40,7,2626.6,Khách trung thành
+15753,305,1,79.2,Khách có nguy cơ rời bỏ
+15754,51,3,458.57,Khách mới / mua ít
+15755,10,6,2364.25,Khách trung thành
+15756,61,4,528.01,Khách trung thành
+15757,66,2,714.42,Khách mới / mua ít
+15758,25,1,205.25,Khách mới / mua ít
+15759,218,3,253.04,Khách có nguy cơ rời bỏ
+15762,65,2,583.75,Khách mới / mua ít
+15763,32,2,1061.42,Khách trung thành
+15764,88,6,3279.97,Khách trung thành
+15766,64,1,315.06,Khách mới / mua ít
+15768,116,3,621.8299999999999,Khách trung thành
+15769,7,26,51865.72,Khách VIP
+15773,6,1,635.6800000000001,Khách mới / mua ít
+15774,69,1,270.8,Khách mới / mua ít
+15775,245,1,104.9,Khách có nguy cơ rời bỏ
+15776,133,1,241.62,Khách mới / mua ít
+15777,241,4,1047.11,Khách có nguy cơ rời bỏ
+15780,184,3,475.28000000000003,Khách có nguy cơ rời bỏ
+15781,25,3,345.46,Khách mới / mua ít
+15782,10,3,2614.7400000000002,Khách trung thành
+15783,11,1,246.3,Khách mới / mua ít
+15785,33,5,2328.9700000000003,Khách trung thành
+15786,46,3,4919.0,Khách trung thành
+15787,26,3,933.26,Khách trung thành
+15789,358,1,351.3,Khách có nguy cơ rời bỏ
+15790,10,1,218.75,Khách mới / mua ít
+15791,44,2,1612.69,Khách trung thành
+15793,15,3,948.96,Khách trung thành
+15795,150,1,610.01,Khách mới / mua ít
+15796,1,8,2707.61,Khách VIP
+15797,113,3,2192.4,Khách trung thành
+15799,76,3,884.14,Khách trung thành
+15800,107,2,696.89,Khách mới / mua ít
+15801,46,3,1063.95,Khách trung thành
+15803,51,1,415.82000000000005,Khách mới / mua ít
+15804,1,13,3886.73,Khách VIP
+15805,23,17,5439.78,Khách VIP
+15806,46,3,784.58,Khách trung thành
+15807,50,3,903.9,Khách trung thành
+15808,306,4,3651.27,Khách có nguy cơ rời bỏ
+15809,36,5,399.21,Khách trung thành
+15810,79,4,1358.53,Khách trung thành
+15811,22,6,2218.62,Khách trung thành
+15812,107,5,1801.14,Khách trung thành
+15813,208,2,1303.9099999999999,Khách có nguy cơ rời bỏ
+15814,17,4,1945.33,Khách trung thành
+15815,64,5,2100.6,Khách trung thành
+15819,49,4,1905.45,Khách trung thành
+15820,320,1,206.98,Khách có nguy cơ rời bỏ
+15821,44,2,570.96,Khách mới / mua ít
+15822,3,2,885.47,Khách trung thành
+15825,172,1,532.94,Khách có nguy cơ rời bỏ
+15826,56,3,1654.31,Khách trung thành
+15827,73,14,1691.89,Khách VIP
+15829,99,2,636.14,Khách mới / mua ít
+15830,38,1,556.2,Khách mới / mua ít
+15831,58,3,794.64,Khách trung thành
+15832,254,1,836.79,Khách có nguy cơ rời bỏ
+15834,70,4,2097.65,Khách trung thành
+15835,44,4,954.09,Khách trung thành
+15836,50,1,117.47,Khách mới / mua ít
+15837,65,1,391.98,Khách mới / mua ít
+15838,11,19,33643.08,Khách VIP
+15839,33,3,1036.59,Khách trung thành
+15840,59,2,355.56,Khách mới / mua ít
+15841,73,4,1214.1,Khách trung thành
+15843,304,1,118.95000000000002,Khách có nguy cơ rời bỏ
+15844,46,1,130.73999999999998,Khách mới / mua ít
+15845,18,8,3711.77,Khách VIP
+15847,38,2,389.27,Khách mới / mua ít
+15850,19,2,234.88,Khách mới / mua ít
+15852,187,2,160.71,Khách có nguy cơ rời bỏ
+15853,52,1,110.8,Khách mới / mua ít
+15854,4,12,2969.12,Khách VIP
+15855,137,5,712.24,Khách trung thành
+15856,4,27,16007.53,Khách VIP
+15857,19,1,297.0,Khách mới / mua ít
+15858,16,5,1427.57,Khách trung thành
+15860,41,8,965.16,Khách trung thành
+15861,12,7,2981.92,Khách VIP
+15862,8,4,832.88,Khách trung thành
+15863,26,2,68.84,Khách mới / mua ít
+15864,22,6,1783.68,Khách trung thành
+15865,41,3,895.13,Khách trung thành
+15866,101,1,211.89,Khách mới / mua ít
+15867,5,15,3803.6,Khách VIP
+15869,277,2,149.64,Khách có nguy cơ rời bỏ
+15870,33,1,351.44,Khách mới / mua ít
+15872,15,2,316.25,Khách mới / mua ít
+15874,64,7,4405.88,Khách VIP
+15877,2,2,437.83,Khách mới / mua ít
+15880,369,1,299.03000000000003,Khách có nguy cơ rời bỏ
+15881,312,5,378.24,Khách có nguy cơ rời bỏ
+15882,199,4,493.08000000000004,Khách có nguy cơ rời bỏ
+15883,2,2,396.48,Khách mới / mua ít
+15885,93,1,349.35,Khách mới / mua ít
+15886,60,1,181.09,Khách mới / mua ít
+15888,81,1,135.6,Khách mới / mua ít
+15889,157,2,400.77,Khách mới / mua ít
+15891,227,1,509.13,Khách có nguy cơ rời bỏ
+15894,253,2,257.6,Khách có nguy cơ rời bỏ
+15895,150,1,179.17,Khách mới / mua ít
+15897,194,2,208.59,Khách có nguy cơ rời bỏ
+15898,1,5,1383.83,Khách trung thành
+15899,369,1,56.25,Khách có nguy cơ rời bỏ
+15900,24,1,337.28,Khách mới / mua ít
+15901,17,3,349.75,Khách mới / mua ít
+15903,10,7,5126.76,Khách VIP
+15904,8,1,164.68,Khách mới / mua ít
+15906,20,7,1567.69,Khách trung thành
+15907,4,3,881.87,Khách trung thành
+15909,174,1,191.94,Khách có nguy cơ rời bỏ
+15910,1,8,1228.88,Khách trung thành
+15912,178,2,264.62,Khách có nguy cơ rời bỏ
+15916,16,8,1495.91,Khách trung thành
+15917,248,1,123.1,Khách có nguy cơ rời bỏ
+15918,191,2,334.23,Khách có nguy cơ rời bỏ
+15919,20,2,525.69,Khách mới / mua ít
+15920,154,3,163.55,Khách mới / mua ít
+15921,173,1,323.03000000000003,Khách có nguy cơ rời bỏ
+15922,373,1,369.5,Khách có nguy cơ rời bỏ
+15923,373,1,127.08,Khách có nguy cơ rời bỏ
+15925,194,1,207.15,Khách có nguy cơ rời bỏ
+15930,67,1,426.63,Khách mới / mua ít
+15932,4,8,2495.87,Khách VIP
+15933,21,3,1107.46,Khách trung thành
+15935,239,1,108.03999999999999,Khách có nguy cơ rời bỏ
+15937,64,1,145.35,Khách mới / mua ít
+15938,112,5,404.58,Khách trung thành
+15939,90,14,6100.01,Khách VIP
+15940,311,1,35.8,Khách có nguy cơ rời bỏ
+15942,134,1,337.44,Khách mới / mua ít
+15944,277,1,325.1,Khách có nguy cơ rời bỏ
+15945,365,1,181.0,Khách có nguy cơ rời bỏ
+15947,83,1,1708.24,Khách trung thành
+15948,8,2,955.24,Khách trung thành
+15949,17,2,364.72,Khách mới / mua ít
+15950,32,4,1691.06,Khách trung thành
+15951,9,2,708.22,Khách mới / mua ít
+15952,34,4,781.91,Khách trung thành
+15953,15,8,1657.28,Khách trung thành
+15955,24,14,4399.76,Khách VIP
+15957,32,1,428.89,Khách mới / mua ít
+15958,74,1,104.35,Khách mới / mua ít
+15963,20,2,470.76,Khách mới / mua ít
+15965,17,4,808.87,Khách trung thành
+15967,23,2,397.68,Khách mới / mua ít
+15969,3,3,582.9,Khách trung thành
+15970,304,1,314.1,Khách có nguy cơ rời bỏ
+15971,18,12,4194.9,Khách VIP
+15973,367,1,110.72,Khách có nguy cơ rời bỏ
+15974,39,7,3429.55,Khách VIP
+15975,84,1,371.01,Khách mới / mua ít
+15976,165,2,427.64,Khách có nguy cơ rời bỏ
+15977,17,2,1054.73,Khách trung thành
+15978,77,1,1098.78,Khách mới / mua ít
+15980,89,3,2398.86,Khách trung thành
+15981,25,8,3408.48,Khách VIP
+15983,22,4,1465.12,Khách trung thành
+15984,3,10,2761.58,Khách VIP
+15985,123,2,1037.42,Khách trung thành
+15986,30,1,168.12,Khách mới / mua ít
+15987,12,7,1432.77,Khách trung thành
+15988,19,1,156.78,Khách mới / mua ít
+15990,44,2,792.11,Khách mới / mua ít
+15992,4,1,41.989999999999995,Khách mới / mua ít
+15993,9,7,2753.02,Khách trung thành
+15994,55,1,414.27,Khách mới / mua ít
+15996,88,6,1016.6800000000001,Khách trung thành
+15998,37,5,3080.22,Khách trung thành
+16000,3,3,12393.7,Khách trung thành
+16003,30,5,2735.37,Khách trung thành
+16005,12,4,578.71,Khách trung thành
+16006,211,1,101.4,Khách có nguy cơ rời bỏ
+16007,48,4,1693.81,Khách trung thành
+16008,24,3,478.78,Khách mới / mua ít
+16009,22,4,972.11,Khách trung thành
+16010,246,3,392.4,Khách có nguy cơ rời bỏ
+16011,8,16,3352.96,Khách VIP
+16012,35,3,1415.29,Khách trung thành
+16013,4,46,35639.6,Khách VIP
+16014,38,3,646.83,Khách trung thành
+16015,4,3,694.36,Khách trung thành
+16016,3,8,1457.01,Khách trung thành
+16017,47,1,211.88,Khách mới / mua ít
+16018,39,2,408.90000000000003,Khách mới / mua ít
+16019,47,9,3692.94,Khách VIP
+16020,17,3,851.01,Khách trung thành
+16022,260,1,602.63,Khách có nguy cơ rời bỏ
+16023,46,3,719.81,Khách trung thành
+16024,12,1,245.75,Khách mới / mua ít
+16025,30,1,439.65999999999997,Khách mới / mua ít
+16026,43,1,236.09,Khách mới / mua ít
+16027,92,6,934.62,Khách trung thành
+16029,39,60,60396.93,Khách VIP
+16030,310,1,331.24,Khách có nguy cơ rời bỏ
+16031,92,2,547.9,Khách mới / mua ít
+16033,6,20,8710.47,Khách VIP
+16034,196,3,437.7,Khách có nguy cơ rời bỏ
+16036,87,2,758.92,Khách mới / mua ít
+16037,270,3,855.02,Khách có nguy cơ rời bỏ
+16038,8,3,471.78000000000003,Khách mới / mua ít
+16040,65,3,1313.55,Khách trung thành
+16041,31,3,3166.4,Khách trung thành
+16042,22,5,1177.47,Khách trung thành
+16043,38,4,773.99,Khách trung thành
+16045,120,4,1340.7,Khách trung thành
+16048,373,2,256.44,Khách có nguy cơ rời bỏ
+16049,40,3,1074.81,Khách trung thành
+16050,174,1,137.9,Khách có nguy cơ rời bỏ
+16052,54,1,362.06,Khách mới / mua ít
+16053,33,2,1511.95,Khách trung thành
+16054,145,1,783.9,Khách mới / mua ít
+16055,221,1,134.8,Khách có nguy cơ rời bỏ
+16056,45,1,650.75,Khách mới / mua ít
+16057,16,7,2195.77,Khách trung thành
+16059,66,6,1453.16,Khách trung thành
+16062,10,4,1153.62,Khách trung thành
+16063,260,1,335.32,Khách có nguy cơ rời bỏ
+16065,365,1,367.14,Khách có nguy cơ rời bỏ
+16066,17,5,1521.04,Khách trung thành
+16070,22,2,852.15,Khách trung thành
+16071,45,1,326.24,Khách mới / mua ít
+16072,288,1,584.3199999999999,Khách có nguy cơ rời bỏ
+16073,297,1,122.39999999999999,Khách có nguy cơ rời bỏ
+16076,3,10,2173.53,Khách VIP
+16078,284,1,79.2,Khách có nguy cơ rời bỏ
+16079,17,3,1352.0,Khách trung thành
+16080,82,2,176.6,Khách mới / mua ít
+16081,56,5,2799.42,Khách trung thành
+16083,101,2,1317.62,Khách trung thành
+16084,299,1,436.18,Khách có nguy cơ rời bỏ
+16085,23,5,981.51,Khách trung thành
+16086,59,5,1121.39,Khách trung thành
+16091,155,2,315.06,Khách mới / mua ít
+16092,115,3,787.86,Khách trung thành
+16093,107,1,17.0,Khách mới / mua ít
+16094,12,4,1078.23,Khách trung thành
+16096,264,1,320.62,Khách có nguy cơ rời bỏ
+16097,240,1,185.04999999999998,Khách có nguy cơ rời bỏ
+16098,88,7,2005.63,Khách trung thành
+16099,50,3,731.9,Khách trung thành
+16101,71,1,1263.2,Khách mới / mua ít
+16102,42,3,1842.14,Khách trung thành
+16103,7,6,1429.64,Khách trung thành
+16104,62,1,298.21,Khách mới / mua ít
+16105,249,1,336.96,Khách có nguy cơ rời bỏ
+16106,66,1,108.38,Khách mới / mua ít
+16107,18,7,3204.1600000000003,Khách VIP
+16108,85,1,816.1,Khách mới / mua ít
+16109,219,2,611.88,Khách có nguy cơ rời bỏ
+16110,45,3,1320.95,Khách trung thành
+16112,143,4,195.73999999999998,Khách mới / mua ít
+16113,183,1,161.38,Khách có nguy cơ rời bỏ
+16114,171,1,135.75000000000003,Khách có nguy cơ rời bỏ
+16115,10,8,1660.8799999999999,Khách trung thành
+16116,212,1,592.88,Khách có nguy cơ rời bỏ
+16117,190,1,232.21,Khách có nguy cơ rời bỏ
+16119,8,2,423.36,Khách mới / mua ít
+16120,59,4,1309.14,Khách trung thành
+16121,57,2,854.66,Khách trung thành
+16122,73,4,684.4200000000001,Khách trung thành
+16123,52,1,307.78,Khách mới / mua ít
+16124,317,1,249.0,Khách có nguy cơ rời bỏ
+16125,367,1,289.35,Khách có nguy cơ rời bỏ
+16126,29,4,6287.77,Khách trung thành
+16127,39,1,656.25,Khách mới / mua ít
+16128,18,5,1880.22,Khách trung thành
+16131,52,6,3506.54,Khách trung thành
+16133,4,33,14439.44,Khách VIP
+16134,22,2,607.89,Khách mới / mua ít
+16135,263,1,517.55,Khách có nguy cơ rời bỏ
+16136,60,3,709.38,Khách trung thành
+16139,19,3,635.41,Khách trung thành
+16140,66,2,708.18,Khách mới / mua ít
+16141,88,1,620.4,Khách mới / mua ít
+16142,250,1,535.34,Khách có nguy cơ rời bỏ
+16143,3,6,2424.94,Khách trung thành
+16144,247,1,175.2,Khách có nguy cơ rời bỏ
+16145,9,11,3799.4900000000002,Khách VIP
+16146,157,3,734.13,Khách trung thành
+16147,134,1,375.0,Khách mới / mua ít
+16148,296,1,76.32000000000001,Khách có nguy cơ rời bỏ
+16149,5,2,280.52,Khách mới / mua ít
+16150,43,5,2013.22,Khách trung thành
+16152,269,1,1829.04,Khách có nguy cơ rời bỏ
+16153,50,5,1824.23,Khách trung thành
+16156,9,9,3037.56,Khách VIP
+16157,16,3,656.69,Khách trung thành
+16159,282,1,348.2,Khách có nguy cơ rời bỏ
+16160,65,2,1025.44,Khách trung thành
+16161,2,19,5499.87,Khách VIP
+16162,252,1,37.4,Khách có nguy cơ rời bỏ
+16163,365,1,441.6,Khách có nguy cơ rời bỏ
+16164,17,3,822.48,Khách trung thành
+16168,11,27,3770.6,Khách VIP
+16169,8,4,1822.97,Khách trung thành
+16170,51,6,1885.05,Khách trung thành
+16171,59,1,73.2,Khách mới / mua ít
+16172,95,5,1140.21,Khách trung thành
+16173,16,6,1418.32,Khách trung thành
+16174,126,3,1009.5500000000001,Khách trung thành
+16175,94,4,1037.59,Khách trung thành
+16177,50,1,331.95,Khách mới / mua ít
+16178,138,1,197.9,Khách mới / mua ít
+16179,61,1,215.83,Khách mới / mua ít
+16180,100,8,10254.18,Khách VIP
+16181,73,1,305.54,Khách mới / mua ít
+16182,72,4,6617.65,Khách trung thành
+16183,67,1,338.71000000000004,Khách mới / mua ít
+16184,64,6,1158.79,Khách trung thành
+16185,17,2,529.41,Khách mới / mua ít
+16186,23,12,3991.94,Khách VIP
+16187,32,15,6841.24,Khách VIP
+16188,45,4,981.86,Khách trung thành
+16189,16,2,215.48,Khách mới / mua ít
+16190,40,1,215.08,Khách mới / mua ít
+16191,3,13,4989.32,Khách VIP
+16193,237,1,314.45,Khách có nguy cơ rời bỏ
+16198,75,1,400.68100000000004,Khách mới / mua ít
+16200,4,2,1068.8700000000001,Khách trung thành
+16201,3,4,1838.27,Khách trung thành
+16202,361,1,365.27,Khách có nguy cơ rời bỏ
+16203,59,4,592.9,Khách trung thành
+16204,23,1,384.18,Khách mới / mua ít
+16205,31,4,751.03,Khách trung thành
+16206,55,4,537.0600000000001,Khách trung thành
+16207,25,1,394.38,Khách mới / mua ít
+16208,45,2,664.26,Khách mới / mua ít
+16209,89,5,2262.62,Khách trung thành
+16210,2,17,21076.3,Khách VIP
+16211,89,1,547.02,Khách mới / mua ít
+16212,19,2,690.34,Khách mới / mua ít
+16213,79,1,159.0,Khách mới / mua ít
+16214,171,3,1062.75,Khách trung thành
+16215,81,1,242.35,Khách mới / mua ít
+16216,267,1,914.9300000000001,Khách có nguy cơ rời bỏ
+16217,235,2,266.45000000000005,Khách có nguy cơ rời bỏ
+16218,30,7,3071.52,Khách VIP
+16221,37,3,860.86,Khách trung thành
+16222,318,1,773.5500000000001,Khách có nguy cơ rời bỏ
+16224,57,4,1295.3,Khách trung thành
+16225,45,5,1096.32,Khách trung thành
+16226,203,3,255.12,Khách có nguy cơ rời bỏ
+16227,225,1,314.22,Khách có nguy cơ rời bỏ
+16229,87,2,1010.6,Khách trung thành
+16230,190,2,542.03,Khách có nguy cơ rời bỏ
+16232,44,4,990.88,Khách trung thành
+16233,71,3,476.88,Khách mới / mua ít
+16235,41,4,857.31,Khách trung thành
+16236,78,1,432.2,Khách mới / mua ít
+16239,57,2,374.6,Khách mới / mua ít
+16240,24,2,3718.8,Khách trung thành
+16241,10,13,2590.31,Khách VIP
+16242,8,7,3579.86,Khách VIP
+16243,34,2,409.1,Khách mới / mua ít
+16244,212,2,1522.75,Khách có nguy cơ rời bỏ
+16245,24,3,1361.21,Khách trung thành
+16247,170,1,114.56,Khách có nguy cơ rời bỏ
+16248,62,1,152.94,Khách mới / mua ít
+16249,53,5,1800.07,Khách trung thành
+16250,261,2,389.44,Khách có nguy cơ rời bỏ
+16253,67,2,3683.86,Khách trung thành
+16255,17,8,2619.91,Khách VIP
+16256,267,1,752.4300000000001,Khách có nguy cơ rời bỏ
+16257,177,1,21.95,Khách có nguy cơ rời bỏ
+16258,45,5,5203.51,Khách trung thành
+16260,51,1,1035.45,Khách mới / mua ít
+16261,17,4,728.54,Khách trung thành
+16265,9,9,5336.8,Khách VIP
+16266,74,7,861.89,Khách trung thành
+16268,71,2,617.65,Khách mới / mua ít
+16270,353,1,1141.24,Khách có nguy cơ rời bỏ
+16271,16,4,1389.64,Khách trung thành
+16272,117,1,411.7,Khách mới / mua ít
+16274,373,1,331.55,Khách có nguy cơ rời bỏ
+16275,197,1,559.87,Khách có nguy cơ rời bỏ
+16276,177,1,810.6000000000001,Khách có nguy cơ rời bỏ
+16278,100,1,537.83,Khách mới / mua ít
+16279,21,3,1502.78,Khách trung thành
+16281,72,1,2062.06,Khách trung thành
+16282,340,1,168.3,Khách có nguy cơ rời bỏ
+16283,6,5,1533.71,Khách trung thành
+16284,31,2,812.68,Khách trung thành
+16287,170,1,142.5,Khách có nguy cơ rời bỏ
+16292,122,1,282.35,Khách mới / mua ít
+16293,22,10,2248.9900000000002,Khách VIP
+16295,10,4,1328.55,Khách trung thành
+16297,269,1,281.5,Khách có nguy cơ rời bỏ
+16298,23,3,598.2,Khách trung thành
+16302,127,1,212.82,Khách mới / mua ít
+16303,26,3,5320.63,Khách trung thành
+16305,139,1,361.21999999999997,Khách mới / mua ít
+16306,214,6,612.47,Khách có nguy cơ rời bỏ
+16308,38,4,2560.0,Khách trung thành
+16309,106,2,706.57,Khách mới / mua ít
+16311,18,2,616.26,Khách mới / mua ít
+16313,3,2,274.15000000000003,Khách mới / mua ít
+16315,331,1,226.37,Khách có nguy cơ rời bỏ
+16316,64,8,2921.21,Khách VIP
+16317,120,3,1341.65,Khách trung thành
+16318,35,1,328.15,Khách mới / mua ít
+16319,218,1,404.40000000000003,Khách có nguy cơ rời bỏ
+16320,172,2,1038.46,Khách có nguy cơ rời bỏ
+16321,72,3,230.7,Khách mới / mua ít
+16322,1,2,326.75,Khách mới / mua ít
+16323,196,1,207.50000000000003,Khách có nguy cơ rời bỏ
+16324,128,3,408.59000000000003,Khách mới / mua ít
+16325,47,3,505.74,Khách mới / mua ít
+16326,6,14,3014.2200000000003,Khách VIP
+16327,14,6,3789.67,Khách trung thành
+16330,18,3,248.16,Khách mới / mua ít
+16332,28,7,1582.8,Khách trung thành
+16333,8,22,26626.8,Khách VIP
+16337,37,1,151.05,Khách mới / mua ít
+16338,157,1,214.79999999999998,Khách có nguy cơ rời bỏ
+16339,284,1,94.05,Khách có nguy cơ rời bỏ
+16340,107,1,534.31,Khách mới / mua ít
+16341,25,4,1971.87,Khách trung thành
+16342,75,4,322.41,Khách mới / mua ít
+16343,16,2,328.58,Khách mới / mua ít
+16344,158,1,101.10000000000001,Khách có nguy cơ rời bỏ
+16345,44,1,565.46,Khách mới / mua ít
+16347,11,2,847.45,Khách trung thành
+16348,32,7,1413.31,Khách trung thành
+16349,291,1,53.5,Khách có nguy cơ rời bỏ
+16350,21,4,1116.47,Khách trung thành
+16351,333,1,153.9,Khách có nguy cơ rời bỏ
+16352,18,2,494.44,Khách mới / mua ít
+16353,4,23,6675.71,Khách VIP
+16354,63,2,395.8,Khách mới / mua ít
+16356,198,3,211.77,Khách có nguy cơ rời bỏ
+16357,33,3,658.88,Khách trung thành
+16358,1,4,2027.5,Khách trung thành
+16359,7,9,1500.92,Khách trung thành
+16360,5,6,3372.71,Khách trung thành
+16361,10,4,891.21,Khách trung thành
+16362,32,5,695.14,Khách trung thành
+16363,53,1,109.36000000000001,Khách mới / mua ít
+16364,12,2,705.79,Khách mới / mua ít
+16365,18,9,1540.42,Khách trung thành
+16366,19,1,327.3,Khách mới / mua ít
+16367,37,2,800.67,Khách mới / mua ít
+16368,2,2,479.91,Khách mới / mua ít
+16369,18,3,1543.33,Khách trung thành
+16370,82,4,1301.91,Khách trung thành
+16372,33,2,355.73,Khách mới / mua ít
+16374,66,2,458.78000000000003,Khách mới / mua ít
+16376,9,2,974.96,Khách trung thành
+16377,267,1,676.2,Khách có nguy cơ rời bỏ
+16378,247,3,362.95,Khách có nguy cơ rời bỏ
+16379,4,4,2131.9,Khách trung thành
+16380,61,1,1743.1499999999999,Khách trung thành
+16383,75,2,643.76,Khách mới / mua ít
+16384,90,2,584.5,Khách mới / mua ít
+16385,60,3,554.86,Khách trung thành
+16386,29,2,302.57,Khách mới / mua ít
+16387,323,1,94.36,Khách có nguy cơ rời bỏ
+16389,53,4,1382.07,Khách trung thành
+16392,270,1,217.89,Khách có nguy cơ rời bỏ
+16393,2,13,3030.58,Khách VIP
+16394,57,5,1530.1399999999999,Khách trung thành
+16395,61,5,1482.06,Khách trung thành
+16398,154,2,1645.95,Khách trung thành
+16399,19,2,406.21999999999997,Khách mới / mua ít
+16400,95,1,303.93,Khách mới / mua ít
+16401,1,12,4098.32,Khách VIP
+16402,265,2,293.45,Khách có nguy cơ rời bỏ
+16403,312,1,177.5,Khách có nguy cơ rời bỏ
+16404,70,1,443.05,Khách mới / mua ít
+16405,302,2,167.25,Khách có nguy cơ rời bỏ
+16406,19,1,154.35,Khách mới / mua ít
+16407,13,10,2079.68,Khách VIP
+16409,36,5,2022.98,Khách trung thành
+16411,19,2,211.7,Khách mới / mua ít
+16412,54,1,135.99,Khách mới / mua ít
+16413,57,1,262.2,Khách mới / mua ít
+16414,22,2,126.25,Khách mới / mua ít
+16415,44,1,200.27,Khách mới / mua ít
+16416,27,3,1031.4,Khách trung thành
+16418,45,3,631.12,Khách trung thành
+16419,113,6,958.71,Khách trung thành
+16422,17,50,34651.4,Khách VIP
+16423,25,1,346.12,Khách mới / mua ít
+16424,191,1,133.56,Khách có nguy cơ rời bỏ
+16425,302,1,302.7,Khách có nguy cơ rời bỏ
+16426,2,10,1863.76,Khách VIP
+16427,263,2,241.06,Khách có nguy cơ rời bỏ
+16429,106,1,284.55,Khách mới / mua ít
+16430,57,1,300.85,Khách mới / mua ít
+16431,213,3,623.28,Khách có nguy cơ rời bỏ
+16432,64,1,287.4,Khách mới / mua ít
+16433,28,1,184.26,Khách mới / mua ít
+16434,29,7,1511.8,Khách trung thành
+16438,6,5,798.35,Khách trung thành
+16440,8,5,3640.67,Khách trung thành
+16441,67,2,381.2,Khách mới / mua ít
+16442,2,3,609.3,Khách trung thành
+16444,46,4,654.67,Khách trung thành
+16445,34,1,230.51,Khách mới / mua ít
+16446,206,1,2.9,Khách có nguy cơ rời bỏ
+16447,136,1,255.91,Khách mới / mua ít
+16448,198,1,182.99,Khách có nguy cơ rời bỏ
+16449,198,2,687.79,Khách có nguy cơ rời bỏ
+16450,150,1,311.92,Khách mới / mua ít
+16451,88,1,266.97,Khách mới / mua ít
+16454,64,1,5.9,Khách mới / mua ít
+16455,64,7,1841.18,Khách trung thành
+16456,99,5,2158.18,Khách trung thành
+16457,218,1,208.36,Khách có nguy cơ rời bỏ
+16458,3,18,3482.7400000000002,Khách VIP
+16460,28,3,811.23,Khách trung thành
+16461,178,1,142.92,Khách có nguy cơ rời bỏ
+16462,74,2,102.0,Khách mới / mua ít
+16463,21,4,1402.4,Khách trung thành
+16464,20,3,1298.66,Khách trung thành
+16466,34,7,1595.96,Khách trung thành
+16468,74,1,74.9,Khách mới / mua ít
+16469,24,4,625.42,Khách trung thành
+16470,52,4,752.77,Khách trung thành
+16471,275,1,223.95000000000002,Khách có nguy cơ rời bỏ
+16473,165,3,316.11,Khách có nguy cơ rời bỏ
+16474,7,7,1800.94,Khách trung thành
+16475,88,4,544.3,Khách trung thành
+16477,64,7,2494.46,Khách trung thành
+16478,25,3,331.0,Khách mới / mua ít
+16479,10,2,300.83,Khách mới / mua ít
+16480,76,1,769.29,Khách mới / mua ít
+16482,16,1,220.62,Khách mới / mua ít
+16483,192,1,139.35,Khách có nguy cơ rời bỏ
+16484,174,2,379.40000000000003,Khách có nguy cơ rời bỏ
+16485,77,1,363.65,Khách mới / mua ít
+16488,33,3,498.8,Khách trung thành
+16491,47,1,731.5,Khách mới / mua ít
+16493,80,4,1351.63,Khách trung thành
+16494,297,1,826.53,Khách có nguy cơ rời bỏ
+16495,3,3,648.26,Khách trung thành
+16496,9,3,1562.22,Khách trung thành
+16497,50,6,2965.69,Khách trung thành
+16498,161,2,100.97,Khách có nguy cơ rời bỏ
+16499,360,2,339.95,Khách có nguy cơ rời bỏ
+16500,5,6,400.86,Khách trung thành
+16503,107,4,1431.93,Khách trung thành
+16504,25,1,465.88,Khách mới / mua ít
+16505,32,1,777.6,Khách mới / mua ít
+16506,20,2,90.30000000000001,Khách mới / mua ít
+16509,297,1,363.7,Khách có nguy cơ rời bỏ
+16510,372,1,248.1,Khách có nguy cơ rời bỏ
+16511,22,3,916.33,Khách trung thành
+16513,5,4,874.59,Khách trung thành
+16515,52,5,1624.14,Khách trung thành
+16516,30,1,101.69999999999999,Khách mới / mua ít
+16517,277,1,162.7,Khách có nguy cơ rời bỏ
+16518,61,2,484.32,Khách mới / mua ít
+16519,25,2,212.98,Khách mới / mua ít
+16520,186,3,1036.6200000000001,Khách trung thành
+16523,2,21,9376.87,Khách VIP
+16525,2,26,11895.57,Khách VIP
+16526,172,1,290.36,Khách có nguy cơ rời bỏ
+16527,81,1,228.06,Khách mới / mua ít
+16528,4,1,244.41,Khách mới / mua ít
+16529,190,1,455.25,Khách có nguy cơ rời bỏ
+16531,22,7,1244.59,Khách trung thành
+16532,18,3,6748.8,Khách trung thành
+16533,19,3,1080.31,Khách trung thành
+16535,5,1,593.75,Khách mới / mua ít
+16536,110,1,548.12,Khách mới / mua ít
+16539,3,4,1388.81,Khách trung thành
+16542,54,1,119.62,Khách mới / mua ít
+16545,165,1,339.3,Khách có nguy cơ rời bỏ
+16546,291,2,787.15,Khách có nguy cơ rời bỏ
+16549,10,10,4034.9,Khách VIP
+16550,109,5,2289.12,Khách trung thành
+16551,96,3,922.12,Khách trung thành
+16552,243,2,379.73,Khách có nguy cơ rời bỏ
+16553,163,12,5668.82,Khách VIP
+16554,42,3,740.25,Khách trung thành
+16555,35,2,285.89,Khách mới / mua ít
+16556,67,7,3313.79,Khách trung thành
+16557,24,2,281.85,Khách mới / mua ít
+16558,1,20,8338.49,Khách VIP
+16560,27,2,816.51,Khách trung thành
+16561,6,2,511.12,Khách mới / mua ít
+16563,54,1,1077.74,Khách mới / mua ít
+16565,364,1,173.7,Khách có nguy cơ rời bỏ
+16566,15,5,614.66,Khách trung thành
+16567,194,2,865.6,Khách có nguy cơ rời bỏ
+16569,3,1,124.2,Khách mới / mua ít
+16570,15,10,3698.8,Khách VIP
+16571,27,3,1345.35,Khách trung thành
+16572,127,3,1009.6,Khách trung thành
+16573,85,2,663.61,Khách mới / mua ít
+16574,71,1,451.44,Khách mới / mua ít
+16581,183,1,70.44,Khách có nguy cơ rời bỏ
+16582,113,1,313.62,Khách mới / mua ít
+16583,374,1,233.45,Khách có nguy cơ rời bỏ
+16584,80,2,936.08,Khách trung thành
+16586,249,1,463.95,Khách có nguy cơ rời bỏ
+16587,232,1,225.15,Khách có nguy cơ rời bỏ
+16589,71,3,459.24,Khách mới / mua ít
+16591,69,1,213.5,Khách mới / mua ít
+16592,4,16,4097.18,Khách VIP
+16593,51,3,330.03,Khách mới / mua ít
+16594,75,1,181.09,Khách mới / mua ít
+16595,61,1,360.16,Khách mới / mua ít
+16596,16,2,250.15,Khách mới / mua ít
+16597,4,1,90.04,Khách mới / mua ít
+16598,286,1,145.04999999999998,Khách có nguy cơ rời bỏ
+16600,4,6,813.52,Khách trung thành
+16601,41,1,241.53,Khách mới / mua ít
+16602,36,1,513.08,Khách mới / mua ít
+16603,75,2,482.47,Khách mới / mua ít
+16607,18,13,3038.67,Khách VIP
+16609,15,7,5463.76,Khách VIP
+16610,219,1,75.66,Khách có nguy cơ rời bỏ
+16611,186,1,129.49,Khách có nguy cơ rời bỏ
+16612,33,4,1187.66,Khách trung thành
+16613,70,1,618.59,Khách mới / mua ít
+16614,183,1,506.19,Khách có nguy cơ rời bỏ
+16616,15,2,500.42,Khách mới / mua ít
+16617,236,1,151.85,Khách có nguy cơ rời bỏ
+16618,31,5,2630.64,Khách trung thành
+16619,264,1,226.21,Khách có nguy cơ rời bỏ
+16620,4,2,178.96,Khách mới / mua ít
+16621,52,4,813.48,Khách trung thành
+16623,246,1,129.45,Khách có nguy cơ rời bỏ
+16624,81,2,810.5699999999999,Khách mới / mua ít
+16625,275,1,333.08,Khách có nguy cơ rời bỏ
+16626,1,17,4413.1,Khách VIP
+16627,79,1,322.8,Khách mới / mua ít
+16628,30,5,2188.05,Khách trung thành
+16629,74,2,408.63,Khách mới / mua ít
+16633,17,6,2883.1,Khách trung thành
+16634,223,2,217.9,Khách có nguy cơ rời bỏ
+16637,32,4,1124.59,Khách trung thành
+16638,23,10,1680.72,Khách VIP
+16639,31,3,1170.21,Khách trung thành
+16641,106,1,231.10000000000002,Khách mới / mua ít
+16642,5,2,688.33,Khách mới / mua ít
+16643,246,1,487.51,Khách có nguy cơ rời bỏ
+16644,178,2,833.78,Khách có nguy cơ rời bỏ
+16647,170,2,214.06,Khách có nguy cơ rời bỏ
+16648,43,1,290.65999999999997,Khách mới / mua ít
+16650,72,1,518.42,Khách mới / mua ít
+16652,59,7,6706.47,Khách VIP
+16653,16,2,1197.81,Khách trung thành
+16654,141,4,601.27,Khách trung thành
+16655,18,6,3789.52,Khách trung thành
+16656,22,15,8606.0,Khách VIP
+16657,10,4,874.43,Khách trung thành
+16658,368,1,123.24,Khách có nguy cơ rời bỏ
+16659,189,1,39.12,Khách có nguy cơ rời bỏ
+16660,16,3,810.45,Khách trung thành
+16665,362,1,135.39999999999998,Khách có nguy cơ rời bỏ
+16666,19,1,118.98,Khách mới / mua ít
+16667,68,2,567.1800000000001,Khách mới / mua ít
+16668,15,6,306.71999999999997,Khách trung thành
+16669,24,2,1344.48,Khách trung thành
+16670,17,11,4052.1,Khách VIP
+16671,28,3,1692.27,Khách trung thành
+16672,2,20,8134.9400000000005,Khách VIP
+16674,55,2,304.24,Khách mới / mua ít
+16676,34,4,1575.1200000000001,Khách trung thành
+16678,3,12,3070.99,Khách VIP
+16679,366,1,129.75,Khách có nguy cơ rời bỏ
+16680,43,1,183.7,Khách mới / mua ít
+16681,73,6,1770.34,Khách trung thành
+16682,5,5,1028.0,Khách trung thành
+16684,4,28,65920.12,Khách VIP
+16685,61,2,324.24,Khách mới / mua ít
+16686,47,7,2955.38,Khách trung thành
+16688,1,4,1260.86,Khách trung thành
+16689,76,2,355.09999999999997,Khách mới / mua ít
+16690,72,2,208.63,Khách mới / mua ít
+16692,256,2,1126.0,Khách có nguy cơ rời bỏ
+16693,69,2,477.86,Khách mới / mua ít
+16696,135,4,657.9000000000001,Khách trung thành
+16697,241,1,112.75,Khách có nguy cơ rời bỏ
+16698,227,2,1998.0,Khách có nguy cơ rời bỏ
+16700,9,13,5063.8,Khách VIP
+16701,9,13,5316.7,Khách VIP
+16705,1,20,14021.09,Khách VIP
+16706,37,3,531.35,Khách trung thành
+16708,46,1,656.63,Khách mới / mua ít
+16709,85,5,3029.87,Khách trung thành
+16710,19,10,2467.99,Khách VIP
+16711,3,5,1651.03,Khách trung thành
+16712,9,11,3603.66,Khách VIP
+16713,19,15,6855.18,Khách VIP
+16714,317,2,864.06,Khách có nguy cơ rời bỏ
+16715,78,1,301.71999999999997,Khách mới / mua ít
+16716,267,2,901.2,Khách có nguy cơ rời bỏ
+16717,24,6,3292.71,Khách trung thành
+16718,369,1,606.0500000000001,Khách có nguy cơ rời bỏ
+16719,15,7,1757.47,Khách trung thành
+16720,26,1,152.95,Khách mới / mua ít
+16721,262,1,292.47,Khách có nguy cơ rời bỏ
+16722,17,13,4730.81,Khách VIP
+16723,91,2,576.4,Khách mới / mua ít
+16725,302,6,750.87,Khách có nguy cơ rời bỏ
+16726,26,5,1358.74,Khách trung thành
+16727,364,1,256.32,Khách có nguy cơ rời bỏ
+16728,46,4,1048.28,Khách trung thành
+16729,38,21,7191.56,Khách VIP
+16730,52,3,702.79,Khách trung thành
+16732,32,1,603.75,Khách mới / mua ít
+16734,52,3,646.76,Khách trung thành
+16735,79,5,2227.61,Khách trung thành
+16737,53,1,417.59999999999997,Khách mới / mua ít
+16738,298,1,3.75,Khách có nguy cơ rời bỏ
+16739,177,1,323.0,Khách có nguy cơ rời bỏ
+16743,29,7,2183.13,Khách trung thành
+16744,11,7,1291.91,Khách trung thành
+16745,87,17,7180.7,Khách VIP
+16746,5,18,6680.11,Khách VIP
+16747,38,2,836.06,Khách trung thành
+16748,18,5,1515.9,Khách trung thành
+16750,45,5,623.93,Khách trung thành
+16751,31,1,1764.72,Khách trung thành
+16752,373,1,207.5,Khách có nguy cơ rời bỏ
+16753,58,1,223.92000000000002,Khách mới / mua ít
+16754,372,1,2002.4,Khách có nguy cơ rời bỏ
+16755,114,3,1469.58,Khách trung thành
+16756,215,1,239.4,Khách có nguy cơ rời bỏ
+16757,319,1,106.83000000000001,Khách có nguy cơ rời bỏ
+16758,65,1,369.34000000000003,Khách mới / mua ít
+16759,8,3,789.79,Khách trung thành
+16761,97,1,316.62,Khách mới / mua ít
+16762,20,3,1207.24,Khách trung thành
+16763,199,1,594.9,Khách có nguy cơ rời bỏ
+16764,4,13,2768.27,Khách VIP
+16765,294,1,34.0,Khách có nguy cơ rời bỏ
+16766,273,2,1145.6,Khách có nguy cơ rời bỏ
+16767,31,11,5575.56,Khách VIP
+16768,48,3,459.29,Khách mới / mua ít
+16769,260,1,361.54,Khách có nguy cơ rời bỏ
+16770,58,5,731.9,Khách trung thành
+16771,33,5,2230.61,Khách trung thành
+16773,57,1,171.59,Khách mới / mua ít
+16774,68,4,661.52,Khách trung thành
+16775,10,11,1691.51,Khách VIP
+16776,60,1,371.54,Khách mới / mua ít
+16777,80,2,222.62,Khách mới / mua ít
+16778,74,2,245.94,Khách mới / mua ít
+16779,2,22,10508.64,Khách VIP
+16780,100,2,422.24,Khách mới / mua ít
+16781,372,1,296.3,Khách có nguy cơ rời bỏ
+16782,10,13,2266.3,Khách VIP
+16784,20,1,107.6,Khách mới / mua ít
+16788,123,2,592.74,Khách mới / mua ít
+16789,8,1,80.8,Khách mới / mua ít
+16790,4,6,1545.6200000000001,Khách trung thành
+16791,29,7,1677.53,Khách trung thành
+16792,282,2,110.38000000000001,Khách có nguy cơ rời bỏ
+16793,57,1,243.84,Khách mới / mua ít
+16794,1,10,1181.78,Khách trung thành
+16795,365,1,414.88,Khách có nguy cơ rời bỏ
+16796,89,1,305.62,Khách mới / mua ít
+16800,11,1,1162.65,Khách mới / mua ít
+16801,163,3,842.33,Khách trung thành
+16803,65,1,332.3,Khách mới / mua ít
+16804,23,3,536.99,Khách trung thành
+16805,174,2,460.59,Khách có nguy cơ rời bỏ
+16806,103,4,736.21,Khách trung thành
+16807,143,3,1121.59,Khách trung thành
+16808,99,2,288.42,Khách mới / mua ít
+16809,23,5,914.69,Khách trung thành
+16810,192,1,309.54,Khách có nguy cơ rời bỏ
+16811,5,2,547.07,Khách mới / mua ít
+16812,361,1,479.35,Khách có nguy cơ rời bỏ
+16813,8,10,1652.18,Khách VIP
+16814,14,21,6406.8,Khách VIP
+16816,103,4,417.06,Khách trung thành
+16817,3,9,1512.95,Khách trung thành
+16818,11,11,3349.57,Khách VIP
+16820,96,1,497.61,Khách mới / mua ít
+16823,227,1,358.38,Khách có nguy cơ rời bỏ
+16824,16,2,460.64,Khách mới / mua ít
+16825,39,2,775.1800000000001,Khách mới / mua ít
+16826,51,1,341.7,Khách mới / mua ít
+16828,112,1,113.5,Khách mới / mua ít
+16829,157,1,197.22,Khách có nguy cơ rời bỏ
+16830,39,1,325.91,Khách mới / mua ít
+16832,184,3,199.15,Khách có nguy cơ rời bỏ
+16833,1,4,1106.53,Khách trung thành
+16834,228,1,413.46,Khách có nguy cơ rời bỏ
+16835,128,2,180.85,Khách mới / mua ít
+16836,40,2,251.87,Khách mới / mua ít
+16837,31,11,3170.98,Khách VIP
+16838,197,2,588.85,Khách có nguy cơ rời bỏ
+16839,9,34,16392.64,Khách VIP
+16841,37,6,1774.62,Khách trung thành
+16842,101,3,1264.19,Khách trung thành
+16843,43,16,10196.57,Khách VIP
+16846,50,1,214.32,Khách mới / mua ít
+16847,43,1,193.44,Khách mới / mua ít
+16848,53,1,281.42,Khách mới / mua ít
+16849,187,1,124.57,Khách có nguy cơ rời bỏ
+16850,334,1,332.41,Khách có nguy cơ rời bỏ
+16851,4,3,342.45,Khách mới / mua ít
+16852,10,2,144.91000000000003,Khách mới / mua ít
+16855,24,2,328.4,Khách mới / mua ít
+16856,15,1,35.400000000000006,Khách mới / mua ít
+16858,369,1,375.69000000000005,Khách có nguy cơ rời bỏ
+16859,145,2,610.28,Khách mới / mua ít
+16861,60,2,173.76,Khách mới / mua ít
+16863,31,2,502.8,Khách mới / mua ít
+16866,141,3,207.73999999999998,Khách mới / mua ít
+16869,23,4,817.12,Khách trung thành
+16871,22,6,2778.44,Khách trung thành
+16872,77,3,680.02,Khách trung thành
+16873,5,6,7123.62,Khách VIP
+16875,67,5,2095.53,Khách trung thành
+16877,12,6,846.62,Khách trung thành
+16880,31,7,1491.43,Khách trung thành
+16881,67,1,432.0,Khách mới / mua ít
+16882,67,3,705.12,Khách trung thành
+16883,187,2,272.48,Khách có nguy cơ rời bỏ
+16884,38,2,429.84000000000003,Khách mới / mua ít
+16885,15,3,450.41,Khách mới / mua ít
+16887,35,1,192.32999999999998,Khách mới / mua ít
+16889,195,3,1578.67,Khách trung thành
+16891,2,5,742.43,Khách trung thành
+16892,1,5,518.19,Khách trung thành
+16893,367,1,145.93,Khách có nguy cơ rời bỏ
+16895,65,1,202.27,Khách mới / mua ít
+16897,314,1,213.03,Khách có nguy cơ rời bỏ
+16898,26,3,501.03,Khách trung thành
+16899,8,6,1271.06,Khách trung thành
+16900,17,3,882.16,Khách trung thành
+16902,116,1,1706.88,Khách mới / mua ít
+16903,29,1,363.2,Khách mới / mua ít
+16904,4,15,3634.95,Khách VIP
+16905,5,7,3020.65,Khách VIP
+16906,82,4,559.59,Khách trung thành
+16907,29,5,928.76,Khách trung thành
+16909,72,1,364.14,Khách mới / mua ít
+16910,4,8,1508.96,Khách trung thành
+16912,29,11,2532.18,Khách VIP
+16913,290,1,113.44,Khách có nguy cơ rời bỏ
+16914,36,1,183.76,Khách mới / mua ít
+16915,9,6,621.6800000000001,Khách trung thành
+16916,24,2,562.41,Khách mới / mua ít
+16917,277,1,391.52,Khách có nguy cơ rời bỏ
+16918,50,6,1045.42,Khách trung thành
+16919,156,11,2592.25,Khách VIP
+16921,61,1,154.18,Khách mới / mua ít
+16923,12,18,6926.33,Khách VIP
+16924,21,3,763.89,Khách trung thành
+16926,371,1,230.25,Khách có nguy cơ rời bỏ
+16927,116,3,543.05,Khách mới / mua ít
+16928,80,17,2805.5,Khách VIP
+16929,4,7,1295.39,Khách trung thành
+16930,26,3,378.89,Khách mới / mua ít
+16931,5,21,4554.87,Khách VIP
+16932,53,1,150.23000000000002,Khách mới / mua ít
+16933,1,2,558.28,Khách mới / mua ít
+16934,55,2,931.03,Khách trung thành
+16936,26,1,261.9,Khách mới / mua ít
+16938,9,4,1878.43,Khách trung thành
+16940,52,3,3049.88,Khách trung thành
+16942,13,9,1878.51,Khách VIP
+16943,212,3,816.73,Khách có nguy cơ rời bỏ
+16945,22,19,4345.5,Khách VIP
+16947,236,1,406.48,Khách có nguy cơ rời bỏ
+16948,139,3,435.02,Khách mới / mua ít
+16949,4,6,1286.27,Khách trung thành
+16950,57,3,1178.56,Khách trung thành
+16951,137,2,1262.75,Khách trung thành
+16952,109,2,167.61,Khách mới / mua ít
+16953,30,1,20.8,Khách mới / mua ít
+16954,1,9,2085.08,Khách VIP
+16955,185,4,493.67,Khách có nguy cơ rời bỏ
+16956,18,1,308.74,Khách mới / mua ít
+16957,239,2,416.64,Khách có nguy cơ rời bỏ
+16959,87,1,117.35000000000001,Khách mới / mua ít
+16960,39,3,505.1,Khách trung thành
+16961,116,1,234.17,Khách mới / mua ít
+16963,187,1,110.55000000000001,Khách có nguy cơ rời bỏ
+16965,227,1,192.07,Khách có nguy cơ rời bỏ
+16966,8,7,2154.97,Khách trung thành
+16967,189,1,319.02,Khách có nguy cơ rời bỏ
+16968,4,2,439.43,Khách mới / mua ít
+16969,39,3,650.41,Khách trung thành
+16971,38,1,357.21,Khách mới / mua ít
+16976,267,1,251.51999999999998,Khách có nguy cơ rời bỏ
+16978,78,1,344.33,Khách mới / mua ít
+16979,4,6,1809.05,Khách trung thành
+16980,255,2,1028.46,Khách có nguy cơ rời bỏ
+16982,61,1,384.06,Khách mới / mua ít
+16983,13,7,1905.87,Khách trung thành
+16984,88,2,4417.12,Khách trung thành
+16985,17,10,5464.12,Khách VIP
+16986,30,2,1873.2,Khách trung thành
+16987,3,7,1616.8,Khách trung thành
+16988,5,1,126.12,Khách mới / mua ít
+16989,7,6,1133.25,Khách trung thành
+16990,219,1,179.0,Khách có nguy cơ rời bỏ
+16992,11,5,1614.31,Khách trung thành
+16996,30,6,1456.96,Khách trung thành
+16997,288,3,702.0,Khách có nguy cơ rời bỏ
+16998,150,3,287.5,Khách mới / mua ít
+16999,23,2,484.82,Khách mới / mua ít
+17001,1,11,3989.57,Khách VIP
+17002,86,3,1493.73,Khách trung thành
+17004,46,2,1312.1399999999999,Khách trung thành
+17006,5,4,781.78,Khách trung thành
+17007,51,6,889.9300000000001,Khách trung thành
+17010,18,1,195.36,Khách mới / mua ít
+17011,30,1,270.9,Khách mới / mua ít
+17014,8,3,583.4300000000001,Khách trung thành
+17015,29,3,1838.6100000000001,Khách trung thành
+17017,3,20,8656.56,Khách VIP
+17018,41,2,920.1,Khách trung thành
+17019,11,4,1258.08,Khách trung thành
+17022,31,1,71.0,Khách mới / mua ít
+17024,45,3,95.85,Khách mới / mua ít
+17025,61,3,357.77,Khách mới / mua ít
+17026,185,2,154.82999999999998,Khách có nguy cơ rời bỏ
+17027,79,6,835.86,Khách trung thành
+17029,111,2,716.0,Khách mới / mua ít
+17030,64,1,146.87,Khách mới / mua ít
+17031,12,2,380.35,Khách mới / mua ít
+17033,86,3,1030.14,Khách trung thành
+17034,16,3,745.52,Khách trung thành
+17035,246,2,398.28000000000003,Khách có nguy cơ rời bỏ
+17037,88,1,1267.32,Khách mới / mua ít
+17038,30,1,112.4,Khách mới / mua ít
+17040,138,1,449.73,Khách mới / mua ít
+17041,27,3,1055.69,Khách trung thành
+17042,3,5,1036.58,Khách trung thành
+17043,32,4,1735.18,Khách trung thành
+17044,25,1,948.48,Khách mới / mua ít
+17045,113,3,339.44,Khách mới / mua ít
+17046,157,1,642.02,Khách mới / mua ít
+17047,85,3,1100.9,Khách trung thành
+17048,118,3,885.4,Khách trung thành
+17049,3,9,5597.7300000000005,Khách VIP
+17050,96,6,3185.64,Khách trung thành
+17051,194,1,240.89000000000001,Khách có nguy cơ rời bỏ
+17052,28,1,399.09,Khách mới / mua ít
+17053,131,1,498.48,Khách mới / mua ít
+17054,28,5,1356.33,Khách trung thành
+17058,82,3,1179.89,Khách trung thành
+17059,30,5,3080.39,Khách trung thành
+17060,266,1,234.24,Khách có nguy cơ rời bỏ
+17061,74,11,5116.13,Khách VIP
+17062,314,4,528.29,Khách có nguy cơ rời bỏ
+17063,21,7,1436.14,Khách trung thành
+17064,59,3,855.45,Khách trung thành
+17068,12,21,4525.09,Khách VIP
+17069,28,9,2692.36,Khách VIP
+17070,114,1,304.24,Khách mới / mua ít
+17071,28,9,2429.03,Khách VIP
+17073,18,4,1444.84,Khách trung thành
+17075,18,4,819.22,Khách trung thành
+17076,36,3,841.0799999999999,Khách trung thành
+17078,36,2,375.86,Khách mới / mua ít
+17079,78,1,118.80000000000001,Khách mới / mua ít
+17080,22,2,287.62,Khách mới / mua ít
+17081,25,2,288.91,Khách mới / mua ít
+17082,33,2,2003.85,Khách trung thành
+17083,109,3,1405.78,Khách trung thành
+17084,35,2,2747.9900000000002,Khách trung thành
+17085,123,5,1552.45,Khách trung thành
+17086,7,6,2050.08,Khách trung thành
+17088,28,4,1991.01,Khách trung thành
+17090,4,7,1974.65,Khách trung thành
+17091,3,9,3827.76,Khách VIP
+17092,50,4,1774.03,Khách trung thành
+17094,322,1,302.0,Khách có nguy cơ rời bỏ
+17095,23,3,1324.16,Khách trung thành
+17096,15,4,1022.13,Khách trung thành
+17097,2,8,937.92,Khách trung thành
+17100,18,2,971.74,Khách trung thành
+17101,10,4,1621.73,Khách trung thành
+17102,262,1,25.5,Khách có nguy cơ rời bỏ
+17105,159,2,665.78,Khách mới / mua ít
+17107,33,6,10507.48,Khách VIP
+17109,29,6,881.29,Khách trung thành
+17110,165,1,163.29999999999998,Khách có nguy cơ rời bỏ
+17111,47,1,231.61,Khách mới / mua ít
+17114,6,8,739.72,Khách trung thành
+17115,8,3,824.75,Khách trung thành
+17117,288,1,116.19999999999999,Khách có nguy cơ rời bỏ
+17118,318,1,157.02,Khách có nguy cơ rời bỏ
+17119,3,2,606.91,Khách mới / mua ít
+17120,233,1,307.46,Khách có nguy cơ rời bỏ
+17122,119,1,138.32,Khách mới / mua ít
+17123,162,1,345.29999999999995,Khách có nguy cơ rời bỏ
+17124,185,1,294.24,Khách có nguy cơ rời bỏ
+17125,50,1,230.5,Khách mới / mua ít
+17126,152,5,989.45,Khách trung thành
+17128,335,1,157.09,Khách có nguy cơ rời bỏ
+17131,5,5,2463.17,Khách trung thành
+17133,16,7,4892.240000000001,Khách VIP
+17134,107,2,413.2,Khách mới / mua ít
+17135,16,7,1139.73,Khách trung thành
+17138,276,1,380.5,Khách có nguy cơ rời bỏ
+17139,16,12,10617.77,Khách VIP
+17140,247,1,454.12,Khách có nguy cơ rời bỏ
+17142,239,1,579.0,Khách có nguy cơ rời bỏ
+17144,1,2,984.57,Khách trung thành
+17146,106,3,749.78,Khách trung thành
+17147,23,4,1714.59,Khách trung thành
+17148,52,1,124.88,Khách mới / mua ít
+17152,195,3,1689.5,Khách trung thành
+17153,24,1,213.78,Khách mới / mua ít
+17154,75,1,329.34,Khách mới / mua ít
+17155,18,2,251.70000000000002,Khách mới / mua ít
+17157,8,2,319.0,Khách mới / mua ít
+17158,32,3,1266.97,Khách trung thành
+17159,22,3,1538.88,Khách trung thành
+17160,31,6,3518.03,Khách trung thành
+17162,29,10,1715.46,Khách VIP
+17163,22,2,293.1,Khách mới / mua ít
+17164,33,7,2467.35,Khách trung thành
+17165,284,1,158.68,Khách có nguy cơ rời bỏ
+17166,39,2,206.34,Khách mới / mua ít
+17169,58,2,835.78,Khách trung thành
+17171,289,1,224.91,Khách có nguy cơ rời bỏ
+17172,79,1,317.76,Khách mới / mua ít
+17173,5,8,3766.6,Khách VIP
+17174,218,1,59.9,Khách có nguy cơ rời bỏ
+17175,44,4,1443.69,Khách trung thành
+17176,202,1,306.13,Khách có nguy cơ rời bỏ
+17179,178,3,711.79,Khách có nguy cơ rời bỏ
+17180,56,4,771.22,Khách trung thành
+17181,57,2,239.92000000000002,Khách mới / mua ít
+17183,8,6,3330.36,Khách trung thành
+17186,47,2,144.0,Khách mới / mua ít
+17187,227,1,203.95,Khách có nguy cơ rời bỏ
+17188,11,7,2456.53,Khách trung thành
+17189,106,2,383.75,Khách mới / mua ít
+17190,59,1,249.74,Khách mới / mua ít
+17191,28,7,2093.68,Khách trung thành
+17193,36,7,1699.3000000000002,Khách trung thành
+17194,361,1,226.78,Khách có nguy cơ rời bỏ
+17197,30,1,1013.01,Khách mới / mua ít
+17198,24,3,692.22,Khách trung thành
+17201,54,1,289.78,Khách mới / mua ít
+17203,36,6,3560.08,Khách trung thành
+17204,175,4,1535.16,Khách trung thành
+17205,54,1,384.08,Khách mới / mua ít
+17206,53,1,204.24,Khách mới / mua ít
+17211,27,8,2302.2200000000003,Khách VIP
+17212,253,1,226.85,Khách có nguy cơ rời bỏ
+17213,40,7,2765.33,Khách trung thành
+17214,60,6,974.12,Khách trung thành
+17217,234,1,113.5,Khách có nguy cơ rời bỏ
+17218,4,10,1951.97,Khách VIP
+17219,32,1,114.23,Khách mới / mua ít
+17220,24,14,3187.55,Khách VIP
+17221,7,2,334.48,Khách mới / mua ít
+17222,65,1,328.65,Khách mới / mua ít
+17223,310,2,381.89,Khách có nguy cơ rời bỏ
+17226,309,1,393.49,Khách có nguy cơ rời bỏ
+17227,19,6,939.32,Khách trung thành
+17228,16,8,1906.09,Khách trung thành
+17229,96,2,318.76,Khách mới / mua ít
+17230,264,8,3476.17,Khách trung thành
+17231,12,10,3093.92,Khách VIP
+17232,3,2,417.77,Khách mới / mua ít
+17233,35,1,190.88,Khách mới / mua ít
+17234,183,1,149.89000000000001,Khách có nguy cơ rời bỏ
+17235,25,2,550.06,Khách mới / mua ít
+17236,13,6,916.13,Khách trung thành
+17237,11,2,314.69,Khách mới / mua ít
+17238,3,17,3719.1,Khách VIP
+17239,313,1,382.5,Khách có nguy cơ rời bỏ
+17242,108,2,1135.04,Khách trung thành
+17243,1,26,8521.7,Khách VIP
+17244,53,1,954.9,Khách mới / mua ít
+17245,205,1,171.45,Khách có nguy cơ rời bỏ
+17247,15,1,280.09000000000003,Khách mới / mua ít
+17248,120,1,318.65,Khách mới / mua ít
+17250,4,2,381.97,Khách mới / mua ít
+17251,363,1,269.83,Khách có nguy cơ rời bỏ
+17252,117,2,348.91,Khách mới / mua ít
+17253,18,1,178.26,Khách mới / mua ít
+17254,5,2,271.19,Khách mới / mua ít
+17255,41,2,291.48,Khách mới / mua ít
+17256,107,2,240.0,Khách mới / mua ít
+17259,148,2,581.23,Khách mới / mua ít
+17262,52,5,1253.3600000000001,Khách trung thành
+17263,208,1,63.440000000000005,Khách có nguy cơ rời bỏ
+17265,139,2,550.01,Khách mới / mua ít
+17266,2,3,296.58,Khách mới / mua ít
+17267,127,2,317.2,Khách mới / mua ít
+17268,108,4,763.64,Khách trung thành
+17272,42,4,2148.63,Khách trung thành
+17274,35,1,107.82,Khách mới / mua ít
+17277,228,2,1065.3500000000001,Khách có nguy cơ rời bỏ
+17278,241,1,246.04,Khách có nguy cơ rời bỏ
+17279,58,1,187.82999999999998,Khách mới / mua ít
+17282,130,3,1685.46,Khách trung thành
+17284,60,6,1642.53,Khách trung thành
+17286,22,1,151.37,Khách mới / mua ít
+17287,26,7,1049.06,Khách trung thành
+17288,9,7,1417.63,Khách trung thành
+17289,32,3,931.02,Khách trung thành
+17290,4,2,513.01,Khách mới / mua ít
+17291,308,1,550.8000000000001,Khách có nguy cơ rời bỏ
+17293,8,9,1854.06,Khách VIP
+17295,29,3,547.0,Khách trung thành
+17297,17,1,128.18,Khách mới / mua ít
+17298,101,2,498.42,Khách mới / mua ít
+17299,12,4,656.61,Khách trung thành
+17301,21,1,163.24,Khách mới / mua ít
+17302,15,5,1135.63,Khách trung thành
+17303,361,1,250.04,Khách có nguy cơ rời bỏ
+17306,11,19,8631.31,Khách VIP
+17309,95,1,82.75,Khách mới / mua ít
+17311,78,2,1384.85,Khách trung thành
+17312,139,3,644.3,Khách trung thành
+17313,31,1,2328.84,Khách trung thành
+17314,25,8,2527.92,Khách VIP
+17315,2,36,6228.3,Khách VIP
+17317,46,3,2600.34,Khách trung thành
+17320,100,3,1200.6200000000001,Khách trung thành
+17321,8,2,657.16,Khách mới / mua ít
+17323,15,7,898.17,Khách trung thành
+17324,18,4,986.48,Khách trung thành
+17325,280,1,96.8,Khách có nguy cơ rời bỏ
+17329,14,2,523.11,Khách mới / mua ít
+17330,23,2,363.9,Khách mới / mua ít
+17331,124,1,175.2,Khách mới / mua ít
+17333,86,1,494.25,Khách mới / mua ít
+17334,302,2,307.02,Khách có nguy cơ rời bỏ
+17337,151,4,1970.66,Khách trung thành
+17338,17,8,6484.75,Khách VIP
+17339,94,2,243.36,Khách mới / mua ít
+17340,30,11,12322.69,Khách VIP
+17341,157,3,682.29,Khách trung thành
+17343,355,1,193.64,Khách có nguy cơ rời bỏ
+17344,46,1,157.62,Khách mới / mua ít
+17345,15,4,519.6899999999999,Khách trung thành
+17346,4,15,2602.6,Khách VIP
+17347,86,1,228.96,Khách mới / mua ít
+17348,15,5,1156.6,Khách trung thành
+17349,179,1,98.25,Khách có nguy cơ rời bỏ
+17350,8,4,1251.44,Khách trung thành
+17351,36,3,587.15,Khách trung thành
+17353,129,2,1740.0,Khách trung thành
+17354,51,1,1393.06,Khách mới / mua ít
+17356,312,1,178.22,Khách có nguy cơ rời bỏ
+17357,24,2,384.39,Khách mới / mua ít
+17358,303,2,360.81,Khách có nguy cơ rời bỏ
+17359,11,1,127.86,Khách mới / mua ít
+17360,17,3,568.24,Khách trung thành
+17361,49,3,488.2,Khách mới / mua ít
+17362,239,2,312.23,Khách có nguy cơ rời bỏ
+17364,1,11,4462.68,Khách VIP
+17365,13,8,4762.32,Khách VIP
+17367,238,1,167.55,Khách có nguy cơ rời bỏ
+17368,23,7,1315.72,Khách trung thành
+17370,73,4,446.18,Khách trung thành
+17371,17,3,418.4,Khách mới / mua ít
+17372,41,8,1337.18,Khách trung thành
+17373,40,4,646.92,Khách trung thành
+17374,219,2,495.77,Khách có nguy cơ rời bỏ
+17375,199,3,400.1,Khách có nguy cơ rời bỏ
+17376,71,2,203.2,Khách mới / mua ít
+17377,24,20,4058.32,Khách VIP
+17379,11,1,389.71999999999997,Khách mới / mua ít
+17381,9,29,20275.61,Khách VIP
+17382,65,1,65.4,Khách mới / mua ít
+17383,4,1,193.39000000000001,Khách mới / mua ít
+17384,19,2,336.4,Khách mới / mua ít
+17385,15,1,256.11,Khách mới / mua ít
+17386,8,6,2686.42,Khách trung thành
+17387,20,2,746.81,Khách mới / mua ít
+17388,78,4,1259.56,Khách trung thành
+17389,1,34,31742.48,Khách VIP
+17391,164,2,508.8,Khách có nguy cơ rời bỏ
+17392,307,2,411.27,Khách có nguy cơ rời bỏ
+17394,219,1,203.86999999999998,Khách có nguy cơ rời bỏ
+17396,39,7,7312.8,Khách VIP
+17397,22,2,681.41,Khách mới / mua ít
+17398,115,3,653.38,Khách trung thành
+17400,126,5,2097.84,Khách trung thành
+17402,5,12,2598.85,Khách VIP
+17403,36,1,263.92,Khách mới / mua ít
+17404,4,13,31363.82,Khách VIP
+17405,1,3,1031.41,Khách trung thành
+17406,333,3,1889.42,Khách có nguy cơ rời bỏ
+17408,163,1,32.65,Khách có nguy cơ rời bỏ
+17409,185,2,771.85,Khách có nguy cơ rời bỏ
+17410,16,5,1214.72,Khách trung thành
+17411,12,3,778.94,Khách trung thành
+17412,3,7,1258.06,Khách trung thành
+17414,44,2,778.0,Khách mới / mua ít
+17415,80,1,507.84,Khách mới / mua ít
+17416,30,7,6838.34,Khách VIP
+17418,42,2,463.46000000000004,Khách mới / mua ít
+17419,11,12,4211.72,Khách VIP
+17420,50,3,598.83,Khách trung thành
+17422,16,6,1969.93,Khách trung thành
+17423,46,2,698.41,Khách mới / mua ít
+17425,19,2,759.17,Khách mới / mua ít
+17426,8,6,5022.26,Khách VIP
+17427,72,1,100.8,Khách mới / mua ít
+17428,1,28,17246.9,Khách VIP
+17429,128,3,524.9200000000001,Khách mới / mua ít
+17430,33,2,265.76,Khách mới / mua ít
+17431,313,1,403.3,Khách có nguy cơ rời bỏ
+17432,18,2,365.76,Khách mới / mua ít
+17433,88,1,303.15999999999997,Khách mới / mua ít
+17434,2,7,2348.87,Khách trung thành
+17436,2,2,216.29999999999998,Khách mới / mua ít
+17438,254,1,388.45000000000005,Khách có nguy cơ rời bỏ
+17440,157,3,186.42000000000002,Khách mới / mua ít
+17442,37,6,2248.56,Khách trung thành
+17443,220,1,534.24,Khách có nguy cơ rời bỏ
+17444,152,2,2389.1,Khách trung thành
+17446,177,2,120.9,Khách có nguy cơ rời bỏ
+17447,40,2,541.53,Khách mới / mua ít
+17449,2,7,2500.21,Khách trung thành
+17450,8,45,189607.53,Khách VIP
+17451,1,7,1674.3,Khách trung thành
+17453,18,2,486.71999999999997,Khách mới / mua ít
+17454,192,4,517.53,Khách có nguy cơ rời bỏ
+17455,204,1,131.7,Khách có nguy cơ rời bỏ
+17456,365,1,249.86,Khách có nguy cơ rời bỏ
+17457,127,5,1737.7,Khách trung thành
+17458,15,1,316.5,Khách mới / mua ít
+17459,43,2,657.3,Khách mới / mua ít
+17460,94,6,462.58000000000004,Khách trung thành
+17461,23,3,735.82,Khách trung thành
+17462,60,2,675.69,Khách mới / mua ít
+17463,16,5,1875.86,Khách trung thành
+17464,158,1,289.96000000000004,Khách mới / mua ít
+17466,10,2,763.28,Khách mới / mua ít
+17468,10,2,137.0,Khách mới / mua ít
+17469,16,5,1857.81,Khách trung thành
+17470,45,5,1125.07,Khách trung thành
+17472,191,3,697.54,Khách có nguy cơ rời bỏ
+17475,79,1,194.37,Khách mới / mua ít
+17480,78,1,511.82,Khách mới / mua ít
+17481,4,4,1255.59,Khách trung thành
+17483,65,3,414.04,Khách mới / mua ít
+17486,261,1,396.87,Khách có nguy cơ rời bỏ
+17489,59,2,376.64,Khách mới / mua ít
+17490,1,7,2072.04,Khách trung thành
+17491,1,10,3558.87,Khách VIP
+17492,248,1,374.57,Khách có nguy cơ rời bỏ
+17495,8,2,497.56,Khách mới / mua ít
+17496,359,1,271.05,Khách có nguy cơ rời bỏ
+17498,76,1,272.22,Khách mới / mua ít
+17499,290,1,622.88,Khách có nguy cơ rời bỏ
+17500,17,3,1138.0,Khách trung thành
+17501,221,2,288.6,Khách có nguy cơ rời bỏ
+17502,9,4,689.1,Khách trung thành
+17503,3,2,558.96,Khách mới / mua ít
+17504,206,9,2745.2799999999997,Khách trung thành
+17505,162,2,1145.84,Khách trung thành
+17506,76,1,302.2,Khách mới / mua ít
+17507,262,2,605.58,Khách có nguy cơ rời bỏ
+17508,281,1,387.31,Khách có nguy cơ rời bỏ
+17509,58,8,6083.64,Khách VIP
+17510,25,1,308.48,Khách mới / mua ít
+17511,3,31,88640.38,Khách VIP
+17512,29,10,2924.9900000000002,Khách VIP
+17513,72,1,513.2,Khách mới / mua ít
+17514,128,1,208.65,Khách mới / mua ít
+17515,31,4,639.02,Khách trung thành
+17516,15,5,764.88,Khách trung thành
+17517,309,1,153.94,Khách có nguy cơ rời bỏ
+17519,17,6,1844.02,Khách trung thành
+17520,54,1,546.81,Khách mới / mua ít
+17521,30,3,723.2099999999999,Khách trung thành
+17522,2,5,1066.15,Khách trung thành
+17523,11,4,652.74,Khách trung thành
+17524,361,1,145.0,Khách có nguy cơ rời bỏ
+17525,360,1,422.70000000000005,Khách có nguy cơ rời bỏ
+17526,5,4,918.1,Khách trung thành
+17527,54,4,898.8100000000001,Khách trung thành
+17528,1,8,3628.5,Khách VIP
+17530,1,10,2362.53,Khách VIP
+17531,190,1,296.7,Khách có nguy cơ rời bỏ
+17534,54,1,223.36,Khách mới / mua ít
+17535,280,1,164.4,Khách có nguy cơ rời bỏ
+17536,177,1,76.5,Khách có nguy cơ rời bỏ
+17537,30,2,887.67,Khách trung thành
+17538,26,1,98.42,Khách mới / mua ít
+17540,25,2,578.9,Khách mới / mua ít
+17542,270,1,170.75,Khách có nguy cơ rời bỏ
+17545,43,3,642.32,Khách trung thành
+17549,24,2,148.86,Khách mới / mua ít
+17550,197,3,267.16,Khách có nguy cơ rời bỏ
+17551,359,1,290.34,Khách có nguy cơ rời bỏ
+17552,60,4,930.41,Khách trung thành
+17553,130,1,1487.6,Khách mới / mua ít
+17554,1,5,1952.45,Khách trung thành
+17555,20,2,480.31,Khách mới / mua ít
+17556,206,1,157.9,Khách có nguy cơ rời bỏ
+17557,14,3,541.46,Khách trung thành
+17560,95,4,854.95,Khách trung thành
+17561,19,1,165.12,Khách mới / mua ít
+17562,14,7,1107.38,Khách trung thành
+17564,24,3,454.01,Khách mới / mua ít
+17566,8,2,869.77,Khách trung thành
+17567,7,8,4331.48,Khách VIP
+17569,332,1,344.14,Khách có nguy cơ rời bỏ
+17571,50,4,1424.42,Khách trung thành
+17572,71,4,226.75000000000003,Khách mới / mua ít
+17573,29,3,362.9,Khách mới / mua ít
+17574,243,1,185.65,Khách có nguy cơ rời bỏ
+17576,8,19,3437.78,Khách VIP
+17578,218,1,124.74,Khách có nguy cơ rời bỏ
+17579,5,3,448.90000000000003,Khách mới / mua ít
+17580,253,3,212.77,Khách có nguy cơ rời bỏ
+17581,1,25,10788.64,Khách VIP
+17582,236,1,175.27,Khách có nguy cơ rời bỏ
+17584,7,2,1227.3,Khách trung thành
+17585,109,4,1116.68,Khách trung thành
+17588,100,3,1240.2,Khách trung thành
+17589,60,4,2402.92,Khách trung thành
+17590,2,3,1466.77,Khách trung thành
+17591,73,7,2192.7200000000003,Khách trung thành
+17593,4,5,3908.86,Khách trung thành
+17594,85,2,993.18,Khách trung thành
+17595,12,2,386.69,Khách mới / mua ít
+17596,23,7,2806.69,Khách trung thành
+17597,214,1,2044.3700000000001,Khách có nguy cơ rời bỏ
+17600,18,1,161.67000000000002,Khách mới / mua ít
+17601,239,1,116.00999999999999,Khách có nguy cơ rời bỏ
+17602,2,6,5018.92,Khách VIP
+17603,78,1,394.72,Khách mới / mua ít
+17604,217,2,309.36,Khách có nguy cơ rời bỏ
+17608,33,2,191.99,Khách mới / mua ít
+17609,41,5,1098.28,Khách trung thành
+17611,7,15,3956.02,Khách VIP
+17612,53,6,2008.55,Khách trung thành
+17613,23,14,4515.3,Khách VIP
+17614,57,1,386.32,Khách mới / mua ít
+17615,130,3,329.6,Khách mới / mua ít
+17616,174,3,571.1999999999999,Khách có nguy cơ rời bỏ
+17618,6,3,930.28,Khách trung thành
+17619,312,1,214.37,Khách có nguy cơ rời bỏ
+17620,60,1,81.44,Khách mới / mua ít
+17621,21,3,1379.9,Khách trung thành
+17623,33,1,527.0500000000001,Khách mới / mua ít
+17624,15,2,843.48,Khách trung thành
+17625,18,4,2020.4,Khách trung thành
+17628,81,1,75.75,Khách mới / mua ít
+17629,6,8,1784.12,Khách trung thành
+17630,170,2,503.59999999999997,Khách có nguy cơ rời bỏ
+17631,2,3,528.33,Khách trung thành
+17633,31,4,1309.84,Khách trung thành
+17634,36,9,2358.59,Khách VIP
+17636,19,1,285.56,Khách mới / mua ít
+17637,31,2,547.0600000000001,Khách mới / mua ít
+17639,276,1,108.5,Khách có nguy cơ rời bỏ
+17640,87,1,621.66,Khách mới / mua ít
+17642,120,2,712.29,Khách mới / mua ít
+17643,373,1,101.55,Khách có nguy cơ rời bỏ
+17644,1,11,2840.08,Khách VIP
+17646,219,3,1008.39,Khách có nguy cơ rời bỏ
+17647,65,1,133.06,Khách mới / mua ít
+17648,61,4,1797.5,Khách trung thành
+17649,138,1,868.49,Khách mới / mua ít
+17650,21,1,166.08,Khách mới / mua ít
+17651,12,10,3927.15,Khách VIP
+17652,25,12,4805.08,Khách VIP
+17653,37,4,1207.56,Khách trung thành
+17654,277,1,117.55,Khách có nguy cơ rời bỏ
+17655,11,7,2571.7400000000002,Khách trung thành
+17656,73,5,1674.69,Khách trung thành
+17658,26,2,546.58,Khách mới / mua ít
+17659,17,12,2958.91,Khách VIP
+17660,141,1,178.75,Khách mới / mua ít
+17663,26,7,1802.91,Khách trung thành
+17664,19,2,604.64,Khách mới / mua ít
+17666,4,2,728.16,Khách mới / mua ít
+17667,66,5,2055.51,Khách trung thành
+17668,1,2,347.75,Khách mới / mua ít
+17669,43,7,3406.7200000000003,Khách VIP
+17670,228,1,205.7,Khách có nguy cơ rời bỏ
+17671,16,4,1301.03,Khách trung thành
+17672,50,2,3147.57,Khách trung thành
+17673,2,6,1594.97,Khách trung thành
+17674,74,2,551.04,Khách mới / mua ít
+17675,1,31,20198.7,Khách VIP
+17676,4,6,1371.18,Khách trung thành
+17677,2,30,16303.53,Khách VIP
+17678,264,1,298.11,Khách có nguy cơ rời bỏ
+17679,53,2,1992.1100000000001,Khách trung thành
+17680,24,1,184.4,Khách mới / mua ít
+17682,10,6,2474.33,Khách trung thành
+17684,44,1,239.41,Khách mới / mua ít
+17685,17,7,3155.83,Khách VIP
+17686,7,7,5739.46,Khách VIP
+17690,30,15,4726.8,Khách VIP
+17691,358,2,290.40000000000003,Khách có nguy cơ rời bỏ
+17692,127,4,725.5799999999999,Khách trung thành
+17693,137,1,200.47,Khách mới / mua ít
+17694,142,1,283.12,Khách mới / mua ít
+17695,132,2,765.34,Khách mới / mua ít
+17696,38,8,2285.71,Khách VIP
+17697,236,1,338.95,Khách có nguy cơ rời bỏ
+17698,261,1,154.95,Khách có nguy cơ rời bỏ
+17700,17,4,2518.7400000000002,Khách trung thành
+17701,253,1,417.95,Khách có nguy cơ rời bỏ
+17702,30,4,1807.87,Khách trung thành
+17703,35,3,798.74,Khách trung thành
+17704,169,2,885.19,Khách có nguy cơ rời bỏ
+17705,3,9,1808.52,Khách VIP
+17706,4,17,10123.91,Khách VIP
+17707,185,2,152.4,Khách có nguy cơ rời bỏ
+17708,188,2,263.33,Khách có nguy cơ rời bỏ
+17709,170,1,137.45,Khách có nguy cơ rời bỏ
+17711,11,2,385.1,Khách mới / mua ít
+17712,45,1,522.91,Khách mới / mua ít
+17714,321,1,153.0,Khách có nguy cơ rời bỏ
+17715,201,1,326.4,Khách có nguy cơ rời bỏ
+17716,23,11,5550.79,Khách VIP
+17718,232,1,139.35,Khách có nguy cơ rời bỏ
+17719,38,15,5381.04,Khách VIP
+17720,26,4,1195.94,Khách trung thành
+17722,96,4,2413.84,Khách trung thành
+17723,127,6,3276.4000000000005,Khách trung thành
+17724,71,3,1009.2,Khách trung thành
+17725,16,11,3412.23,Khách VIP
+17727,15,1,1042.55,Khách mới / mua ít
+17728,4,3,2876.01,Khách trung thành
+17730,3,13,5298.4800000000005,Khách VIP
+17731,79,4,929.2,Khách trung thành
+17732,373,1,303.97,Khách có nguy cơ rời bỏ
+17733,39,2,692.19,Khách mới / mua ít
+17734,54,3,700.63,Khách trung thành
+17735,2,19,13110.02,Khách VIP
+17736,9,2,337.49,Khách mới / mua ít
+17737,9,2,168.24,Khách mới / mua ít
+17738,19,4,1879.05,Khách trung thành
+17739,12,7,2791.35,Khách trung thành
+17742,113,2,355.11,Khách mới / mua ít
+17744,4,6,2322.4,Khách trung thành
+17746,240,1,110.25,Khách có nguy cơ rời bỏ
+17747,113,1,71.4,Khách mới / mua ít
+17749,178,2,674.52,Khách có nguy cơ rời bỏ
+17750,5,9,1694.16,Khách VIP
+17752,359,1,80.64,Khách có nguy cơ rời bỏ
+17754,1,5,1664.65,Khách trung thành
+17757,1,30,5589.4400000000005,Khách VIP
+17758,19,8,3408.2000000000003,Khách VIP
+17759,17,3,818.71,Khách trung thành
+17760,22,2,287.59,Khách mới / mua ít
+17761,33,1,712.78,Khách mới / mua ít
+17763,263,1,15.0,Khách có nguy cơ rời bỏ
+17764,51,2,772.55,Khách mới / mua ít
+17765,159,3,367.63,Khách mới / mua ít
+17767,15,1,271.2,Khách mới / mua ít
+17768,8,3,2081.9,Khách trung thành
+17769,13,10,3935.03,Khách VIP
+17770,199,5,1143.27,Khách trung thành
+17771,57,2,245.33,Khách mới / mua ít
+17772,11,2,173.45,Khách mới / mua ít
+17774,97,4,1213.73,Khách trung thành
+17775,255,1,56.4,Khách có nguy cơ rời bỏ
+17777,25,3,647.56,Khách trung thành
+17779,21,3,637.82,Khách trung thành
+17781,159,2,188.02,Khách có nguy cơ rời bỏ
+17783,72,2,283.47,Khách mới / mua ít
+17785,53,1,131.94,Khách mới / mua ít
+17786,85,2,266.85,Khách mới / mua ít
+17787,153,4,1817.54,Khách trung thành
+17788,74,2,1112.95,Khách trung thành
+17789,281,1,225.9,Khách có nguy cơ rời bỏ
+17790,27,14,1964.3,Khách VIP
+17791,30,1,106.1,Khách mới / mua ít
+17793,25,1,300.34,Khách mới / mua ít
+17795,180,2,342.83,Khách có nguy cơ rời bỏ
+17796,40,4,690.0,Khách trung thành
+17797,22,3,780.43,Khách trung thành
+17799,22,10,3009.32,Khách VIP
+17800,37,9,1186.21,Khách trung thành
+17802,82,3,1285.04,Khách trung thành
+17805,74,1,512.31,Khách mới / mua ít
+17806,11,1,546.04,Khách mới / mua ít
+17809,16,12,5345.91,Khách VIP
+17811,4,39,7661.12,Khách VIP
+17812,13,4,699.81,Khách trung thành
+17813,14,5,1657.37,Khách trung thành
+17816,37,4,36.56,Khách mới / mua ít
+17817,4,3,387.68,Khách mới / mua ít
+17819,72,7,3704.87,Khách VIP
+17824,51,1,298.4,Khách mới / mua ít
+17827,5,5,1987.33,Khách trung thành
+17828,23,4,1125.29,Khách trung thành
+17829,299,1,889.24,Khách có nguy cơ rời bỏ
+17830,2,3,398.7,Khách mới / mua ít
+17831,33,1,35.400000000000006,Khách mới / mua ít
+17832,50,1,155.37,Khách mới / mua ít
+17835,3,3,342.24,Khách mới / mua ít
+17836,47,1,109.83,Khách mới / mua ít
+17837,42,8,1525.38,Khách trung thành
+17838,27,5,2272.2,Khách trung thành
+17839,42,1,318.15,Khách mới / mua ít
+17841,2,124,39955.45,Khách VIP
+17843,303,1,197.73,Khách có nguy cơ rời bỏ
+17844,107,1,51.559999999999995,Khách mới / mua ít
+17848,81,9,901.1999999999999,Khách trung thành
+17849,218,4,605.8000000000001,Khách có nguy cơ rời bỏ
+17850,372,34,5333.25,Khách VIP
+17852,12,2,114.34,Khách mới / mua ít
+17854,185,2,311.26,Khách có nguy cơ rời bỏ
+17855,373,1,208.97,Khách có nguy cơ rời bỏ
+17856,2,4,1418.03,Khách trung thành
+17857,4,22,25229.04,Khách VIP
+17858,6,12,5140.66,Khách VIP
+17859,305,1,141.92000000000002,Khách có nguy cơ rời bỏ
+17860,369,1,226.45000000000002,Khách có nguy cơ rời bỏ
+17861,3,8,2097.88,Khách VIP
+17862,324,1,330.9,Khách có nguy cơ rời bỏ
+17863,59,6,3160.0,Khách trung thành
+17864,13,3,554.85,Khách trung thành
+17865,31,19,10422.220000000001,Khách VIP
+17866,143,1,329.65,Khách mới / mua ít
+17867,30,6,596.27,Khách trung thành
+17869,107,5,428.18,Khách trung thành
+17870,2,12,1860.94,Khách VIP
+17871,205,1,155.9,Khách có nguy cơ rời bỏ
+17873,80,5,1669.18,Khách trung thành
+17874,185,6,658.26,Khách trung thành
+17877,170,1,237.61,Khách có nguy cơ rời bỏ
+17878,44,1,379.45,Khách mới / mua ít
+17879,174,1,178.51999999999998,Khách có nguy cơ rời bỏ
+17880,365,1,458.92,Khách có nguy cơ rời bỏ
+17881,304,1,133.35000000000002,Khách có nguy cơ rời bỏ
+17883,3,4,664.34,Khách trung thành
+17884,4,4,695.0699999999999,Khách trung thành
+17885,12,1,156.34,Khách mới / mua ít
+17886,32,3,869.28,Khách trung thành
+17887,129,1,111.35,Khách mới / mua ít
+17888,38,7,515.73,Khách trung thành
+17889,212,2,201.37,Khách có nguy cơ rời bỏ
+17890,323,2,586.89,Khách có nguy cơ rời bỏ
+17891,162,1,203.85999999999999,Khách có nguy cơ rời bỏ
+17892,56,3,244.1,Khách mới / mua ít
+17893,225,1,107.21,Khách có nguy cơ rời bỏ
+17894,72,8,1118.54,Khách trung thành
+17895,44,1,95.45,Khách mới / mua ít
+17896,23,1,256.32,Khách mới / mua ít
+17897,173,3,541.8100000000001,Khách có nguy cơ rời bỏ
+17898,85,2,152.06,Khách mới / mua ít
+17899,159,1,154.55,Khách có nguy cơ rời bỏ
+17900,190,1,15.0,Khách có nguy cơ rời bỏ
+17901,29,1,110.38,Khách mới / mua ít
+17904,21,1,181.07,Khách mới / mua ít
+17905,71,4,798.99,Khách trung thành
+17906,247,1,72.9,Khách có nguy cơ rời bỏ
+17908,374,1,232.03,Khách có nguy cơ rời bỏ
+17911,9,1,366.23,Khách mới / mua ít
+17912,310,5,300.11,Khách có nguy cơ rời bỏ
+17913,59,2,408.65,Khách mới / mua ít
+17914,4,1,329.36,Khách mới / mua ít
+17917,45,3,335.03,Khách mới / mua ít
+17919,88,1,1304.04,Khách mới / mua ít
+17920,4,17,4107.6,Khách VIP
+17921,64,4,820.23,Khách trung thành
+17923,282,1,207.50000000000003,Khách có nguy cơ rời bỏ
+17924,12,7,2962.5,Khách VIP
+17925,373,1,244.08,Khách có nguy cơ rời bỏ
+17926,133,2,397.29,Khách mới / mua ít
+17928,45,2,184.46,Khách mới / mua ít
+17929,11,4,843.0,Khách trung thành
+17930,36,5,1740.48,Khách trung thành
+17931,134,2,408.36,Khách mới / mua ít
+17932,29,3,1331.57,Khách trung thành
+17934,52,2,704.25,Khách mới / mua ít
+17935,138,2,142.89,Khách mới / mua ít
+17936,5,1,380.13,Khách mới / mua ít
+17937,9,7,4301.22,Khách VIP
+17939,160,1,99.14,Khách có nguy cơ rời bỏ
+17940,49,9,2152.1800000000003,Khách VIP
+17941,131,1,304.56,Khách mới / mua ít
+17942,8,1,77.50000000000001,Khách mới / mua ít
+17946,233,2,149.57999999999998,Khách có nguy cơ rời bỏ
+17947,37,1,176.68,Khách mới / mua ít
+17948,147,1,358.56000000000006,Khách mới / mua ít
+17949,1,40,54050.94,Khách VIP
+17950,72,3,472.12,Khách mới / mua ít
+17951,40,3,1008.5400000000001,Khách trung thành
+17954,5,12,2294.23,Khách VIP
+17955,199,4,557.3,Khách có nguy cơ rời bỏ
+17956,249,1,12.75,Khách có nguy cơ rời bỏ
+17957,66,1,110.72,Khách mới / mua ít
+17958,117,1,508.4599999999999,Khách mới / mua ít
+17960,171,1,73.78,Khách có nguy cơ rời bỏ
+17961,21,39,1296.44,Khách VIP
+17962,142,1,102.41,Khách mới / mua ít
+17964,32,2,463.21,Khách mới / mua ít
+17965,38,14,2599.19,Khách VIP
+17966,38,5,1098.43,Khách trung thành
+17967,372,1,112.27,Khách có nguy cơ rời bỏ
+17968,374,1,265.1,Khách có nguy cơ rời bỏ
+17969,166,2,228.2,Khách có nguy cơ rời bỏ
+17970,211,1,562.79,Khách có nguy cơ rời bỏ
+17972,242,1,135.19,Khách có nguy cơ rời bỏ
+17973,52,1,337.04,Khách mới / mua ít
+17974,25,3,703.99,Khách trung thành
+17975,15,13,4400.76,Khách VIP
+17976,372,1,321.79,Khách có nguy cơ rời bỏ
+17977,29,1,288.14,Khách mới / mua ít
+17978,365,1,300.91999999999996,Khách có nguy cơ rời bỏ
+17979,36,4,709.11,Khách trung thành
+17980,166,3,811.45,Khách trung thành
+17984,145,1,152.68,Khách mới / mua ít
+17985,22,1,631.35,Khách mới / mua ít
+17986,56,1,20.8,Khách mới / mua ít
+17987,185,1,198.57,Khách có nguy cơ rời bỏ
+17988,12,7,191.17000000000002,Khách trung thành
+17990,237,3,630.84,Khách có nguy cơ rời bỏ
+17991,225,2,93.35,Khách có nguy cơ rời bỏ
+17994,122,4,626.09,Khách trung thành
+17995,282,1,76.1,Khách có nguy cơ rời bỏ
+17997,74,8,1892.86,Khách trung thành
+17999,37,2,380.39,Khách mới / mua ít
+18001,12,2,415.13,Khách mới / mua ít
+18004,362,1,157.92,Khách có nguy cơ rời bỏ
+18005,4,2,226.47,Khách mới / mua ít
+18006,23,1,444.68,Khách mới / mua ít
+18008,70,9,2116.19,Khách VIP
+18009,235,1,247.39,Khách có nguy cơ rời bỏ
+18010,257,1,174.8,Khách có nguy cơ rời bỏ
+18011,373,1,102.78999999999999,Khách có nguy cơ rời bỏ
+18013,155,2,187.29,Khách mới / mua ít
+18014,28,1,154.27,Khách mới / mua ít
+18015,4,1,120.03,Khách mới / mua ít
+18016,32,5,1477.66,Khách trung thành
+18017,81,3,523.0,Khách mới / mua ít
+18018,108,2,122.14,Khách mới / mua ít
+18019,52,1,38.45,Khách mới / mua ít
+18022,36,1,612.72,Khách mới / mua ít
+18024,153,2,236.77999999999997,Khách mới / mua ít
+18027,99,1,115.31,Khách mới / mua ít
+18030,4,2,230.64999999999998,Khách mới / mua ít
+18032,334,1,73.5,Khách có nguy cơ rời bỏ
+18033,65,1,93.82000000000001,Khách mới / mua ít
+18034,22,2,418.68,Khách mới / mua ít
+18035,36,3,713.89,Khách trung thành
+18036,32,3,403.12,Khách mới / mua ít
+18037,154,6,70.02,Khách mới / mua ít
+18040,19,2,357.20000000000005,Khách mới / mua ít
+18041,12,21,4075.12,Khách VIP
+18042,54,1,165.04999999999998,Khách mới / mua ít
+18043,25,3,529.29,Khách trung thành
+18044,4,10,2088.6,Khách VIP
+18045,45,1,178.34,Khách mới / mua ít
+18048,203,2,172.29000000000002,Khách có nguy cơ rời bỏ
+18050,359,1,74.4,Khách có nguy cơ rời bỏ
+18053,71,1,300.02,Khách mới / mua ít
+18055,7,10,6743.49,Khách VIP
+18056,288,1,363.65,Khách có nguy cơ rời bỏ
+18058,10,1,170.16,Khách mới / mua ít
+18059,23,3,306.46,Khách mới / mua ít
+18061,22,10,2119.41,Khách VIP
+18062,173,3,720.52,Khách trung thành
+18064,133,2,814.0,Khách mới / mua ít
+18065,6,14,2392.83,Khách VIP
+18066,75,1,318.0,Khách mới / mua ít
+18067,40,1,396.33,Khách mới / mua ít
+18068,289,1,101.69999999999999,Khách có nguy cơ rời bỏ
+18069,26,5,1999.34,Khách trung thành
+18071,258,2,453.0,Khách có nguy cơ rời bỏ
+18072,186,1,20.04,Khách có nguy cơ rời bỏ
+18073,114,12,3859.82,Khách VIP
+18074,374,1,489.6,Khách có nguy cơ rời bỏ
+18075,23,10,2589.8,Khách VIP
+18077,8,11,2584.41,Khách VIP
+18078,217,2,336.13,Khách có nguy cơ rời bỏ
+18079,45,4,3613.15,Khách trung thành
+18080,19,2,1231.5,Khách trung thành
+18081,36,3,343.45,Khách mới / mua ít
+18082,26,1,680.84,Khách mới / mua ít
+18084,16,1,90.47999999999999,Khách mới / mua ít
+18085,330,2,689.95,Khách có nguy cơ rời bỏ
+18086,274,1,101.34,Khách có nguy cơ rời bỏ
+18087,291,1,3202.9199999999996,Khách có nguy cơ rời bỏ
+18088,61,1,166.03,Khách mới / mua ít
+18092,2,11,9068.26,Khách VIP
+18093,93,4,2106.52,Khách trung thành
+18094,82,7,3017.3,Khách trung thành
+18095,313,2,580.0500000000001,Khách có nguy cơ rời bỏ
+18096,12,3,849.06,Khách trung thành
+18097,8,6,2662.4,Khách trung thành
+18099,127,1,168.31,Khách mới / mua ít
+18101,11,2,222.4,Khách mới / mua ít
+18102,1,60,259657.3,Khách VIP
+18104,37,1,754.64,Khách mới / mua ít
+18105,38,1,113.48000000000002,Khách mới / mua ít
+18106,330,1,421.9,Khách có nguy cơ rời bỏ
+18108,254,1,271.0,Khách có nguy cơ rời bỏ
+18109,2,26,7902.07,Khách VIP
+18110,20,1,171.5,Khách mới / mua ít
+18112,12,2,352.69,Khách mới / mua ít
+18113,369,1,76.32000000000001,Khách có nguy cơ rời bỏ
+18114,290,1,220.1,Khách có nguy cơ rời bỏ
+18116,68,8,1399.51,Khách trung thành
+18117,26,1,314.4,Khách mới / mua ít
+18118,11,26,5574.58,Khách VIP
+18119,368,1,180.7,Khách có nguy cơ rời bỏ
+18120,214,1,111.15,Khách có nguy cơ rời bỏ
+18121,149,2,653.3,Khách mới / mua ít
+18122,8,6,1791.84,Khách trung thành
+18123,24,2,574.4399999999999,Khách mới / mua ít
+18125,30,4,1131.75,Khách trung thành
+18126,61,1,198.58,Khách mới / mua ít
+18127,19,3,347.08,Khách mới / mua ít
+18129,243,1,112.55000000000001,Khách có nguy cơ rời bỏ
+18130,15,3,1059.39,Khách trung thành
+18133,212,1,931.4999999999999,Khách có nguy cơ rời bỏ
+18135,29,5,681.9100000000001,Khách trung thành
+18136,63,3,761.83,Khách trung thành
+18138,295,1,152.65,Khách có nguy cơ rời bỏ
+18139,18,6,8438.34,Khách VIP
+18142,157,2,1019.52,Khách trung thành
+18143,117,2,1000.16,Khách trung thành
+18144,8,12,2888.75,Khách VIP
+18145,13,4,2861.55,Khách trung thành
+18146,141,2,160.35000000000002,Khách mới / mua ít
+18147,46,2,179.33999999999997,Khách mới / mua ít
+18149,51,3,612.0799999999999,Khách trung thành
+18150,32,3,566.58,Khách trung thành
+18151,135,2,653.35,Khách mới / mua ít
+18154,3,2,399.19,Khách mới / mua ít
+18155,75,3,371.62,Khách mới / mua ít
+18156,13,2,675.64,Khách mới / mua ít
+18158,9,2,453.4,Khách mới / mua ít
+18159,301,1,530.15,Khách có nguy cơ rời bỏ
+18160,57,2,638.0600000000001,Khách mới / mua ít
+18161,15,5,1618.69,Khách trung thành
+18164,37,1,399.65000000000003,Khách mới / mua ít
+18165,177,1,302.46000000000004,Khách có nguy cơ rời bỏ
+18167,23,3,1298.16,Khách trung thành
+18168,176,6,1151.54,Khách trung thành
+18169,61,1,202.65,Khách mới / mua ít
+18170,33,3,980.31,Khách trung thành
+18171,59,5,1231.31,Khách trung thành
+18172,15,20,7561.68,Khách VIP
+18173,87,4,2106.84,Khách trung thành
+18174,7,1,104.0,Khách mới / mua ít
+18176,358,1,454.85,Khách có nguy cơ rời bỏ
+18177,31,6,1313.6200000000001,Khách trung thành
+18178,129,4,1590.81,Khách trung thành
+18179,9,6,1793.17,Khách trung thành
+18180,5,6,1843.75,Khách trung thành
+18181,24,1,366.85,Khách mới / mua ít
+18183,227,2,632.07,Khách có nguy cơ rời bỏ
+18184,15,1,49.8,Khách mới / mua ít
+18185,249,1,304.25,Khách có nguy cơ rời bỏ
+18188,15,3,2001.04,Khách trung thành
+18189,78,2,1090.24,Khách trung thành
+18190,192,2,284.46000000000004,Khách có nguy cơ rời bỏ
+18191,262,1,207.79999999999998,Khách có nguy cơ rời bỏ
+18192,72,1,957.97,Khách mới / mua ít
+18193,165,1,243.76,Khách có nguy cơ rời bỏ
+18194,82,1,896.0,Khách mới / mua ít
+18196,95,2,686.63,Khách mới / mua ít
+18198,4,17,5425.56,Khách VIP
+18200,106,1,150.35,Khách mới / mua ít
+18202,200,3,1396.99,Khách trung thành
+18203,157,1,160.42000000000002,Khách có nguy cơ rời bỏ
+18204,71,3,1960.95,Khách trung thành
+18205,36,2,517.36,Khách mới / mua ít
+18209,29,1,139.10000000000002,Khách mới / mua ít
+18210,2,6,2621.38,Khách trung thành
+18211,26,5,600.07,Khách trung thành
+18212,326,1,216.07,Khách có nguy cơ rời bỏ
+18213,237,1,232.48000000000002,Khách có nguy cơ rời bỏ
+18215,89,1,299.34000000000003,Khách mới / mua ít
+18216,31,1,481.75,Khách mới / mua ít
+18217,29,2,621.75,Khách mới / mua ít
+18218,211,2,616.12,Khách có nguy cơ rời bỏ
+18219,3,10,2019.77,Khách VIP
+18220,227,1,305.28000000000003,Khách có nguy cơ rời bỏ
+18221,22,5,1041.61,Khách trung thành
+18222,93,1,443.0,Khách mới / mua ít
+18223,5,14,6447.7,Khách VIP
+18224,264,1,158.95000000000002,Khách có nguy cơ rời bỏ
+18225,3,12,5476.91,Khách VIP
+18226,44,11,5228.05,Khách VIP
+18227,218,1,93.75,Khách có nguy cơ rời bỏ
+18228,57,2,779.9,Khách mới / mua ít
+18229,12,20,7276.900000000001,Khách VIP
+18230,9,7,2810.2000000000003,Khách VIP
+18231,192,5,2071.77,Khách trung thành
+18232,82,4,592.97,Khách trung thành
+18233,326,1,440.0,Khách có nguy cơ rời bỏ
+18235,72,3,1796.48,Khách trung thành
+18236,30,6,882.24,Khách trung thành
+18237,3,5,987.1,Khách trung thành
+18239,219,5,1561.6100000000001,Khách trung thành
+18240,46,1,422.58,Khách mới / mua ít
+18241,10,17,2058.09,Khách VIP
+18242,72,4,2232.4900000000002,Khách trung thành
+18245,7,7,2567.06,Khách trung thành
+18246,24,2,596.1,Khách mới / mua ít
+18248,123,2,804.02,Khách mới / mua ít
+18249,17,1,95.34,Khách mới / mua ít
+18250,310,1,349.27,Khách có nguy cơ rời bỏ
+18251,87,1,4314.72,Khách trung thành
+18252,51,2,518.27,Khách mới / mua ít
+18255,89,1,103.3,Khách mới / mua ít
+18257,39,7,2287.23,Khách trung thành
+18259,25,3,2338.6000000000004,Khách trung thành
+18260,173,6,2615.85,Khách trung thành
+18261,43,2,324.24,Khách mới / mua ít
+18262,140,1,149.48,Khách mới / mua ít
+18263,26,3,1213.1599999999999,Khách trung thành
+18265,72,2,801.51,Khách mới / mua ít
+18268,134,1,25.5,Khách mới / mua ít
+18269,366,1,138.9,Khách có nguy cơ rời bỏ
+18270,38,2,244.9,Khách mới / mua ít
+18272,3,6,3078.58,Khách trung thành
+18273,2,3,204.0,Khách mới / mua ít
+18276,44,1,335.86,Khách mới / mua ít
+18277,58,1,110.38,Khách mới / mua ít
+18278,74,1,173.9,Khách mới / mua ít
+18280,278,1,180.60000000000002,Khách có nguy cơ rời bỏ
+18281,181,1,80.82,Khách có nguy cơ rời bỏ
+18282,8,2,178.05,Khách mới / mua ít
+18283,4,16,2039.58,Khách VIP
+18287,43,3,1837.28,Khách trung thành

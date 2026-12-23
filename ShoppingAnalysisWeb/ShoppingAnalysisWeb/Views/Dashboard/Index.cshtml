@@ -1,290 +1,314 @@
 ﻿@model ShoppingAnalysisWeb.Models.AnalysisResult
 @using System.Globalization
 @{
-    ViewData["Title"] = "Dashboard";
+    Layout = null;   // trang tự dựng giao diện riêng (sidebar + nội dung), không dùng _Layout chung
     var vi = new CultureInfo("vi-VN");
+
+    // Hệ thống không biết dữ liệu tính tiền bằng gì. Đổi thành "VND" nếu dữ liệu của bạn tính bằng đồng.
+    var currencyNote = "Theo đơn vị của dữ liệu gốc";
+
+    var sessionId = ViewBag.Id as string ?? "";
+    var shortId = sessionId.Length > 8 ? sessionId[..8] : sessionId;
+
+    // Màu cố định cho từng phân khúc (tên do analyze.py đặt), dùng chung cho bảng và biểu đồ
+    var segmentColors = new Dictionary<string, string>
+    {
+        ["Khách VIP"] = "#047857",
+        ["Khách trung thành"] = "#34D399",
+        ["Khách mới / mua ít"] = "#F59E0B",
+        ["Khách có nguy cơ rời bỏ"] = "#94A3B8"
+    };
+    string ColorOf(string name) => segmentColors.TryGetValue(name, out var c) ? c : "#64748B";
+
+    var segments = Model.Clustering.Segments;
+    var segmentColorList = segments.Select(s => ColorOf(s.Name)).ToList();
     var hasPartial = Model.RevenueByMonth.Any(m => m.Partial);
+    const int previewRows = 5;   // số sản phẩm hiện sẵn trong mỗi bảng Top 10
 }
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dashboard · Phân tích mua sắm</title>
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="@Url.Content("~/css/dashboard.css")" />
+</head>
 
-<div class="d-flex justify-content-between align-items-start flex-wrap mb-3">
-    <div>
-        <h2 class="mb-1">Tổng quan kinh doanh</h2>
-        <p class="text-muted mb-0">
-            Dữ liệu từ @Model.Meta.DateFrom đến @Model.Meta.DateTo
-            · phân tích lúc @Model.Meta.GeneratedAt
-        </p>
-    </div>
-    <a asp-controller="Upload" asp-action="Index" class="btn btn-outline-secondary">Phân tích file khác</a>
-</div>
+<body>
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">
+                <i class="bi bi-bar-chart-line-fill"></i>
+            </div>
+            Shopping Analysis
+        </div>
 
-<div class="row g-3 mb-3">
-    <div class="col-6 col-lg-3">
-        <div class="card h-100">
-            <div class="card-body">
-                <div class="text-muted small">Tổng doanh thu</div>
-                <div class="fs-4 fw-semibold">@Model.Kpi.TotalRevenue.ToString("N0", vi)</div>
-            </div>
-        </div>
-    </div>
-    <div class="col-6 col-lg-3">
-        <div class="card h-100">
-            <div class="card-body">
-                <div class="text-muted small">Số đơn hàng</div>
-                <div class="fs-4 fw-semibold">@Model.Kpi.Orders.ToString("N0", vi)</div>
-            </div>
-        </div>
-    </div>
-    <div class="col-6 col-lg-3">
-        <div class="card h-100">
-            <div class="card-body">
-                <div class="text-muted small">Số khách hàng</div>
-                <div class="fs-4 fw-semibold">@Model.Kpi.Customers.ToString("N0", vi)</div>
-            </div>
-        </div>
-    </div>
-    <div class="col-6 col-lg-3">
-        <div class="card h-100">
-            <div class="card-body">
-                <div class="text-muted small">Giá trị đơn trung bình</div>
-                <div class="fs-4 fw-semibold">@Model.Kpi.AvgOrderValue.ToString("N0", vi)</div>
-            </div>
-        </div>
-    </div>
-</div>
+        <nav class="menu">
+            <a href="#thong-ke" class="menu-item" data-page="thong-ke">Thống kê kinh doanh</a>
+            <a href="#phan-nhom" class="menu-item" data-page="phan-nhom">Phân nhóm khách hàng</a>
+        </nav>
 
-<div class="row g-3 mb-3">
-    <div class="col-6 col-lg-3">
-        <div class="card h-100">
-            <div class="card-body">
-                <div class="text-muted small">Tổng số lượng bán</div>
-                <div class="fs-5 fw-semibold">@Model.Kpi.TotalUnits.ToString("N0", vi)</div>
-            </div>
+        <div class="session">
+            <div class="session-label">PHIÊN DỮ LIỆU</div>
+            <div class="session-id">#@shortId</div>
+            <div class="session-meta">@Model.Meta.RowsClean.ToString("N0", vi) dòng sau làm sạch</div>
+            <a asp-controller="Upload" asp-action="Index" class="session-link">Phân tích file khác</a>
+            <a asp-controller="Home" asp-action="Index" class="session-link">Về trang chủ</a>
         </div>
-    </div>
-    <div class="col-6 col-lg-3">
-        <div class="card h-100">
-            <div class="card-body">
-                <div class="text-muted small">Số mã sản phẩm</div>
-                <div class="fs-5 fw-semibold">@Model.Kpi.Products.ToString("N0", vi)</div>
-            </div>
-        </div>
-    </div>
-    <div class="col-12 col-lg-6">
-        <div class="card h-100">
-            <div class="card-body">
-                <div class="text-muted small">Doanh thu thuộc khách có mã</div>
-                <div class="fs-5 fw-semibold">@Model.Kpi.IdentifiedRevenueShare.ToString("P1", vi)</div>
-                <div class="small text-muted">Phân khúc khách hàng chỉ tính trên nhóm khách có mã này.</div>
-            </div>
-        </div>
-    </div>
-</div>
+    </aside>
 
-<div class="card mb-3">
-    <div class="card-body">
-        <h5 class="card-title">Doanh thu theo tháng</h5>
-        <canvas id="revenueChart" height="110"></canvas>
-        @if (hasPartial)
-        {
-            <div class="small text-muted mt-2">
-                Cột màu nhạt là tháng chưa đủ ngày (dữ liệu dừng ở @Model.Meta.DateTo).
-            </div>
-        }
-    </div>
-</div>
+    <main class="content">
+        <div class="inner">
 
-<div class="row g-3 mb-3">
-    <div class="col-lg-6">
-        <div class="card h-100">
-            <div class="card-body">
-                <h5 class="card-title">Top sản phẩm theo doanh thu</h5>
-                <div class="table-responsive">
-                    <table class="table table-sm align-middle mb-0">
-                        <thead><tr><th>#</th><th>Sản phẩm</th><th class="text-end">Doanh thu</th></tr></thead>
-                        <tbody>
-                            @for (var i = 0; i < Model.TopProductsByRevenue.Count; i++)
-                            {
-                                var p = Model.TopProductsByRevenue[i];
-                                <tr>
-                                    <td>@(i + 1)</td>
-                                    <td>@(p.Name ?? p.Code) <span class="text-muted small">(@p.Code)</span></td>
-                                    <td class="text-end">@p.Revenue.ToString("N0", vi)</td>
-                                </tr>
-                            }
-                        </tbody>
-                    </table>
+            <!-- ======================= TRANG 1: THỐNG KÊ KINH DOANH ======================= -->
+            <section id="page-thong-ke">
+                <header>
+                    <div class="eyebrow">Business Intelligence / 01 <span class="pill">Đã phân tích</span></div>
+                    <h1>Thống kê kinh doanh</h1>
+                    <p class="lead">Tổng quan hoạt động mua sắm và doanh thu</p>
+                    <div class="meta">
+                        <span>Dữ liệu: <b>@Model.Meta.RowsRaw.ToString("N0", vi) dòng · @Model.Meta.DateFrom → @Model.Meta.DateTo</b></span>
+                        <span>Thời điểm phân tích: <b>@Model.Meta.GeneratedAt</b></span>
+                    </div>
+                </header>
+
+                <div class="sheet">
+                    <div class="section">
+                        <div class="eyebrow">01 — Chỉ số kinh doanh chính</div>
+                        <div class="kpi-strip">
+                            <div class="kpi">
+                                <div class="label">Tổng doanh thu</div>
+                                <div class="value">@Model.Kpi.TotalRevenue.ToString("N0", vi)</div>
+                                <div class="unit">@currencyNote</div>
+                            </div>
+                            <div class="kpi">
+                                <div class="label">Tổng đơn hàng</div>
+                                <div class="value">@Model.Kpi.Orders.ToString("N0", vi)</div>
+                                <div class="unit">Đơn</div>
+                            </div>
+                            <div class="kpi">
+                                <div class="label">Tổng khách hàng</div>
+                                <div class="value">@Model.Kpi.Customers.ToString("N0", vi)</div>
+                                <div class="unit">Khách hàng có mã</div>
+                            </div>
+                            <div class="kpi">
+                                <div class="label">Giá trị đơn hàng TB</div>
+                                <div class="value">@Model.Kpi.AvgOrderValue.ToString("N0", vi)</div>
+                                <div class="unit">@currencyNote</div>
+                            </div>
+                        </div>
+
+                        <div class="kpi-extra">
+                            <div>
+                                <span class="v">@Model.Kpi.TotalUnits.ToString("N0", vi)</span>
+                                <span class="l">Tổng số lượng bán</span>
+                            </div>
+                            <div>
+                                <span class="v">@Model.Kpi.Products.ToString("N0", vi)</span>
+                                <span class="l">Số mã sản phẩm</span>
+                            </div>
+                            <div>
+                                <span class="v">@Model.Kpi.IdentifiedRevenueShare.ToString("P1", vi)</span>
+                                <span class="l">Tỷ trọng doanh thu khách có mã</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="section">
+                        <div class="tag-row">
+                            <div class="eyebrow">02 — Xu hướng doanh thu</div>
+                            <span class="tag-chip">Theo tháng</span>
+                        </div>
+                        <h2>Doanh thu theo tháng</h2>
+                        <p class="sub">Theo dõi sự thay đổi doanh thu qua từng giai đoạn.</p>
+                        <div class="chart-box"><canvas id="revenueChart"></canvas></div>
+                        @if (hasPartial)
+                        {
+                            <div class="note">Cột màu nhạt là tháng chưa đủ ngày (dữ liệu dừng ở @Model.Meta.DateTo).</div>
+                        }
+                    </div>
                 </div>
-            </div>
-        </div>
-    </div>
-    <div class="col-lg-6">
-        <div class="card h-100">
-            <div class="card-body">
-                <h5 class="card-title">Top sản phẩm theo số lượng</h5>
-                <div class="table-responsive">
-                    <table class="table table-sm align-middle mb-0">
-                        <thead><tr><th>#</th><th>Sản phẩm</th><th class="text-end">Số lượng</th></tr></thead>
-                        <tbody>
-                            @for (var i = 0; i < Model.TopProductsByQuantity.Count; i++)
+
+                <div class="section">
+                    <div class="eyebrow">03 — Hiệu suất sản phẩm</div>
+                    <h2>Top 10 sản phẩm</h2>
+                    <p class="sub">Các sản phẩm nổi bật xét theo doanh thu và số lượng bán.</p>
+
+                    <div class="two-col">
+                        <div>
+                            <h3 class="table-title">Theo doanh thu</h3>
+                            <table class="report rank" id="rankRevenue">
+                                <thead>
+                                    <tr><th class="num-col">STT</th><th>Sản phẩm</th><th class="right">Doanh thu</th></tr>
+                                </thead>
+                                <tbody>
+                                    @for (var i = 0; i < Model.TopProductsByRevenue.Count; i++)
+                                    {
+                                        var p = Model.TopProductsByRevenue[i];
+                                        var label = p.Name ?? p.Code;
+                                        <tr class="@(i >= previewRows ? "extra" : "")">
+                                            <td class="num-col">@((i + 1).ToString("00"))</td>
+                                            <td class="name" title="@label (@p.Code)">@label</td>
+                                            <td class="right">@p.Revenue.ToString("N0", vi)</td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                            @if (Model.TopProductsByRevenue.Count > previewRows)
                             {
-                                var p = Model.TopProductsByQuantity[i];
-                                <tr>
-                                    <td>@(i + 1)</td>
-                                    <td>@(p.Name ?? p.Code) <span class="text-muted small">(@p.Code)</span></td>
-                                    <td class="text-end">@p.Quantity.ToString("N0", vi)</td>
-                                </tr>
+                                <button type="button" class="more-btn" data-toggle-more="rankRevenue"
+                                        data-label="Xem thêm @(Model.TopProductsByRevenue.Count - previewRows) sản phẩm">
+                                    Xem thêm @(Model.TopProductsByRevenue.Count - previewRows) sản phẩm
+                                </button>
                             }
-                        </tbody>
-                    </table>
+                        </div>
+
+                        <div>
+                            <h3 class="table-title">Theo số lượng</h3>
+                            <table class="report rank" id="rankQuantity">
+                                <thead>
+                                    <tr><th class="num-col">STT</th><th>Sản phẩm</th><th class="right">Số lượng</th></tr>
+                                </thead>
+                                <tbody>
+                                    @for (var i = 0; i < Model.TopProductsByQuantity.Count; i++)
+                                    {
+                                        var p = Model.TopProductsByQuantity[i];
+                                        var label = p.Name ?? p.Code;
+                                        <tr class="@(i >= previewRows ? "extra" : "")">
+                                            <td class="num-col">@((i + 1).ToString("00"))</td>
+                                            <td class="name" title="@label (@p.Code)">@label</td>
+                                            <td class="right">@p.Quantity.ToString("N0", vi)</td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                            @if (Model.TopProductsByQuantity.Count > previewRows)
+                            {
+                                <button type="button" class="more-btn" data-toggle-more="rankQuantity"
+                                        data-label="Xem thêm @(Model.TopProductsByQuantity.Count - previewRows) sản phẩm">
+                                    Xem thêm @(Model.TopProductsByQuantity.Count - previewRows) sản phẩm
+                                </button>
+                            }
+                        </div>
+                    </div>
                 </div>
-            </div>
+
+                <details class="fold">
+                    <summary>Báo cáo làm sạch dữ liệu</summary>
+                    <div class="table-scroll">
+                        <table class="report">
+                            <thead>
+                                <tr><th>Bước</th><th class="right">Số dòng loại</th><th class="right">Còn lại</th></tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var c in Model.Cleaning)
+                                {
+                                    <tr>
+                                        <td>@c.Step</td>
+                                        <td class="right">@(c.Removed == 0 ? "—" : c.Removed.ToString("N0", vi))</td>
+                                        <td class="right">@c.Remaining.ToString("N0", vi)</td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </details>
+            </section>
+
+            <!-- ======================= TRANG 2: PHÂN NHÓM KHÁCH HÀNG ======================= -->
+            <section id="page-phan-nhom" hidden>
+                <header class="page-head">
+                    <div>
+                        <div class="eyebrow">Customer Analytics / 02</div>
+                        <h1>Phân nhóm khách hàng</h1>
+                        <p class="lead">Kết quả phân khúc khách hàng bằng thuật toán K-Means</p>
+                        <div class="meta">
+                            <span>Mô hình: <b>K-Means</b></span>
+                            <span>Đặc trưng: <b>RFM</b></span>
+                            <span>Số cụm: <b>@Model.Clustering.K</b></span>
+                            <span>Ngày mốc: <b>@Model.Meta.SnapshotDate</b></span>
+                        </div>
+                    </div>
+                    <a asp-controller="Dashboard" asp-action="Download" asp-route-id="@sessionId" class="btn">
+                        Tải danh sách khách hàng (CSV)
+                    </a>
+                </header>
+
+                <div class="section">
+                    <div class="eyebrow">01 — Customer distribution</div>
+                    <h2>Phân bố khách hàng theo cụm</h2>
+                    <p class="sub">Biểu diễn vị trí các khách hàng theo hai chiều Recency và Monetary.</p>
+                    <div class="card">
+                        <div class="chart-box tall"><canvas id="scatterChart"></canvas></div>
+                        <div class="note">Trục Monetary dùng thang logarit. Biểu đồ hiển thị mẫu tối đa 2.000 khách hàng.</div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="eyebrow">02 — Tỷ trọng phân khúc</div>
+                    <h2>Tỷ trọng theo phân khúc</h2>
+                    <p class="sub">So sánh phần khách hàng và phần doanh thu mà mỗi phân khúc đóng góp.</p>
+                    <div class="two-col">
+                        <div>
+                            <h3 class="table-title">Tỷ trọng khách hàng</h3>
+                            <div class="chart-box small"><canvas id="customerShareChart"></canvas></div>
+                        </div>
+                        <div>
+                            <h3 class="table-title">Tỷ trọng doanh thu</h3>
+                            <div class="chart-box small"><canvas id="revenueShareChart"></canvas></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="eyebrow">03 — Đặc điểm phân khúc</div>
+                    <h2>Đặc điểm từng phân khúc</h2>
+                    <p class="sub">Giá trị trung bình của ba đặc trưng RFM trong mỗi phân khúc.</p>
+                    <div class="table-scroll">
+                        <table class="report">
+                            <thead>
+                                <tr>
+                                    <th>Phân khúc</th>
+                                    <th class="right">Số khách</th>
+                                    <th class="right">% khách</th>
+                                    <th class="right">% doanh thu</th>
+                                    <th class="right">Recency TB (ngày)</th>
+                                    <th class="right">Frequency TB (đơn)</th>
+                                    <th class="right">Monetary TB</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @for (var i = 0; i < segments.Count; i++)
+                                {
+                                    var s = segments[i];
+                                    <tr>
+                                        <td class="seg-name"><span class="dot" style="background:@segmentColorList[i]"></span>@s.Name</td>
+                                        <td class="right">@s.Customers.ToString("N0", vi)</td>
+                                        <td class="right">@s.CustomerShare.ToString("N1", vi)%</td>
+                                        <td class="right">@s.RevenueShare.ToString("N1", vi)%</td>
+                                        <td class="right">@s.AvgRecency.ToString("N1", vi)</td>
+                                        <td class="right">@s.AvgFrequency.ToString("N1", vi)</td>
+                                        <td class="right">@s.AvgMonetary.ToString("N0", vi)</td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="note">
+                        Recency: số ngày từ lần mua cuối (càng nhỏ càng gần đây) · Frequency: số đơn hàng · Monetary: tổng chi tiêu (@currencyNote.ToLower()).
+                    </div>
+                </div>
+            </section>
+
         </div>
-    </div>
-</div>
+    </main>
 
-<div class="d-flex justify-content-between align-items-center flex-wrap mt-4 mb-3">
-    <h3 class="mb-0">Phân khúc khách hàng (K-Means, K = @Model.Clustering.K)</h3>
-    <a asp-controller="Dashboard" asp-action="Download" asp-route-id="@ViewBag.Id" class="btn btn-primary">
-        Tải danh sách khách hàng theo phân khúc (CSV)
-    </a>
-</div>
-
-<div class="row g-3 mb-3">
-    <div class="col-lg-7">
-        <div class="card h-100">
-            <div class="card-body">
-                <h5 class="card-title">Phân bố khách hàng theo Recency và Monetary</h5>
-                <canvas id="scatterChart" height="170"></canvas>
-            </div>
-        </div>
-    </div>
-    <div class="col-lg-5">
-        <div class="card h-100">
-            <div class="card-body">
-                <h5 class="card-title">Tỷ lệ khách hàng và tỷ lệ doanh thu</h5>
-                <canvas id="shareChart" height="170"></canvas>
-            </div>
-        </div>
-    </div>
-</div>
-
-<div class="card mb-3">
-    <div class="card-body">
-        <h5 class="card-title">Đặc điểm từng phân khúc</h5>
-        <div class="table-responsive">
-            <table class="table table-sm align-middle mb-0">
-                <thead>
-                    <tr>
-                        <th>Phân khúc</th>
-                        <th class="text-end">Số khách</th>
-                        <th class="text-end">% khách</th>
-                        <th class="text-end">% doanh thu</th>
-                        <th class="text-end">Recency TB (ngày)</th>
-                        <th class="text-end">Frequency TB (đơn)</th>
-                        <th class="text-end">Monetary TB</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    @foreach (var s in Model.Clustering.Segments)
-                    {
-                        <tr>
-                            <td>@s.Name</td>
-                            <td class="text-end">@s.Customers.ToString("N0", vi)</td>
-                            <td class="text-end">@s.CustomerShare.ToString("N1", vi)</td>
-                            <td class="text-end">@s.RevenueShare.ToString("N1", vi)</td>
-                            <td class="text-end">@s.AvgRecency.ToString("N1", vi)</td>
-                            <td class="text-end">@s.AvgFrequency.ToString("N1", vi)</td>
-                            <td class="text-end">@s.AvgMonetary.ToString("N0", vi)</td>
-                        </tr>
-                    }
-                </tbody>
-            </table>
-        </div>
-    </div>
-</div>
-
-<div class="card mb-4">
-    <div class="card-body">
-        <h5 class="card-title">Báo cáo làm sạch dữ liệu</h5>
-        <div class="table-responsive">
-            <table class="table table-sm mb-0">
-                <thead><tr><th>Bước</th><th class="text-end">Số dòng loại</th><th class="text-end">Còn lại</th></tr></thead>
-                <tbody>
-                    @foreach (var c in Model.Cleaning)
-                    {
-                        <tr>
-                            <td>@c.Step</td>
-                            <td class="text-end">@(c.Removed == 0 ? "—" : c.Removed.ToString("N0", vi))</td>
-                            <td class="text-end">@c.Remaining.ToString("N0", vi)</td>
-                        </tr>
-                    }
-                </tbody>
-            </table>
-        </div>
-    </div>
-</div>
-
-@section Scripts {
-    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
-    <script>
-        const fmt = new Intl.NumberFormat('vi-VN');
-
-        // 1. Doanh thu theo tháng (tháng chưa đủ ngày tô màu nhạt)
-        const months = @Json.Serialize(Model.RevenueByMonth);
-        new Chart(document.getElementById('revenueChart'), {
-            type: 'bar',
-            data: {
-                labels: months.map(m => m.month),
-                datasets: [{
-                    label: 'Doanh thu',
-                    data: months.map(m => m.revenue),
-                    backgroundColor: months.map(m => m.partial ? 'rgba(13,110,253,0.35)' : 'rgba(13,110,253,0.85)')
-                }]
-            },
-            options: {
-                plugins: {
-                    legend: { display: false },
-                    tooltip: { callbacks: { label: ctx => fmt.format(ctx.parsed.y) } }
-                },
-                scales: { y: { ticks: { callback: v => fmt.format(v) } } }
-            }
-        });
-
-        // 2. Phân khúc khách hàng: cùng một màu cho mỗi phân khúc ở cả hai biểu đồ
-        const segments = @Json.Serialize(Model.Clustering.Segments);
-        const points = @Json.Serialize(Model.Clustering.Scatter);
-        const palette = ['#0d6efd', '#198754', '#fd7e14', '#dc3545'];
-        const colorOf = {};
-        segments.forEach((s, i) => { colorOf[s.name] = palette[i % palette.length]; });
-
-        new Chart(document.getElementById('scatterChart'), {
-            type: 'scatter',
-            data: {
-                datasets: segments.map(s => ({
-                    label: s.name,
-                    data: points.filter(p => p.segment === s.name).map(p => ({ x: p.recency, y: p.monetary })),
-                    backgroundColor: colorOf[s.name] + 'aa',
-                    pointRadius: 3
-                }))
-            },
-            options: {
-                scales: {
-                    x: { title: { display: true, text: 'Recency (số ngày từ lần mua cuối)' } },
-                    y: { type: 'logarithmic', title: { display: true, text: 'Monetary (tổng chi tiêu, thang log)' } }
-                }
-            }
-        });
-
-        new Chart(document.getElementById('shareChart'), {
-            type: 'bar',
-            data: {
-                labels: segments.map(s => s.name),
-                datasets: [
-                    { label: '% khách hàng', data: segments.map(s => s.customerShare), backgroundColor: '#6ea8fe' },
-                    { label: '% doanh thu', data: segments.map(s => s.revenueShare), backgroundColor: '#0d6efd' }
-                ]
-            },
-            options: { scales: { y: { title: { display: true, text: '%' } } } }
-        });
+    <script id="dashboard-data" type="application/json">
+    @Json.Serialize(new { months = Model.RevenueByMonth, segments = Model.Clustering.Segments, points = Model.Clustering.Scatter, colors = segmentColorList })
     </script>
-}
+    <script src="@Url.Content("~/chartjs/chart.umd.js")"></script>
+    <script src="@Url.Content("~/js/dashboard.js")"></script>
+</body>
+</html>

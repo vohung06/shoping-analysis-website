@@ -7,16 +7,36 @@
       "RelativeMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|solutionrelative:shoppinganalysisweb\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|d:\\hoctap\\project_github\\shoping-analysic-website\\shoppinganalysisweb\\shoppinganalysisweb\\controllers\\mappingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|solutionrelative:shoppinganalysisweb\\controllers\\mappingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|d:\\hoctap\\project_github\\shoping-analysic-website\\shoppinganalysisweb\\shoppinganalysisweb\\wwwroot\\chartjs\\chart.umd.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|solutionrelative:shoppinganalysisweb\\wwwroot\\chartjs\\chart.umd.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|d:\\hoctap\\project_github\\shoping-analysic-website\\shoppinganalysisweb\\shoppinganalysisweb\\wwwroot\\js\\dashboard.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|solutionrelative:shoppinganalysisweb\\wwwroot\\js\\dashboard.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|d:\\hoctap\\project_github\\shoping-analysic-website\\shoppinganalysisweb\\shoppinganalysisweb\\wwwroot\\css\\dashboard.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|solutionrelative:shoppinganalysisweb\\wwwroot\\css\\dashboard.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|d:\\hoctap\\project_github\\shoping-analysic-website\\shoppinganalysisweb\\shoppinganalysisweb\\views\\upload\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|solutionrelative:shoppinganalysisweb\\views\\upload\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|d:\\hoctap\\project_github\\shoping-analysic-website\\shoppinganalysisweb\\shoppinganalysisweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|solutionrelative:shoppinganalysisweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|d:\\hoctap\\project_github\\shoping-analysic-website\\shoppinganalysisweb\\shoppinganalysisweb\\views\\mapping\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|solutionrelative:shoppinganalysisweb\\views\\mapping\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|d:\\hoctap\\project_github\\shoping-analysic-website\\shoppinganalysisweb\\shoppinganalysisweb\\models\\mappingmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|solutionrelative:shoppinganalysisweb\\models\\mappingmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|d:\\hoctap\\project_github\\shoping-analysic-website\\shoppinganalysisweb\\shoppinganalysisweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|solutionrelative:shoppinganalysisweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|d:\\hoctap\\project_github\\shoping-analysic-website\\shoppinganalysisweb\\shoppinganalysisweb\\controllers\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|solutionrelative:shoppinganalysisweb\\controllers\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|d:\\hoctap\\project_github\\shoping-analysic-website\\shoppinganalysisweb\\shoppinganalysisweb\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -27,6 +47,30 @@
       "RelativeMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|solutionrelative:shoppinganalysisweb\\models\\analysisresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|d:\\hoctap\\project_github\\shoping-analysic-website\\shoppinganalysisweb\\shoppinganalysisweb\\controllers\\mappingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|solutionrelative:shoppinganalysisweb\\controllers\\mappingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|d:\\hoctap\\project_github\\shoping-analysic-website\\shoppinganalysisweb\\shoppinganalysisweb\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|solutionrelative:shoppinganalysisweb\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|d:\\hoctap\\project_github\\shoping-analysic-website\\shoppinganalysisweb\\shoppinganalysisweb\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|solutionrelative:shoppinganalysisweb\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|d:\\hoctap\\project_github\\shoping-analysic-website\\shoppinganalysisweb\\shoppinganalysisweb\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|solutionrelative:shoppinganalysisweb\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|d:\\hoctap\\project_github\\shoping-analysic-website\\shoppinganalysisweb\\shoppinganalysisweb\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|solutionrelative:shoppinganalysisweb\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|d:\\hoctap\\project_github\\shoping-analysic-website\\shoppinganalysisweb\\shoppinganalysisweb\\models\\mappingmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|solutionrelative:shoppinganalysisweb\\models\\mappingmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|d:\\hoctap\\project_github\\shoping-analysic-website\\shoppinganalysisweb\\shoppinganalysisweb\\services\\pythonrunner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|solutionrelative:shoppinganalysisweb\\services\\pythonrunner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -35,28 +79,8 @@
       "RelativeMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|solutionrelative:shoppinganalysisweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|d:\\hoctap\\project_github\\shoping-analysic-website\\shoppinganalysisweb\\shoppinganalysisweb\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|solutionrelative:shoppinganalysisweb\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|d:\\hoctap\\project_github\\shoping-analysic-website\\shoppinganalysisweb\\shoppinganalysisweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|solutionrelative:shoppinganalysisweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|d:\\hoctap\\project_github\\shoping-analysic-website\\shoppinganalysisweb\\shoppinganalysisweb\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|solutionrelative:shoppinganalysisweb\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|d:\\hoctap\\project_github\\shoping-analysic-website\\shoppinganalysisweb\\shoppinganalysisweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|solutionrelative:shoppinganalysisweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|d:\\hoctap\\project_github\\shoping-analysic-website\\shoppinganalysisweb\\shoppinganalysisweb\\views\\upload\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|solutionrelative:shoppinganalysisweb\\views\\upload\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|d:\\hoctap\\project_github\\shoping-analysic-website\\shoppinganalysisweb\\shoppinganalysisweb\\controllers\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|solutionrelative:shoppinganalysisweb\\controllers\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3EEE5C9B-4BE3-7DCD-CC84-89874FAEDDC8}|ShoppingAnalysisWeb\\ShoppingAnalysisWeb.csproj|d:\\hoctap\\project_github\\shoping-analysic-website\\shoppinganalysisweb\\shoppinganalysisweb\\options\\appoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -74,28 +98,31 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 10,
               "Title": "AnalysisResult.cs",
               "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Models\\AnalysisResult.cs",
               "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\Models\\AnalysisResult.cs",
               "ToolTip": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Models\\AnalysisResult.cs",
               "RelativeToolTip": "ShoppingAnalysisWeb\\Models\\AnalysisResult.cs",
-              "ViewState": "AgIAAD8AAAAAAAAAAAAowAcAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAMAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-18T09:26:47.365Z",
-              "EditorCaption": ""
+              "IsPinned": true,
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "site.js",
-              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\wwwroot\\js\\site.js",
-              "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\wwwroot\\js\\site.js",
-              "ToolTip": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\wwwroot\\js\\site.js",
-              "RelativeToolTip": "ShoppingAnalysisWeb\\wwwroot\\js\\site.js",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "chart.umd.js",
+              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\wwwroot\\chartjs\\chart.umd.js",
+              "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\wwwroot\\chartjs\\chart.umd.js",
+              "ToolTip": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\wwwroot\\chartjs\\chart.umd.js",
+              "RelativeToolTip": "ShoppingAnalysisWeb\\wwwroot\\chartjs\\chart.umd.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-12-18T09:44:38.753Z"
+              "WhenOpened": "2026-12-23T02:49:51.411Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
@@ -105,14 +132,43 @@
               "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\Views\\Dashboard\\Index.cshtml",
               "ToolTip": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Views\\Dashboard\\Index.cshtml",
               "RelativeToolTip": "ShoppingAnalysisWeb\\Views\\Dashboard\\Index.cshtml",
-              "ViewState": "AgIAANIAAAAAAAAAAAAAAOMAAABZAAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACMAAABIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-18T09:32:07.194Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
+              "Title": "dashboard.js",
+              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\wwwroot\\js\\dashboard.js",
+              "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\wwwroot\\js\\dashboard.js",
+              "ToolTip": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\wwwroot\\js\\dashboard.js",
+              "RelativeToolTip": "ShoppingAnalysisWeb\\wwwroot\\js\\dashboard.js",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAAwLcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-23T02:48:05.411Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "dashboard.css",
+              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\wwwroot\\css\\dashboard.css",
+              "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\wwwroot\\css\\dashboard.css",
+              "ToolTip": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\wwwroot\\css\\dashboard.css",
+              "RelativeToolTip": "ShoppingAnalysisWeb\\wwwroot\\css\\dashboard.css",
+              "ViewState": "AgIAAAgCAAAAAAAAAAAmwCgCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-23T02:41:47.445Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "DashboardController.cs",
               "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Controllers\\DashboardController.cs",
               "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\Controllers\\DashboardController.cs",
@@ -121,37 +177,93 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-18T09:31:06.619Z",
-              "EditorCaption": ""
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UploadController.cs",
+              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Controllers\\UploadController.cs",
+              "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\Controllers\\UploadController.cs",
+              "ToolTip": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Controllers\\UploadController.cs",
+              "RelativeToolTip": "ShoppingAnalysisWeb\\Controllers\\UploadController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAowFcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T08:18:53.651Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Views\\Upload\\Index.cshtml",
+              "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\Views\\Upload\\Index.cshtml",
+              "ToolTip": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Views\\Upload\\Index.cshtml",
+              "RelativeToolTip": "ShoppingAnalysisWeb\\Views\\Upload\\Index.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAC8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T09:21:04.88Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ShoppingAnalysisWeb\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T09:26:09.48Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ShoppingAnalysisWeb\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAOEAAAAAAAAAAAAswOsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-21T09:11:25.958Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "PythonRunner.cs",
-              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Services\\PythonRunner.cs",
-              "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\Services\\PythonRunner.cs",
-              "ToolTip": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Services\\PythonRunner.cs",
-              "RelativeToolTip": "ShoppingAnalysisWeb\\Services\\PythonRunner.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAAAowG4AAABMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-18T09:30:22.61Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Views\\Mapping\\Index.cshtml",
               "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\Views\\Mapping\\Index.cshtml",
               "ToolTip": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Views\\Mapping\\Index.cshtml",
               "RelativeToolTip": "ShoppingAnalysisWeb\\Views\\Mapping\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAABIBAAAAAAAAAAAqwHIBAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-06T09:25:33.71Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 11,
+              "Title": "MappingController.cs",
+              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Controllers\\MappingController.cs",
+              "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\Controllers\\MappingController.cs",
+              "ToolTip": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Controllers\\MappingController.cs",
+              "RelativeToolTip": "ShoppingAnalysisWeb\\Controllers\\MappingController.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAIwIoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T09:23:12.442Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
               "Title": "MappingModels.cs",
               "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Models\\MappingModels.cs",
               "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\Models\\MappingModels.cs",
@@ -160,36 +272,63 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-18T09:27:08.245Z",
-              "EditorCaption": ""
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "MappingController.cs",
-              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Controllers\\MappingController.cs",
-              "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\Controllers\\MappingController.cs",
-              "ToolTip": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Controllers\\MappingController.cs",
-              "RelativeToolTip": "ShoppingAnalysisWeb\\Controllers\\MappingController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIoAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 17,
+              "Title": "PythonRunner.cs",
+              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Services\\PythonRunner.cs",
+              "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\Services\\PythonRunner.cs",
+              "ToolTip": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Services\\PythonRunner.cs",
+              "RelativeToolTip": "ShoppingAnalysisWeb\\Services\\PythonRunner.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowG4AAABMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T09:23:12.442Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-18T09:30:22.61Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Program.cs",
-              "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\Program.cs",
-              "ToolTip": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Program.cs",
-              "RelativeToolTip": "ShoppingAnalysisWeb\\Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-18T09:34:15.038Z"
+              "DocumentIndex": 15,
+              "Title": "site.js",
+              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\wwwroot\\js\\site.js",
+              "ToolTip": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "ShoppingAnalysisWeb\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-18T09:44:38.753Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 14,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "ShoppingAnalysisWeb\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-20T13:03:23.617Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "ShoppingAnalysisWeb\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-20T13:04:01.38Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\appsettings.Development.json",
               "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\appsettings.Development.json",
@@ -197,11 +336,25 @@
               "RelativeToolTip": "ShoppingAnalysisWeb\\appsettings.Development.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-06T08:14:02.324Z"
+              "WhenOpened": "2026-12-06T08:14:02.324Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Program.cs",
+              "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\Program.cs",
+              "ToolTip": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Program.cs",
+              "RelativeToolTip": "ShoppingAnalysisWeb\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T09:34:15.038Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\appsettings.json",
               "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\appsettings.json",
@@ -209,47 +362,12 @@
               "RelativeToolTip": "ShoppingAnalysisWeb\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-06T08:11:37.074Z"
+              "WhenOpened": "2026-12-06T08:11:37.074Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "ShoppingAnalysisWeb\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABNAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-06T09:26:09.48Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Views\\Upload\\Index.cshtml",
-              "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\Views\\Upload\\Index.cshtml",
-              "ToolTip": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Views\\Upload\\Index.cshtml",
-              "RelativeToolTip": "ShoppingAnalysisWeb\\Views\\Upload\\Index.cshtml",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-06T09:21:04.88Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "UploadController.cs",
-              "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Controllers\\UploadController.cs",
-              "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\Controllers\\UploadController.cs",
-              "ToolTip": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Controllers\\UploadController.cs",
-              "RelativeToolTip": "ShoppingAnalysisWeb\\Controllers\\UploadController.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T08:18:53.651Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 20,
               "Title": "AppOptions.cs",
               "DocumentMoniker": "D:\\HocTap\\Project_GitHub\\shoping-analysic-website\\ShoppingAnalysisWeb\\ShoppingAnalysisWeb\\Options\\AppOptions.cs",
               "RelativeDocumentMoniker": "ShoppingAnalysisWeb\\Options\\AppOptions.cs",
@@ -257,7 +375,8 @@
               "RelativeToolTip": "ShoppingAnalysisWeb\\Options\\AppOptions.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T08:27:19.645Z"
+              "WhenOpened": "2026-12-06T08:27:19.645Z",
+              "OwnerCaption": "%2"
             }
           ]
         }

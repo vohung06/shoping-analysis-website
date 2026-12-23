@@ -1,24 +1,260 @@
 ﻿@model ShoppingAnalysisWeb.Models.MappingViewModel
 @using ShoppingAnalysisWeb.Models
+
 @{
     ViewData["Title"] = "Chọn cột dữ liệu";
 }
 
-<h2 class="mb-1">Chọn các cột dữ liệu</h2>
-<p class="text-muted">Cho hệ thống biết cột nào trong file của bạn tương ứng với từng thông tin bên dưới. Hệ thống đã gợi ý sẵn nếu nhận ra tên cột.</p>
+<style>
+    body {
+        background: #F8FAF9;
+        color: #1E293B;
+    }
 
-@if (!string.IsNullOrEmpty(Model.Error))
-{
-    <div class="alert alert-danger">@Model.Error</div>
-}
+    .mapping-page {
+        width: 90%;
+        max-width: 1100px;
+        margin: 40px auto;
+    }
 
-@if (Model.Columns.Count > 0)
-{
-    <div class="card mb-3">
-        <div class="card-body">
-            <h5 class="card-title">Xem trước dữ liệu (5 dòng đầu)</h5>
-            <div class="table-responsive">
-                <table class="table table-sm table-bordered small mb-0">
+    .page-header {
+        margin-bottom: 25px;
+    }
+
+    .eyebrow {
+        color: #047857;
+        font-size: 13px;
+        font-weight: bold;
+        margin-bottom: 8px;
+    }
+
+    .page-header h2 {
+        font-size: 28px;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+
+    .page-header p {
+        color: #64748B;
+        font-size: 14px;
+        margin: 0;
+    }
+
+    .section {
+        background: #FFFFFF;
+        border: 1px solid #E2E8F0;
+        border-radius: 12px;
+        padding: 24px;
+        margin-bottom: 20px;
+    }
+
+    .section-title {
+        font-size: 17px;
+        font-weight: bold;
+        margin-bottom: 6px;
+    }
+
+    .section-desc {
+        color: #64748B;
+        font-size: 13px;
+        margin-bottom: 18px;
+    }
+
+    .table-wrap {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    .preview-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+        .preview-table th {
+            background: #F1F5F9;
+            color: #334155;
+            font-weight: bold;
+        }
+
+        .preview-table th,
+        .preview-table td {
+            padding: 11px 13px;
+            border: 1px solid #E2E8F0;
+            text-align: left;
+        }
+
+        .preview-table td {
+            color: #475569;
+        }
+
+    .mapping-row {
+        display: flex;
+        align-items: center;
+        padding: 15px 0;
+        border-bottom: 1px solid #E2E8F0;
+        gap: 20px;
+    }
+
+        .mapping-row:last-child {
+            border-bottom: none;
+        }
+
+    .mapping-label {
+        width: 25%;
+        font-size: 14px;
+        font-weight: bold;
+    }
+
+    .mapping-select {
+        width: 40%;
+    }
+
+        .mapping-select select {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #CBD5E1;
+            border-radius: 7px;
+            background: #FFFFFF;
+            color: #1E293B;
+            font-size: 14px;
+        }
+
+            .mapping-select select:focus {
+                outline: none;
+                border-color: #047857;
+            }
+
+    .mapping-hint {
+        flex: 1;
+        color: #64748B;
+        font-size: 12px;
+    }
+
+    .actions {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin-top: 22px;
+        flex-wrap: wrap;
+    }
+
+    .btn-main {
+        padding: 11px 22px;
+        background: #064E3B;
+        color: #FFFFFF;
+        border: none;
+        border-radius: 7px;
+        font-size: 14px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+        .btn-main:hover {
+            background: #047857;
+        }
+
+        .btn-main:disabled {
+            background: #94A3B8;
+            cursor: not-allowed;
+        }
+
+    .btn-back {
+        display: inline-block;
+        padding: 10px 18px;
+        color: #475569;
+        border: 1px solid #CBD5E1;
+        border-radius: 7px;
+        text-decoration: none;
+        font-size: 14px;
+    }
+
+        .btn-back:hover {
+            background: #F1F5F9;
+        }
+
+    .run-message {
+        color: #047857;
+        font-size: 13px;
+    }
+
+    .error-message {
+        padding: 13px 16px;
+        margin-bottom: 20px;
+        background: #FEF2F2;
+        color: #B91C1C;
+        border: 1px solid #FECACA;
+        border-radius: 8px;
+        font-size: 14px;
+    }
+
+    .empty-message {
+        padding: 25px;
+        background: #FFFFFF;
+        border: 1px solid #E2E8F0;
+        border-radius: 12px;
+        color: #64748B;
+        text-align: center;
+    }
+
+    @@media (max-width: 700px) {
+        .mapping-page {
+            width: 94%;
+            margin: 25px auto;
+        }
+
+        .section {
+            padding: 17px;
+        }
+
+        .mapping-row {
+            display: block;
+        }
+
+        .mapping-label,
+        .mapping-select {
+            width: 100%;
+        }
+
+        .mapping-select {
+            margin: 9px 0;
+        }
+
+        .mapping-hint {
+            display: block;
+        }
+    }
+</style>
+
+<div class="mapping-page">
+
+    <div class="page-header">
+        <div class="eyebrow">DATA CONFIGURATION</div>
+        <h2>Chọn cột dữ liệu</h2>
+        <p>
+            Xác định các cột tương ứng trong file dữ liệu để hệ thống
+            có thể làm sạch, thống kê và phân nhóm khách hàng.
+        </p>
+    </div>
+
+    @if (!string.IsNullOrEmpty(Model.Error))
+    {
+        <div class="error-message">
+            @Model.Error
+        </div>
+    }
+
+    @if (Model.Columns.Count > 0)
+    {
+        <div class="section">
+            <div class="section-title">Xem trước dữ liệu</div>
+            <div class="section-desc">
+                Kiểm tra tên cột và nội dung của 5 dòng dữ liệu đầu tiên.
+            </div>
+
+            <div class="table-wrap">
+                <table class="preview-table">
                     <thead>
                         <tr>
                             @foreach (var column in Model.Columns)
@@ -41,44 +277,93 @@
                 </table>
             </div>
         </div>
-    </div>
 
-    <form asp-controller="Mapping" asp-action="Index" asp-route-id="@Model.Id" method="post" id="mappingForm">
-        @foreach (var field in MappingFields.All)
-        {
-            Model.Selected.TryGetValue(field.Key, out var current);
-            var fieldId = "map_" + field.Key;
-            var fieldName = "map[" + field.Key + "]";
-
-            <div class="row mb-3 align-items-center">
-                <label class="col-md-3 col-form-label" for="@fieldId">@field.Label</label>
-                <div class="col-md-5">
-                    <select class="form-select" id="@fieldId" name="@fieldName" required>
-                        <option value="">-- Chọn cột --</option>
-                        @foreach (var column in Model.Columns)
-                        {
-                            <option value="@column" selected="@(column == current)">@column</option>
-                        }
-                    </select>
-                </div>
-                <div class="col-md-4 form-text">@field.Hint</div>
+        <div class="section">
+            <div class="section-title">Ánh xạ cột dữ liệu</div>
+            <div class="section-desc">
+                Chọn cột tương ứng với từng thông tin. Hệ thống đã tự động
+                gợi ý nếu nhận diện được tên cột.
             </div>
-        }
 
-        <button type="submit" class="btn btn-primary" id="runBtn">Bắt đầu phân tích</button>
-        <span id="runMsg" class="text-muted ms-2 d-none">Đang phân tích, vui lòng chờ vài giây...</span>
-    </form>
-}
+            <form asp-controller="Mapping"
+                  asp-action="Index"
+                  asp-route-id="@Model.Id"
+                  method="post"
+                  id="mappingForm">
 
-<a asp-controller="Upload" asp-action="Index" class="btn btn-outline-secondary mt-3">Tải file khác</a>
+                @foreach (var field in MappingFields.All)
+                {
+                    Model.Selected.TryGetValue(field.Key, out var current);
+
+                    var fieldId = "map_" + field.Key;
+                    var fieldName = "map[" + field.Key + "]";
+
+                    <div class="mapping-row">
+
+                        <label class="mapping-label" for="@fieldId">
+                            @field.Label
+                        </label>
+
+                        <div class="mapping-select">
+                            <select id="@fieldId"
+                                    name="@fieldName"
+                                    required>
+
+                                <option value="">-- Chọn cột --</option>
+
+                                @foreach (var column in Model.Columns)
+                                {
+                                    <option value="@column"
+                                            selected="@(column == current)">
+                                        @column
+                                    </option>
+                                }
+                            </select>
+                        </div>
+
+                        <div class="mapping-hint">
+                            @field.Hint
+                        </div>
+
+                    </div>
+                }
+
+                <div class="actions">
+                    <button type="submit" class="btn-main" id="runBtn">
+                        Bắt đầu phân tích
+                    </button>
+
+                    <span id="runMsg" class="run-message" hidden>
+                        Đang phân tích, vui lòng chờ vài giây...
+                    </span>
+                </div>
+
+            </form>
+        </div>
+    }
+    else
+    {
+        <div class="empty-message">
+            Không tìm thấy thông tin cột dữ liệu. Vui lòng tải lại file.
+        </div>
+    }
+
+    <a asp-controller="Upload"
+       asp-action="Index"
+       class="btn-back">
+        ← Tải file khác
+    </a>
+
+</div>
 
 @section Scripts {
     <script>
         const form = document.getElementById('mappingForm');
+
         if (form) {
-            form.addEventListener('submit', function () {
+            form.addEventListener('submit', function() {
                 document.getElementById('runBtn').disabled = true;
-                document.getElementById('runMsg').classList.remove('d-none');
+                document.getElementById('runMsg').hidden = false;
             });
         }
     </script>

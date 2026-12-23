@@ -2,15 +2,408 @@
     ViewData["Title"] = "Tải dữ liệu";
 }
 
-<h2 class="mb-3">Tải lên dữ liệu giao dịch</h2>
+<style>
+    body {
+        margin: 0;
+        background-color: #F8FAF9;
+        color: #1E293B;
+        font-family: "Segoe UI", sans-serif;
+    }
 
-<form asp-action="Index" method="post" enctype="multipart/form-data">
-    <div asp-validation-summary="All" class="text-danger mb-2"></div>
+    .upload-page {
+        min-height: 100vh;
+        padding: 25px 20px;
+    }
 
-    <div class="mb-3">
-        <input type="file" name="file" class="form-control" accept=".csv,.xlsx" required />
-        <div class="form-text">Hỗ trợ file .csv hoặc .xlsx, tối đa 100MB.</div>
+    .upload-container {
+        max-width: 1000px;
+        margin: 0 auto;
+    }
+
+    /* Header */
+    .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: #064E3B;
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    .brand-icon {
+        width: 36px;
+        height: 36px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #D1FAE5;
+        border-radius: 8px;
+        font-size: 19px;
+    }
+
+    .header-label {
+        color: #64748B;
+        font-size: 12px;
+    }
+
+    /* Main content */
+    .upload-main {
+        max-width: 650px;
+        margin: 50px auto 0;
+        text-align: center;
+    }
+
+    .eyebrow {
+        margin-bottom: 12px;
+        color: #047857;
+        font-size: 11px;
+        font-weight: bold;
+        letter-spacing: 1.5px;
+    }
+
+    .upload-title {
+        margin-bottom: 12px;
+        color: #064E3B;
+        font-size: 36px;
+        font-weight: bold;
+    }
+
+    .upload-description {
+        max-width: 540px;
+        margin: 0 auto;
+        color: #64748B;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    /* Upload form */
+    .upload-form {
+        margin-top: 28px;
+        text-align: left;
+    }
+
+    .upload-zone {
+        min-height: 180px;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background-color: white;
+        border: 2px dashed #A7CFC0;
+        border-radius: 12px;
+        text-align: center;
+        cursor: pointer;
+    }
+
+        .upload-zone:hover,
+        .upload-zone.has-file {
+            background-color: #F0FDF7;
+            border-color: #047857;
+        }
+
+    .upload-icon {
+        margin-bottom: 10px;
+        color: #047857;
+        font-size: 32px;
+    }
+
+    .upload-zone-title {
+        margin-bottom: 5px;
+        color: #1E293B;
+        font-size: 15px;
+        font-weight: bold;
+    }
+
+    .upload-zone-description {
+        margin-bottom: 12px;
+        color: #64748B;
+        font-size: 12px;
+    }
+
+    .browse-button {
+        padding: 7px 15px;
+        background-color: white;
+        border: 1px solid #A7CFC0;
+        border-radius: 7px;
+        color: #064E3B;
+        font-size: 12px;
+        font-weight: bold;
+    }
+
+    .file-input {
+        display: none;
+    }
+
+    /* Selected file */
+    .file-info {
+        display: none;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        margin-top: 10px;
+        padding: 12px;
+        background-color: white;
+        border: 1px solid #E2E8F0;
+        border-radius: 8px;
+    }
+
+        .file-info.visible {
+            display: flex;
+        }
+
+    .file-name {
+        color: #1E293B;
+        font-size: 13px;
+        font-weight: bold;
+        overflow-wrap: anywhere;
+    }
+
+    .file-size {
+        margin-top: 3px;
+        color: #64748B;
+        font-size: 11px;
+    }
+
+    .file-status {
+        color: #047857;
+        font-size: 12px;
+    }
+
+    .validation-message {
+        margin-bottom: 10px;
+        color: #DC2626;
+        font-size: 12px;
+    }
+
+    /* Submit button */
+    .submit-button {
+        width: 100%;
+        margin-top: 15px;
+        padding: 12px;
+        background-color: #064E3B;
+        border: none;
+        border-radius: 8px;
+        color: white;
+        font-size: 14px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+        .submit-button:hover {
+            background-color: #047857;
+        }
+
+    /* Requirements */
+    .requirements {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 25px;
+        margin-top: 16px;
+    }
+
+    .requirement-item {
+        color: #64748B;
+        font-size: 11px;
+    }
+
+    .requirement-check {
+        color: #047857;
+        font-weight: bold;
+    }
+
+    /* Footer */
+    .footer {
+        margin-top: 35px;
+        color: #94A3B8;
+        font-size: 11px;
+        text-align: center;
+    }
+
+    /* Responsive */
+    @@media (max-width: 600px) {
+        .upload-main {
+            margin-top: 40px;
+        }
+
+        .upload-title {
+            font-size: 28px;
+        }
+
+        .header-label {
+            display: none;
+        }
+
+        .requirements {
+            gap: 10px;
+        }
+
+        .process-name {
+            font-size: 10px;
+        }
+    }
+</style>
+
+<div class="upload-page">
+    <div class="upload-container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="brand">
+                <div class="brand-icon">
+                    <i class="bi bi-bar-chart-line-fill"></i>
+                </div>
+                Shopping Analysis
+            </div>
+
+            <span class="header-label">
+                Customer Intelligence Platform
+            </span>
+        </header>
+
+        <!-- Main content -->
+        <main class="upload-main">
+
+            <div class="eyebrow">DATA IMPORT / 01</div>
+
+            <h1 class="upload-title">
+                Bắt đầu phân tích dữ liệu
+            </h1>
+
+            <p class="upload-description">
+                Tải lên dữ liệu giao dịch để khám phá tình hình kinh doanh
+                và phân khúc khách hàng bằng thuật toán K-Means.
+            </p>
+
+            <form asp-action="Index"
+                  method="post"
+                  enctype="multipart/form-data"
+                  class="upload-form">
+
+                <div asp-validation-summary="All"
+                     class="validation-message">
+                </div>
+
+                <!-- Upload area -->
+                <label for="fileInput"
+                       class="upload-zone"
+                       id="uploadZone">
+
+                    <div class="upload-icon" id="uploadIcon">
+                        <i class="bi bi-cloud-arrow-up"></i>
+                    </div>
+
+                    <div class="upload-zone-title" id="uploadTitle">
+                        Chọn file dữ liệu để tải lên
+                    </div>
+
+                    <div class="upload-zone-description" id="uploadDescription">
+                        Chọn file CSV hoặc Excel từ thiết bị của bạn
+                    </div>
+
+                    <span class="browse-button">
+                        Duyệt file
+                    </span>
+
+                </label>
+
+                <input type="file"
+                       name="file"
+                       id="fileInput"
+                       class="file-input"
+                       accept=".csv,.xlsx"
+                       required />
+
+                <!-- File information -->
+                <div class="file-info" id="fileInfo">
+
+                    <div>
+                        <div class="file-name" id="fileName"></div>
+                        <div class="file-size" id="fileSize"></div>
+                    </div>
+
+                    <span class="file-status">
+                        ✓ Đã chọn
+                    </span>
+
+                </div>
+
+                <button type="submit" class="submit-button">
+                    Tải lên và tiếp tục →
+                </button>
+
+            </form>
+
+            <!-- Requirements -->
+            <div class="requirements">
+
+                <div class="requirement-item">
+                    <span class="requirement-check">✓</span>
+                    CSV, XLSX
+                </div>
+
+                <div class="requirement-item">
+                    <span class="requirement-check">✓</span>
+                    Tối đa 100MB
+                </div>
+
+                <div class="requirement-item">
+                    <span class="requirement-check">✓</span>
+                    Dữ liệu dạng bảng
+                </div>
+
+            </div>
+
+        </main>
+
+        <footer class="footer">
+            Purchase Analytics · Shopping Behavior Analysis
+        </footer>
+
     </div>
+</div>
 
-    <button type="submit" class="btn btn-primary">Tải lên và tiếp tục</button>
-</form>
+<script>
+    const fileInput = document.getElementById("fileInput");
+    const fileInfo = document.getElementById("fileInfo");
+    const fileName = document.getElementById("fileName");
+    const fileSize = document.getElementById("fileSize");
+
+    const uploadZone = document.getElementById("uploadZone");
+    const uploadTitle = document.getElementById("uploadTitle");
+    const uploadDescription = document.getElementById("uploadDescription");
+
+    fileInput.addEventListener("change", function() {
+        const file = this.files[0];
+
+        if (!file) {
+            fileInfo.classList.remove("visible");
+            uploadZone.classList.remove("has-file");
+
+            uploadTitle.textContent = "Chọn file dữ liệu để tải lên";
+            uploadDescription.textContent =
+                "Chọn file CSV hoặc Excel từ thiết bị của bạn";
+
+            return;
+        }
+
+        fileName.textContent = file.name;
+
+        const sizeInMB = file.size / (1024 * 1024);
+        fileSize.textContent = sizeInMB.toFixed(2) + " MB";
+
+        fileInfo.classList.add("visible");
+        uploadZone.classList.add("has-file");
+
+        uploadTitle.textContent = "File đã được chọn";
+        uploadDescription.textContent =
+            "Bạn có thể tiếp tục tải lên để bắt đầu phân tích";
+    });
+</script>
