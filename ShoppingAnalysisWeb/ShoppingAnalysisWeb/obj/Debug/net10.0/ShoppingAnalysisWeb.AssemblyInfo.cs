@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ShoppingAnalysisWeb")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4db6973d313bb99330fa13ae53dc3af311b21251")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8843d6f63dd751448ef186a25cc56641d02668cc")]
 [assembly: System.Reflection.AssemblyProductAttribute("ShoppingAnalysisWeb")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ShoppingAnalysisWeb")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
