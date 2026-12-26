@@ -214,7 +214,7 @@ D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAn
 D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\obj\Debug\net10.0\compressed\rpu2j6h94w-{0}-ba9p0j8fln-ba9p0j8fln.gz
 D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\obj\Debug\net10.0\compressed\xzly7ul32f-{0}-b6mx8thi7y-b6mx8thi7y.gz
 D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\obj\Debug\net10.0\compressed\fv0vq7524v-{0}-iey9rxvlw3-iey9rxvlw3.gz
-D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\bin\Debug\net10.0\App_Data\workspaces\5fb992f678ab499283b22fb6a63dacc3\columns.json
-D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\bin\Debug\net10.0\App_Data\workspaces\5fb992f678ab499283b22fb6a63dacc3\mapping.json
-D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\bin\Debug\net10.0\App_Data\workspaces\5fb992f678ab499283b22fb6a63dacc3\meta.json
-D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\bin\Debug\net10.0\App_Data\workspaces\5fb992f678ab499283b22fb6a63dacc3\result.json
+D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\bin\Debug\net10.0\App_Data\workspaces\9c54b3db45d545088ab88d02d34de104\columns.json
+D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\bin\Debug\net10.0\App_Data\workspaces\9c54b3db45d545088ab88d02d34de104\mapping.json
+D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\bin\Debug\net10.0\App_Data\workspaces\9c54b3db45d545088ab88d02d34de104\meta.json
+D:\HocTap\Project_GitHub\shoping-analysic-website\ShoppingAnalysisWeb\ShoppingAnalysisWeb\bin\Debug\net10.0\App_Data\workspaces\9c54b3db45d545088ab88d02d34de104\result.json
